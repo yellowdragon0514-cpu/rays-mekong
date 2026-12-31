@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Rays Mekong research — 3-Month (90-Day) Backup & Archive Manager.
+Rays Mekong Research — 3-Month (90-Day) Backup & Archive Manager.
 
 Rules:
   1. Evergreen research articles (articles/YYYY/MM/DD/) are NEVER deleted from the live site

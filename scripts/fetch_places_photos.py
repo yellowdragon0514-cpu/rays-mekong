@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Fetch real venue photos for Rays Mekong research using Google Places API (New).
+Fetch real venue photos for Rays Mekong Research using Google Places API (New).
 Usage:
   export GOOGLE_PLACES_API_KEY="YOUR_KEY_HERE"
   python3 scripts/fetch_places_photos.py --limit 50
