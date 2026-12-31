@@ -30,8 +30,16 @@
       font-family: 'Pretendard', 'Inter', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans Khmer', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--ink);
       background-color: #ffffff;
-      word-break: keep-all;
+      overflow-wrap: break-word;
       -webkit-font-smoothing: antialiased;
+    }
+    html[lang="ko"] body {
+      word-break: keep-all;
+    }
+    html[lang="zh"] body {
+      word-break: normal;
+      overflow-wrap: break-word;
+      line-height: 1.75;
     }
     .lang-km {
       font-family: 'Noto Sans Khmer', 'Inter', sans-serif;
@@ -554,7 +562,7 @@
           </button>
         </div>
       </div>
-      <div id="article-modal-body" class="p-5 sm:p-7 overflow-y-auto space-y-5"></div>
+      <div id="article-modal-body" class="p-5 sm:p-7 overflow-y-auto overflow-x-hidden space-y-5"></div>
     </div>
   </div>
 
@@ -1596,7 +1604,7 @@
           ${bodyWithGallery}
         </div>
         ${disclaimerBanner}
-        <div class="pt-2"><a href="${art.url || ('articles/' + art.id + '.html')}" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0f4c5c] hover:underline">Open standalone SEO page ↗</a></div>
+        <div class="pt-2"><a href="${art.url || ('articles/' + art.id + '.html')}" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0f4c5c] hover:underline">${state.lang === "ko" ? "독립 페이지로 열기 ↗" : state.lang === "zh" ? "在新页面打开全文 ↗" : state.lang === "km" ? "បើកទំព័រពេញ ↗" : "Open standalone page ↗"}</a></div>
         <div class="pt-3">${renderAdSlot("inline")}</div>
         <div class="pt-4 border-t border-slate-200">
           <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">${state.lang === "ko" ? "관련 리포트" : state.lang === "zh" ? "相关深度报告" : state.lang === "km" ? "អត្ថបទពាក់ព័ន្ធ" : "Related Reports"}</div>
