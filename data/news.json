@@ -1,5 +1,341 @@
 [
   {
+    "id": "news-gdce-aeo-customs-incentives",
+    "category": "economy",
+    "date": "2026-12-31",
+    "source": "Cambodia · Khmer Times / GDCE",
+    "en": {
+      "title": "Cambodia Customs Launches New Fast-Track Incentives for AEO-Certified Traders",
+      "bullets": [
+        "The General Department of Customs and Excise (GDCE) rolled out expanded benefits for Authorised Economic Operators (AEOs) on Dec 31.",
+        "Certified companies gain faster clearance, fewer physical inspections, paperless procedures, and deferred duty payments.",
+        "The reform strengthens supply-chain security and lowers working-capital pressure for regular importers and exporters."
+      ],
+      "impact": "Rays Mekong Impact: High-volume Phnom Penh and SEZ trading firms should evaluate AEO accreditation in Q1 2027 to cut port dwell times."
+    },
+    "ko": {
+      "title": "캄보디아 관세청(GDCE), AEO 인증 기업 대상 무서류 신속통관·관세 유예 인센티브 확대",
+      "bullets": [
+        "캄보디아 관세소비세청(GDCE)이 12월 31일 수출입 안전관리 우수업체(AEO) 대상 신규 혜택을 발표했습니다.",
+        "인증 기업은 신속 통관, 현품 검사 축소, 페이퍼리스 절차, 관세 납부 유예 혜택을 받습니다.",
+        "무역 원활화와 공급망 보안 강화, 수출입 기업의 운전자금 부담 경감이 핵심입니다."
+      ],
+      "impact": "Rays Mekong 분석: 정기 수출입 물량이 많은 프놈펜·SEZ 법인은 2027년 1분기 AEO 인증 취득을 검토해 볼 시점입니다."
+    },
+    "zh": {
+      "title": "柬埔寨海关推出AEO认证企业新激励：无纸化快速清关与关税延期缴纳",
+      "bullets": [
+        "柬埔寨海关总署（GDCE）于12月31日公布面向经认证经营者（AEO）的升级便利措施。",
+        "获认证企业可享受更快清关通道、更低查验率、无纸化流程及关税延期支付。",
+        "新政旨在提升供应链安全并降低进出口贸易商的流动资金压力。"
+      ],
+      "impact": "Rays Mekong 分析：高频进出口的金边与SEZ企业建议在2027年一季度评估申请AEO资质以压缩通关耗时。"
+    },
+    "km": {
+      "title": "គយកម្ពុជាដាក់ចេញការលើកទឹកចិត្តថ្មីសម្រាប់ប្រតិបត្តិករសេដ្ឋកិច្ចមានការអនុញ្ញាត (AEO)",
+      "bullets": [
+        "អគ្គនាយកដ្ឋានគយ (GDCE) ផ្តល់សេវាឆ្លងកាត់គយរហ័ស កាត់បន្ថយការត្រួតពិនិត្យ និងនីតិវិធីគ្មានក្រដាសសម្រាប់ក្រុមហ៊ុន AEO។",
+        "ក្រុមហ៊ុនដែលមានការបញ្ជាក់ក៏ទទួលបានសិទ្ធិពន្យារពេលបង់ពន្ធគយផងដែរ។",
+        "វិធានការនេះជួយសម្រួលពាណិជ្ជកម្ម និងពង្រឹងសុវត្ថិភាពខ្សែសង្វាក់ផ្គត់ផ្គង់។"
+      ],
+      "impact": "ការវិភាគ Rays Mekong៖ ក្រុមហ៊ុននាំចេញនាំចូលគួរពិចារណាស្នើសុំវិញ្ញាបនបត្រ AEO នៅដើមឆ្នាំ ២០២៧។"
+    }
+  },
+  {
+    "id": "news-kratie-350m-cement-plant",
+    "category": "cambodia",
+    "date": "2026-12-31",
+    "source": "Cambodia · Khmer Times",
+    "en": {
+      "title": "Kratie's $350M Cement Plant Begins Trial Production in Northeastern Cambodia",
+      "bullets": [
+        "A $350 million cement factory in Sambor district, Kratie province entered trial production on Dec 31, 2026.",
+        "The plant marks one of the largest industrial manufacturing milestones in northeastern Cambodia.",
+        "Domestic cement output will support Cambodia's projected $1.83B public infrastructure pipeline in 2027."
+      ],
+      "impact": "Rays Mekong Impact: Expanding local construction materials capacity helps stabilize building costs outside the Phnom Penh–Kampot corridor."
+    },
+    "ko": {
+      "title": "캄보디아 크라체주 3.5억 달러 규모 시멘트 공장 시운전 개시",
+      "bullets": [
+        "크라체주 삼보르 지역에 건설된 3.5억 달러 규모 대형 시멘트 공장이 12월 31일 시험 생산에 돌입했습니다.",
+        "캄보디아 북동부 지역 산업 제조 인프라 확충의 대표적 이정표로 평가됩니다.",
+        "2027년 18.3억 달러 규모 인프라 투자에 필요한 내수 건자재 공급 안정화에 기여할 전망입니다."
+      ],
+      "impact": "Rays Mekong 분석: 캄폿·프놈펜 외 북동부권 건자재 자체 조달 확대는 지방 인프라·건설 원가 안정에 긍정적입니다."
+    },
+    "zh": {
+      "title": "柬埔寨桔井省3.5亿美元大型水泥厂正式启动试生产",
+      "bullets": [
+        "位于桔井省三博县、总投资3.5亿美元的水泥厂于2026年12月31日启动试产。",
+        "该项目成为柬埔寨东北部地区最具代表性的大型工业制造里程碑。",
+        "本土水泥产能扩大将为2027年18.3亿美元基建项目提供稳定的建材支撑。"
+      ],
+      "impact": "Rays Mekong 分析：东北部本土建材供应提升有助于平抑金边与贡布以外区域的施工成本。"
+    },
+    "km": {
+      "title": "រោងចក្រស៊ីម៉ង់ត៍តម្លៃ ៣៥០លានដុល្លារនៅខេត្តក្រចេះ ចាប់ផ្តើមផលិតសាកល្បង",
+      "bullets": [
+        "រោងចក្រស៊ីម៉ង់ត៍តម្លៃ ៣៥០លានដុល្លារនៅស្រុកសំបូរ ខេត្តក្រចេះ បានចាប់ផ្តើមផលិតកម្មសាកល្បង។",
+        "គម្រោងនេះជំរុញការអភិវឌ្ឍឧស្សាហកម្មនៅភាគឦសានកម្ពុជា។",
+        "ជួយផ្គត់ផ្គង់សម្ភារៈសំណង់ក្នុងស្រុកសម្រាប់គម្រោងហេដ្ឋារចនាសម្ព័ន្ធឆ្នាំ ២០២៧។"
+      ],
+      "impact": "ការវិភាគ Rays Mekong៖ ជួយរក្សាស្ថិរភាពតម្លៃសម្ភារៈសំណង់ក្នុងស្រុកសម្រាប់វិស័យសំណង់។"
+    }
+  },
+  {
+    "id": "news-cambodia-china-tourism-2027",
+    "category": "travel",
+    "date": "2026-12-31",
+    "source": "Cambodia · Khmer Times / Ministry of Tourism",
+    "en": {
+      "title": "Cambodia & China Reaffirm 2027 Tourism Push Building on Pilot Visa Exemption",
+      "bullets": [
+        "Officials reaffirmed joint tourism campaigns on Dec 31, building on Cambodia's pilot visa exemption for Chinese visitors.",
+        "Both sides discussed a proposed 2027 youth and cultural exchange initiative to boost two-way travel.",
+        "Separately, China's Xiongtong Holding Group signaled interest in Cambodian agro-tourism as an ASEAN gateway."
+      ],
+      "impact": "Rays Mekong Impact: Watch for increased direct flights into Techo Airport (KTI) and Siem Reap (SAI) during Q1–Q2 2027."
+    },
+    "ko": {
+      "title": "캄보디아·중국, 시범 면비자 기반 2027년 관광·문화 교류 확대 재확인",
+      "bullets": [
+        "양국이 12월 31일 중국인 시범 면비자 제도를 발판으로 2027년 공동 관광 프로모션 강화를 재확인했습니다.",
+        "2027년 청년·문화 교류 프로그램 신설 방안도 함께 논의됐습니다.",
+        "중국 슝퉁홀딩그룹(Xiongtong)도 아세안 거점으로서 캄보디아 농촌관광(Agro-tourism) 투자를 검토 중입니다."
+      ],
+      "impact": "Rays Mekong 분석: 2027년 상반기 테초 공항(KTI)과 시엠립(SAI) 직항 노선 증편 및 리조트 수요 회복이 기대됩니다."
+    },
+    "zh": {
+      "title": "柬中重申2027年深化旅游合作，依托免签试点拓展客流与农旅投资",
+      "bullets": [
+        "双方于12月31日重申依托柬埔寨面向中国访客的免签试点政策，加强联合旅游推广。",
+        "两国并探讨2027年推出青年与文化交流计划，进一步提振双向客源。",
+        "此外，中国雄通控股集团表示有意在柬埔寨布局农旅项目并辐射东盟市场。"
+      ],
+      "impact": "Rays Mekong 分析：2027年上半年德崇机场（KTI）与暹粒（SAI）直飞航班及度假村需求有望稳步回升。"
+    },
+    "km": {
+      "title": "កម្ពុជា និងចិន បន្តជំរុញកិច្ចសហប្រតិបត្តិការទេសចរណ៍ និងការផ្លាស់ប្តូរវប្បធម៌ឆ្នាំ ២០២៧",
+      "bullets": [
+        "ភាគីទាំងពីរពង្រឹងយុទ្ធនាការទេសចរណ៍រួមគ្នា ដោយផ្អែកលើកម្មវិធីសាកល្បងលើកលែងទិដ្ឋាការ។",
+        "ពិភាក្សាគំនិតផ្តួចផ្តើមផ្លាស់ប្តូរយុវជន និងវប្បធម៌សម្រាប់ឆ្នាំ ២០២៧។",
+        "ក្រុមហ៊ុន Xiongtong ក៏កំពុងសិក្សាវិនិយោគវិស័យកសិ-ទេសចរណ៍នៅកម្ពុជាផងដែរ។"
+      ],
+      "impact": "ការវិភាគ Rays Mekong៖ រំពឹងថានឹងជួយបង្កើនជើងហោះហើរ និងភ្ញៀវទេសចរមកភ្នំពេញ និងសៀមរាប។"
+    }
+  },
+  {
+    "id": "news-sdf-kampong-thom-smes",
+    "category": "cambodia",
+    "date": "2026-12-31",
+    "source": "Cambodia · Khmer Times / MEF",
+    "en": {
+      "title": "Cambodia SDF Links 40+ SMEs With Banks While Battambang Hosts Khmer Food Expo",
+      "bullets": [
+        "The Skills Development Fund (SDF) under MEF convened 40+ Kampong Thom enterprises and banks on Dec 31 to ease SME loan access.",
+        "In parallel, Battambang launched a three-day Khmer Food and Dessert Expo to boost local culinary tourism.",
+        "Provincial administrations in Pursat also prepared three major public-service development projects for 2027."
+      ],
+      "impact": "Rays Mekong Impact: Provincial SME financing and local food expos signal growing commercial activity beyond Phnom Penh."
+    },
+    "ko": {
+      "title": "캄보디아 재경부 SDF, 지방 중소기업 금융 지원 확대 · 바탐방 크메르 푸드 엑스포 개최",
+      "bullets": [
+        "재경부 산하 기술개발기금(SDF)이 12월 31일 캄퐁톰 40여 개 중소기업과 금융기관을 연결해 대출 장벽 해소에 나섰습니다.",
+        "바탐방주에서는 지역 미식 관광과 중소 상공인 판로 확대를 위한 3일간의 크메르 푸드·디저트 엑스포가 열렸습니다.",
+        "푸르사트주도 2027년 착공 예정인 3대 지역 개발 프로젝트 예산·실행 체계를 정비 중입니다."
+      ],
+      "impact": "Rays Mekong 분석: 프놈펜 외 지방 거점 도시의 중소기업 금융 접근성과 로컬 관광 소비가 점진적으로 살아나고 있습니다."
+    },
+    "zh": {
+      "title": "柬埔寨财政部SDF助力40余家中小企业破解融资难，马德望举办高棉美食展",
+      "bullets": [
+        "财政部下属技能发展基金（SDF）于12月31日组织磅通省40余家企业与金融机构对接，疏通融资渠道。",
+        "马德望省同步举办为期三天的高棉美食与甜点博览会，助力本地餐饮创业与旅游推广。",
+        "菩萨省亦正在筹备2027年启动的三项重点公共服务与地方发展项目。"
+      ],
+      "impact": "Rays Mekong 分析：地方中小企业融资改善与特色展会显示金边以外省份的商业活力正在回暖。"
+    },
+    "km": {
+      "title": "មូលនិធិ SDF ជួយសហគ្រាសធុនតូច និងមធ្យម ជាង ៤០ ខណៈបាត់ដំបងរៀបចំពិព័រណ៍ម្ហូបខ្មែរ",
+      "bullets": [
+        "មូលនិធិ SDF ភ្ជាប់សហគ្រាសជាង ៤០ នៅកំពង់ធំជាមួយគ្រឹះស្ថានហិរញ្ញវត្ថុដើម្បីដោះស្រាយបញ្ហាហិរញ្ញប្បទាន។",
+        "ខេត្តបាត់ដំបងរៀបចំពិព័រណ៍ម្ហូប និងបង្អែមខ្មែររយៈពេល ៣ថ្ងៃ ដើម្បីទាក់ទាញភ្ញៀវទេសចរ។",
+        "ខេត្តពោធិ៍សាត់កំពុងត្រៀមគម្រោងអភិវឌ្ឍន៍សំខាន់ៗចំនួន ៣ សម្រាប់ឆ្នាំ ២០២៧។"
+      ],
+      "impact": "ការវិភាគ Rays Mekong៖ បង្ហាញពីការពង្រីកសកម្មភាពសេដ្ឋកិច្ច និងទេសចរណ៍តាមបណ្តាខេត្ត។"
+    }
+  },
+  {
+    "id": "news-korea-fitch-aa-busan-25m",
+    "category": "economy",
+    "date": "2026-12-31",
+    "source": "Korea · Ministry of Finance & Economy (MOFE)",
+    "en": {
+      "title": "South Korea: Fitch Affirms 'AA-' Rating as KRW/USD Closes at 1,333 & Busan Port Hits 25M TEUs",
+      "bullets": [
+        "Global agency Fitch affirmed South Korea's sovereign credit rating at 'AA-' with a Stable outlook.",
+        "Korea's KRW/USD closing rate stood at 1,333 won on Dec 30, while Nov all-industry production rose 0.6% MoM.",
+        "Busan Port handled a record 25 million TEUs—the highest volume in its 150-year history."
+      ],
+      "impact": "Rays Mekong Impact: A firmer Korean won around 1,333/USD lowers effective USD travel and living costs for Korean visitors and expats in Cambodia."
+    },
+    "ko": {
+      "title": "[한국] 피치, 한국 신용등급 'AA-(안정적)' 유지 · 원/달러 1,333원 · 부산항 2,500만 TEU 신기록",
+      "bullets": [
+        "국제 신용평가사 피치(Fitch)가 한국의 국가신용등급을 'AA-(안정적)'으로 유지했습니다.",
+        "12월 30일 기준 원/달러 종가는 1,333원을 기록했으며, 11월 전산업생산은 전월 대비 0.6% 증가했습니다.",
+        "부산항 컨테이너 물동량은 개항 150년 역사상 최대인 2,500만 TEU를 돌파했습니다."
+      ],
+      "impact": "Rays Mekong 분석: 원/달러 환율이 1,330원대까지 안정되면서 달러 경제권인 캄보디아 여행·송금·체류비 부담이 한결 가벼워졌습니다."
+    },
+    "zh": {
+      "title": "[韩国] 惠誉维持韩国“AA-”主权评级，韩元兑美元收报1,333，釜山港吞吐量创2,500万TEU新高",
+      "bullets": [
+        "国际评级机构惠誉维持韩国“AA-”主权信用评级，展望稳定。",
+        "12月30日韩元兑美元收盘报1,333韩元，11月韩国全产业产出环比增长0.6%。",
+        "釜山港集装箱吞吐量突破2,500万标准箱（TEU），创开港150年来历史纪录。"
+      ],
+      "impact": "Rays Mekong 分析：韩元走强至1,333区间降低了韩国游客与外派人士在美元流通的柬埔寨的出行及汇款成本。"
+    },
+    "km": {
+      "title": "[កូរ៉េ] Fitch រក្សាចំណាត់ថ្នាក់ឥណទានកូរ៉េ 'AA-' និងកំពង់ផែប៊ូសានឈានដល់ ២៥លាន TEU",
+      "bullets": [
+        "ទីភ្នាក់ងារ Fitch រក្សាចំណាត់ថ្នាក់ឥណទានកូរ៉េខាងត្បូងនៅកម្រិត 'AA-' ប្រកបដោយស្ថិរភាព។",
+        "អត្រាប្តូរប្រាក់វ៉ុន/ដុល្លារនៅថ្ងៃទី ៣០ ធ្នូ គឺ ១,៣៣៣ វ៉ុន។",
+        "កំពង់ផែប៊ូសានសម្រេចបានបរិមាណកុងតឺន័រខ្ពស់បំផុត ២៥លាន TEU ក្នុងប្រវត្តិសាស្ត្រ ១៥០ឆ្នាំ។"
+      ],
+      "impact": "ការវិភាគ Rays Mekong៖ ប្រាក់វ៉ុនរឹងមាំជួយសម្រួលដល់ភ្ញៀវទេសចរ និងវិនិយោគិនកូរ៉េនៅកម្ពុជា។"
+    }
+  },
+  {
+    "id": "news-kdi-korea-2027-growth-3-9",
+    "category": "economy",
+    "date": "2026-12-31",
+    "source": "Korea · KDI Economic Outlook",
+    "en": {
+      "title": "KDI Forecasts 3.9% Growth for South Korea in 2027 on AI & Semiconductor Export Boom",
+      "bullets": [
+        "Korea Development Institute (KDI) projects 3.9% GDP growth for South Korea in 2027 following 3.8% in 2026.",
+        "Exports are forecast to expand 8.1% in 2027 on strong global AI data-center and semiconductor demand.",
+        "Consumer inflation is projected to ease to 2.4% in 2027 as Dubai crude averages roughly $86/barrel."
+      ],
+      "impact": "Rays Mekong Impact: Stronger Korean outbound investment and corporate liquidity support CKFTA trade and Korean business expansion into ASEAN."
+    },
+    "ko": {
+      "title": "[한국] KDI, AI·반도체 수출 호조로 2027년 한국 경제 3.9% 성장 전망",
+      "bullets": [
+        "한국개발연구원(KDI)이 2026년 3.8%에 이어 2027년 한국 경제성장률을 3.9%로 전망했습니다.",
+        "글로벌 AI 데이터센터 투자와 반도체 수요에 힘입어 2027년 수출도 8.1%의 견조한 증가가 예상됩니다.",
+        "두바이유 안정(연평균 $86 수준)과 맞물려 2027년 소비자물가 상승률은 2.4%로 완만해질 전망입니다."
+      ],
+      "impact": "Rays Mekong 분석: 한국 기업의 투자 여력 회복은 한-캄 FTA 교역과 동남아 진출 프로젝트에도 긍정적 흐름으로 이어집니다."
+    },
+    "zh": {
+      "title": "[韩国] KDI预测受AI与半导体出口拉动，2027年韩国经济增长将达3.9%",
+      "bullets": [
+        "韩国开发研究院（KDI）预计继2026年增长3.8%后，2027年韩国GDP增速将达3.9%。",
+        "在全球AI算力基建与半导体需求带动下，2027年韩国出口预计保持8.1%的强劲增长。",
+        "随着迪拜原油均价回落至约86美元/桶，2027年韩国通胀有望缓和至2.4%。"
+      ],
+      "impact": "Rays Mekong 分析：韩国经济动能增强有利于扩大韩柬FTA双边贸易及韩企在东盟的商业布局。"
+    },
+    "km": {
+      "title": "[កូរ៉េ] KDI ព្យាករណ៍កំណើនសេដ្ឋកិច្ចកូរ៉េ ៣.៩% នៅឆ្នាំ ២០២៧ ដោយសារការនាំចេញ AI និងបន្ទះឈីប",
+      "bullets": [
+        "វិទ្យាស្ថាន KDI ព្យាករណ៍កំណើនសេដ្ឋកិច្ចកូរ៉េ ៣.៩% នៅឆ្នាំ ២០២៧ បន្ទាប់ពី ៣.៨% នៅឆ្នាំ ២០២៦។",
+        "ការនាំចេញរំពឹងថាកើន ៨.១% ដោយសារតម្រូវការមជ្ឈមណ្ឌលទិន្នន័យ AI និងបន្ទះឈីប។",
+        "អតិផរណាត្រូវបានព្យាករណ៍ថានឹងថយមក ២.៤% នៅឆ្នាំ ២០២៧។"
+      ],
+      "impact": "ការវិភាគ Rays Mekong៖ កំណើនសេដ្ឋកិច្ចកូរ៉េជួយគាំទ្រពាណិជ្ជកម្ម និងការវិនិយោគមកអាស៊ាន។"
+    }
+  },
+  {
+    "id": "news-adb-asia-2027-el-nino-oil",
+    "category": "travel",
+    "date": "2026-12-31",
+    "source": "Global / Asia · Asian Development Bank (ADB)",
+    "en": {
+      "title": "ADB Outlook: Developing Asia Holds 5.0% Growth for 2027 as Strong El Niño Hits Q1",
+      "bullets": [
+        "ADB's Dec 2026 Asian Development Outlook projects steady 5.0% GDP growth for Developing Asia in both 2026 and 2027.",
+        "Brent crude oil is forecast to ease from $97/barrel in 2026 to $85/barrel in 2027, helping airfare and freight.",
+        "However, NOAA and ADB warn a strong El Niño will persist through Jan–Mar 2027, affecting agriculture and hydropower."
+      ],
+      "impact": "Rays Mekong Impact: Lower 2027 oil prices are welcome news for regional flights, while El Niño means hotter dry-season afternoons in Cambodia."
+    },
+    "ko": {
+      "title": "[해외/아시아] ADB, 아시아 개도국 2027년 5.0% 성장 전망… 1분기 강한 엘니뇨 주의",
+      "bullets": [
+        "아시아개발은행(ADB) 12월 보고서가 아시아 개도국 성장률을 2026·2027년 모두 5.0%로 견조하게 유지했습니다.",
+        "브렌트유 평균 가격은 2026년 배럴당 $97에서 2027년 $85로 하락해 항공·물류비 부담이 줄어들 전망입니다.",
+        "다만 2027년 1~3월 강한 엘니뇨 지속으로 동남아 농업과 수력발전·건기 기온 상승에 대비가 필요합니다."
+      ],
+      "impact": "Rays Mekong 분석: 2027년 국제유가 안정은 동남아 항공권에 호재지만, 1~3월 캄보디아 건기 더위와 냉방비 관리를 미리 챙기세요."
+    },
+    "zh": {
+      "title": "[国际/亚洲] 亚开行维持2027年亚洲发展中经济体5.0%增长预期，警示一季度强厄尔尼诺",
+      "bullets": [
+        "亚洲开发银行（ADB）12月展望报告维持亚洲发展中经济体2026与2027年5.0%的稳健增长预期。",
+        "布伦特原油均价预计将从2026年的97美元/桶回落至2027年的85美元/桶，利好航空与物流成本。",
+        "但NOAA与ADB提醒，2027年1至3月强厄尔尼诺仍将持续，可能影响东南亚农业与水电供应。"
+      ],
+      "impact": "Rays Mekong 分析：油价回落利好2027年区域机票，但1至3月在柬出行与居家需做好更热旱季的防暑准备。"
+    },
+    "km": {
+      "title": "[អន្តរជាតិ] ADB ព្យាករណ៍កំណើនអាស៊ី ៥.០% នៅឆ្នាំ ២០២៧ ខណៈព្រមានពីបាតុភូត El Niño",
+      "bullets": [
+        "ធនាគារអភិវឌ្ឍន៍អាស៊ី (ADB) រក្សាការព្យាករណ៍កំណើនអាស៊ី ៥.០% សម្រាប់ឆ្នាំ ២០២៦ និង ២០២៧។",
+        "តម្លៃប្រេង Brent រំពឹងថានឹងថយពី $97 មក $85 ក្នុងមួយបារ៉ែលនៅឆ្នាំ ២០២៧។",
+        "បាតុភូត El Niño ខ្លាំងអាចបន្តដល់ខែមីនា ២០២៧ ដែលប៉ះពាល់ដល់កសិកម្ម និងអាកាសធាតុ។"
+      ],
+      "impact": "ការវិភាគ Rays Mekong៖ តម្លៃប្រេងថយជួយកាត់បន្ថយថ្លៃសំបុត្រយន្តហោះ ប៉ុន្តែគួរត្រៀមខ្លួនសម្រាប់អាកាសធាតុក្តៅ។"
+    }
+  },
+  {
+    "id": "news-asia-manufacturing-pmi-china-india",
+    "category": "economy",
+    "date": "2026-12-31",
+    "source": "Global / Asia · ADB / S&P Global PMI",
+    "en": {
+      "title": "Asia Manufacturing PMI Expands Across China (52.0), Thailand (54.8), Indonesia & Malaysia",
+      "bullets": [
+        "Manufacturing PMIs stayed above the 50 expansion threshold in six of eight major Asian economies tracked by ADB.",
+        "Thailand posted 54.8 and China's S&P Global Manufacturing PMI registered 52.0 with faster output growth.",
+        "India expanded 7.9% in Q3 2026 as electronics and engineering exports surged 23% YoY."
+      ],
+      "impact": "Rays Mekong Impact: Broad Asian factory expansion supports regional component flows through ASEAN and Cambodia's 39 SEZs."
+    },
+    "ko": {
+      "title": "[해외/아시아] 아시아 제조업 PMI 동반 확장… 태국 54.8 · 중국 52.0 · 인도 3분기 7.9% 성장",
+      "bullets": [
+        "ADB 집계 기준 아시아 주요 8개국 중 6개국 제조업 PMI가 기준선(50)을 웃돌며 확장세를 이어갔습니다.",
+        "태국이 54.8로 가장 높았고 중국 S&P 글로벌 제조업 PMI도 52.0으로 생산 확대가 뚜렷했습니다.",
+        "인도는 전자·엔지니어링 수출 급증(+23%)에 힘입어 3분기 7.9%의 높은 성장률을 기록했습니다."
+      ],
+      "impact": "Rays Mekong 분석: 아시아 전역의 제조업 업황 회복은 아세안 역내 부품 교역과 캄보디아 경제특구(SEZ) 가동률에 긍정적입니다."
+    },
+    "zh": {
+      "title": "[国际/亚洲] 亚洲制造业PMI普遍扩张：泰国54.8、中国52.0，印度三季度增长7.9%",
+      "bullets": [
+        "亚开行追踪的亚洲八大主要经济体中，有六个制造业PMI保持在50荣枯线以上的扩张区间。",
+        "泰国录得54.8的高位，中国标普全球制造业PMI为52.0，产出增速显著加快。",
+        "印度受电子与工程产品出口同比大增23%带动，三季度GDP实现7.9%增长。"
+      ],
+      "impact": "Rays Mekong 分析：亚洲制造业景气回升将带动东盟供应链及柬埔寨39个经济特区的订单活跃度。"
+    },
+    "km": {
+      "title": "[អន្តរជាតិ] សន្ទស្សន៍ផលិតកម្ម PMI អាស៊ីបន្តកើនឡើងនៅថៃ (៥៤.៨) ចិន (៥២.០) និងឥណ្ឌា",
+      "bullets": [
+        "សេដ្ឋកិច្ចអាស៊ី ៦ ក្នុងចំណោម ៨ រក្សាសន្ទស្សន៍ PMI លើសពី ៥០ ដែលបង្ហាញពីការពង្រីកផលិតកម្ម។",
+        "ថៃសម្រេចបាន ៥៤.៨ និងចិន ៥២.០ ជាមួយនឹងការកើនឡើងនៃទិន្នផល។",
+        "ឥណ្ឌាសម្រេចបានកំណើន ៧.៩% ក្នុងត្រីមាសទី ៣ ដោយសារការនាំចេញគ្រឿងអេឡិចត្រូនិក។"
+      ],
+      "impact": "ការវិភាគ Rays Mekong៖ ការងើបឡើងវិញនៃផលិតកម្មអាស៊ីជួយគាំទ្រតំបន់សេដ្ឋកិច្ចពិសេសនៅកម្ពុជា។"
+    }
+  },
+  {
     "id": "news-asean-5-1-growth",
     "category": "economy",
     "date": "2026-12-31",
