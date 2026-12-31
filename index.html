@@ -14,6 +14,8 @@
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <style>
     :root {
       --ink: #111827;
@@ -316,6 +318,18 @@
           </select>
           <input id="dining-search-input" type="text" class="flex-1 md:w-56 px-3.5 py-2 text-xs border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0f4c5c]" />
         </div>
+      </div>
+
+            <!-- Interactive Phnom Penh Live Mini-Map -->
+      <div class="mb-6 rounded-xl overflow-hidden border border-slate-200 bg-white shadow-sm">
+        <div class="px-4 py-2.5 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div class="flex items-center gap-2 font-bold">
+            <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+            <span id="map-header-title">Phnom Penh Interactive Map</span>
+          </div>
+          <span id="map-pin-count" class="text-[11px] text-slate-300"></span>
+        </div>
+        <div id="city-guide-map" class="w-full h-72 sm:h-80 z-10"></div>
       </div>
 
       <div id="dining-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
@@ -1531,22 +1545,27 @@
         } else {
           moreWrap.classList.add("hidden");
         }
+        updateCityMap(list);
         grid.innerHTML = visible.map(r => {
           const leftBadge = isRest ? (dt.cuisines[r.cuisine] || r.cuisine) : cg[r.type];
           const rightBadge = r.rating
-            ? `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[11px] font-extrabold">★ ${r.rating} (${r.reviews})</span>`
+            ? `<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[11px] font-extrabold">★ ${r.rating} (${r.reviews})</span>`
             : r.price
-              ? `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-emerald-400 text-slate-950 text-[11px] font-extrabold">${r.price}</span>`
-              : `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-white/90 text-slate-800 text-[11px] font-bold">${r.area || "Phnom Penh"}</span>`;
+              ? `<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-900 border border-emerald-200 text-[11px] font-extrabold">${r.price}</span>`
+              : `<span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[11px] font-bold">${r.area || "Phnom Penh"}</span>`;
+          const photoBlock = r.realPhoto
+            ? `<div class="relative aspect-[16/10] bg-slate-100 overflow-hidden"><img src="${r.realPhoto}" alt="${r.name}" loading="lazy" class="w-full h-full object-cover" /></div>`
+            : ``;
+          const locBtnLabel = state.lang === "ko" ? "지도 위치" : state.lang === "km" ? "មើលលើផែនទី" : "Locate";
           return `
           <article class="editorial-card rounded-xl overflow-hidden border border-slate-200 bg-white flex flex-col">
-            <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden">
-              <img src="${r.image}" alt="${r.name}" loading="lazy" class="w-full h-full object-cover" />
-              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-slate-900/85 text-white text-[11px] font-bold">${leftBadge}</span>
-              ${rightBadge}
-            </div>
+            ${photoBlock}
             <div class="p-4 flex-1 flex flex-col justify-between">
               <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-[#0f4c5c] text-white text-[10px] font-bold uppercase tracking-wide">${leftBadge}</span>
+                  ${rightBadge}
+                </div>
                 <h3 class="text-base font-extrabold text-slate-900 leading-snug mb-1.5">${r.name}</h3>
                 <p class="text-xs text-slate-600 leading-relaxed mb-3">${r[state.lang] || r.en}</p>
                 <div class="space-y-1 text-[11px] text-slate-500">
@@ -1555,13 +1574,79 @@
                   ${r.phone ? `<div>📞 ${r.phone}</div>` : ""}
                 </div>
               </div>
-              <div class="mt-4 pt-3 border-t border-slate-100">
-                <a href="${r.mapUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full py-2 px-3 rounded-lg bg-slate-900 hover:bg-[#0f4c5c] text-white text-xs font-bold transition">${dt.mapBtn}</a>
+              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-2">
+                <button type="button" data-focus-pin="${r.id}" class="flex-1 py-2 px-2.5 rounded-lg border border-slate-300 hover:border-[#0f4c5c] hover:text-[#0f4c5c] text-slate-700 text-xs font-bold transition">📍 ${locBtnLabel}</button>
+                <a href="${r.mapUrl}" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center py-2 px-2.5 rounded-lg bg-slate-900 hover:bg-[#0f4c5c] text-white text-xs font-bold transition">${dt.mapBtn}</a>
               </div>
             </div>
           </article>`;
         }).join("");
+
+        document.querySelectorAll("[data-focus-pin]").forEach(btn => {
+          btn.addEventListener("click", () => focusMapPin(btn.dataset.focusPin));
+        });
       }
+    }
+
+    let __ppMap = null;
+    let __ppMarkersLayer = null;
+    let __ppMarkerMap = {};
+
+    function updateCityMap(list) {
+      const el = document.getElementById("city-guide-map");
+      if (!el || typeof L === "undefined") return;
+      if (state.view !== "dining") return;
+      if (!__ppMap) {
+        __ppMap = L.map("city-guide-map", { scrollWheelZoom: false }).setView([11.558, 104.922], 13);
+        L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+          attribution: "&copy; OpenStreetMap &copy; CARTO",
+          maxZoom: 19
+        }).addTo(__ppMap);
+        __ppMarkersLayer = L.layerGroup().addTo(__ppMap);
+      }
+      setTimeout(() => { if (__ppMap) __ppMap.invalidateSize(); }, 80);
+
+      __ppMarkersLayer.clearLayers();
+      __ppMarkerMap = {};
+      const bounds = [];
+      list.slice(0, 180).forEach(r => {
+        if (!r.lat || !r.lng) return;
+        const marker = L.circleMarker([r.lat, r.lng], {
+          radius: 7,
+          fillColor: r.realPhoto ? "#d97706" : "#0f4c5c",
+          color: "#ffffff",
+          weight: 2,
+          opacity: 1,
+          fillOpacity: 0.9
+        });
+        const popupHtml = `
+          <div style="min-width:170px;font-family:Inter,sans-serif;">
+            <div style="font-weight:800;font-size:13px;color:#0f172a;margin-bottom:2px;">${r.name}</div>
+            <div style="font-size:11px;color:#475569;margin-bottom:6px;">${r.area || "Phnom Penh"}${r.rating ? " · ★ " + r.rating : ""}${r.price ? " · " + r.price : ""}</div>
+            <a href="${r.mapUrl}" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:4px 8px;background:#0f4c5c;color:#fff;border-radius:6px;font-size:11px;font-weight:700;text-decoration:none;">Google Maps →</a>
+          </div>
+        `;
+        marker.bindPopup(popupHtml);
+        marker.addTo(__ppMarkersLayer);
+        __ppMarkerMap[r.id] = marker;
+        bounds.push([r.lat, r.lng]);
+      });
+
+      const titleEl = document.getElementById("map-header-title");
+      const countEl = document.getElementById("map-pin-count");
+      if (titleEl) titleEl.textContent = state.lang === "ko" ? "프놈펜 실시간 인터랙티브 지도" : state.lang === "km" ? "ផែនទីភ្នំពេញផ្ទាល់" : "Phnom Penh Live Interactive Map";
+      if (countEl) countEl.textContent = `${bounds.length} pins`;
+      if (bounds.length > 0) {
+        try { __ppMap.fitBounds(bounds, { padding: [24, 24], maxZoom: 15 }); } catch (e) {}
+      }
+    }
+
+    function focusMapPin(id) {
+      const m = __ppMarkerMap[id];
+      if (!m || !__ppMap) return;
+      document.getElementById("city-guide-map").scrollIntoView({ behavior: "smooth", block: "center" });
+      __ppMap.setView(m.getLatLng(), 16, { animate: true });
+      m.openPopup();
     }
 
     function renderNews() {
