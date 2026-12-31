@@ -13,7 +13,7 @@
   <title>Rays Mekong research — Cambodia Living, Visa, Business &amp; Travel</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <style>
@@ -27,7 +27,7 @@
       --paper: #f9fafb;
     }
     body {
-      font-family: 'Pretendard', 'Inter', 'Noto Sans KR', 'Noto Sans Khmer', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Pretendard', 'Inter', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans Khmer', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--ink);
       background-color: #ffffff;
       word-break: keep-all;
@@ -86,6 +86,7 @@
         <div class="inline-flex rounded-md bg-slate-800 p-0.5 border border-slate-700" role="group" aria-label="Language Switcher">
           <button type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded text-[11px] font-semibold transition">EN</button>
           <button type="button" data-lang="ko" class="lang-btn px-2.5 py-1 rounded text-[11px] font-semibold transition">한국어</button>
+          <button type="button" data-lang="zh" class="lang-btn px-2.5 py-1 rounded text-[11px] font-semibold transition">中文</button>
           <button type="button" data-lang="km" class="lang-btn px-2.5 py-1 rounded text-[11px] font-semibold transition">ខ្មែរ</button>
         </div>
       </div>
@@ -751,6 +752,91 @@
         footerAdsNote: "Current /en/ route: Google AdSense Active",
         legalLabels: { about: "About Us", contact: "Contact", privacy: "Privacy Policy" }
       },
+      zh: {
+        brandTitle: "Rays Mekong research",
+        brandSub: "柬埔寨生活 · 签证 · 商业研究杂志",
+        route: "/zh/",
+        adStatus: "柬埔寨与东南亚研究专刊",
+        adActive: true,
+        nav: { all: "全部文章", news: "热点资讯", visa: "签证·入境", living: "生活·定居", business: "商业·投资", travel: "旅行", column: "作者专栏", dining: "城市指南", tools: "免费工具" },
+        dining: {
+          badge: "金边严选城市生活指南",
+          title: "金边餐厅与生活指南",
+          sub: "按中餐、韩餐、日料、西餐、高棉菜、咖啡馆、水疗与酒店筛选，支持实时地图定位与一键谷歌导航。",
+          searchPlaceholder: "搜索店名、区域（BKK、TTP、堆谷等）...",
+          countSuffix: "家",
+          empty: "没有符合筛选条件的地点。",
+          mapBtn: "打开谷歌地图 →",
+          cuisines: { all: "全部", korean: "韩餐", chinese: "中餐", japanese: "日料", western: "西餐", khmer: "高棉菜", vietnamese: "越南菜", indian: "印度菜", other: "其他亚洲菜" }
+        },
+        toolsCta: "签证计算器",
+        searchPlaceholder: "搜索签证、e-Arrival、金边、吴哥窟...",
+        clear: "清除",
+        sectionHeading: "最新深度报告",
+        countSuffix: "篇",
+        emptySearch: "未找到匹配的文章。",
+        resetFilters: "查看全部文章",
+        readMore: "阅读全文",
+        copyLink: "复制链接",
+        copied: "已复制到剪贴板！",
+        sidebarToolTag: "免费交互工具",
+        sidebarToolTitle: "2026 柬埔寨签证与入境费用计算器",
+        sidebarToolDesc: "一键估算旅游(T)与商务(E)官方签证费、免费e-Arrival申报、续签费用及逾期罚款。",
+        sidebarToolBtn: "立即打开计算器 →",
+        quickFactsTitle: "2026 柬埔寨入境核心速览",
+        quickFacts: [
+          "旅游电子签(T)：30美元全包 / 商务电子签(E)：35美元全包（2025年降费标准）",
+          "e-Arrival电子入境卡（arrival.gov.kh）：抵境前7天内必填 · 完全免费($0)",
+          "自2026年10月3日起取消护照实体贴纸 → 全面改发电子邮件v-Pass",
+          "旅游签(T)续签：金边移民局可续签1次30天（约45美元），最长停留60天"
+        ],
+        toolBadge: "已同步2026官方新规",
+        toolTitle: "柬埔寨签证与居留费用计算器",
+        toolSub: "选择签证类型与停留时长，立即计算官方费用及行前必备清单。",
+        backToMag: "← 返回杂志首页",
+        lblVisaType: "选择签证类型",
+        lblEntryMethod: "办理方式",
+        lblStayOption: "预计停留时间",
+        lblTravelers: "出行 / 申请人数",
+        visaOptions: [
+          { value: "T", label: "旅游签证 (Type T — 旅游·短期访问)" },
+          { value: "E_EB", label: "普通/商务签证 (Type E → EB 长期续签)" },
+          { value: "E_ER", label: "退休签证 (Type E → ER，年满55岁)" }
+        ],
+        entryOptions: [
+          { value: "evisa", label: "官方电子签 e-Visa (evisa.gov.kh · 3个工作日)" },
+          { value: "voa", label: "落地签 (机场/口岸美元现金支付)" }
+        ],
+        stayOptions: [
+          { value: "30", label: "30天以内（单次入境）" },
+          { value: "60", label: "31–60天（含1次30天旅游续签）" },
+          { value: "long", label: "3–12个月（E签境内长期续签）" }
+        ],
+        overstayTitle: "逾期停留（Overstay）提醒",
+        overstayDesc: "签证过期后逾期停留每天罚款10美元，逾期超过30天还需另付30美元出境签。停留45天时合法续签（约45美元）比15天逾期罚款（150美元）节省105美元。",
+        checklistTitle: "出发前必备核对清单",
+        checklistItems: [
+          { id: "passport", text: "确认护照剩余有效期不少于6个月" },
+          { id: "earrival", text: "抵达前7天内在 arrival.gov.kh 免费提交 e-Arrival" },
+          { id: "vpass", text: "保存电子签批准函PDF或电子邮件 v-Pass 确认件" },
+          { id: "usd", text: "如办落地签，备好崭新无破损、无涂写的美元现金" },
+          { id: "return", text: "保存返程/续程机票及首晚酒店地址" }
+        ],
+        resultHeader: "预计官方总费用",
+        resultSubSuffix: "人 · 美元 (USD)",
+        breakdownLabels: {
+          entry: "官方入境签证费",
+          earrival: "柬埔寨 e-Arrival 入境卡 (arrival.gov.kh)",
+          ext: "旅游签30天续签预估（金边移民局）",
+          free: "$0（免费）"
+        },
+        copyCalcBtn: "复制计算结果摘要",
+        footerDesc: "以英语、韩语、中文与高棉语四语发行的独立研究网络杂志，专注柬埔寨及东南亚生活、签证、商业、美食与旅行。",
+        footerTrust: "关于与政策",
+        footerLang: "多语言架构",
+        footerAdsNote: "当前 /zh/ 路径：Google AdSense 正常展示",
+        legalLabels: { about: "关于我们 (About)", contact: "联系合作 (Contact)", privacy: "隐私政策 (Privacy Policy)" }
+      },
       km: {
         brandTitle: "Rays Mekong research",
         brandSub: "ទស្សនាវដ្តី ជីវិត ទិដ្ឋាការ និងធុរកិច្ចកម្ពុជា",
@@ -1009,6 +1095,13 @@
             "We pair verified policy guides with free interactive tools—such as our Cambodia Visa & Entry Cost Calculator—so readers can plan accurately."
           ]
         },
+        zh: {
+          title: "关于 Rays Mekong research",
+          paragraphs: [
+            "Rays Mekong research 是一份以英语、韩语、中文和高棉语四语发行的独立数字研究杂志，专注柬埔寨及东南亚签证政策、定居生活、商业投资与旅行信息。",
+            "我们将经过核实的实务指南与免费交互计算器相结合，帮助读者更清晰地规划行程与业务。"
+          ]
+        },
         km: {
           title: "អំពី Rays Mekong research (About Us)",
           paragraphs: [
@@ -1030,6 +1123,13 @@
           paragraphs: [
             "For editorial corrections, affiliate partnerships, or direct local sponsorships on our Khmer (/km/) edition, reach our editorial desk.",
             "Editorial & Sponsor Desk: editor@raysmekong.example (replace with your verified domain email upon deployment)."
+          ]
+        },
+        zh: {
+          title: "联系与合作 (Contact)",
+          paragraphs: [
+            "如需内容勘误、商业合作或高棉语版块（/km/）本地品牌直投广告，欢迎通过编辑部邮箱与我们联系。",
+            "编辑与合作邮箱：editor@raysmekong.example"
           ]
         },
         km: {
@@ -1055,6 +1155,14 @@
             "Rays Mekong research respects your privacy. On our supported-language routes (/en/ and /ko/), third-party vendors, including Google AdSense, use cookies to serve ads based on prior visits to this website or other websites.",
             "Users may opt out of personalized advertising via Google Ads Settings. In strict compliance with Google Publisher Policies, no Google AdSense code is loaded on Khmer (/km/) pages.",
             "All inputs in our interactive Visa Calculator and Checklist run locally in your browser and are never transmitted to external servers."
+          ]
+        },
+        zh: {
+          title: "隐私政策 (Privacy Policy · 符合 Google AdSense 规范)",
+          paragraphs: [
+            "Rays Mekong research 重视访客隐私。在英语（/en/）、韩语（/ko/）及中文（/zh/）页面，包括 Google AdSense 在内的第三方广告服务商可能使用 Cookie 展示相关广告。",
+            "您可随时在 Google 广告设置中管理或关闭个性化广告。依据 Google 发布商政策，高棉语（/km/）页面不加载任何 Google AdSense 广告代码。",
+            "本站签证、汇率与预算计算器均在您的浏览器本地运行，不会向外部服务器上传输入数据。"
           ]
         },
         km: {
@@ -1133,11 +1241,15 @@
       const isKm = state.lang === "km";
       if (!isKm) {
         const label = state.lang === "ko"
-          ? "Google AdSense 반응형 광고 영역 (EN/KO 자동 활성화)"
-          : "Google AdSense Responsive Display Slot (Active on /en/ & /ko/)";
+          ? "Google AdSense 반응형 광고 영역 (EN/KO/ZH 자동 활성화)"
+          : state.lang === "zh"
+            ? "Google AdSense 自适应广告位（/en/ · /ko/ · /zh/ 自动启用）"
+            : "Google AdSense Responsive Display Slot (Active on /en/, /ko/ & /zh/)";
         const sub = state.lang === "ko"
           ? "승인 후 data-ad-client=\"ca-pub-XXXX\" 1줄만 연결하면 즉시 노출"
-          : "Connect your ca-pub-XXXX ID after approval to serve live ads";
+          : state.lang === "zh"
+            ? "审核通过后填入 ca-pub-XXXX 即可正式展示广告"
+            : "Connect your ca-pub-XXXX ID after approval to serve live ads";
         const pad = slotType === "top" ? "py-4 px-5" : "py-8 px-4";
         return `
           <div class="ad-slot-adsense rounded-lg ${pad} text-center">
@@ -1180,6 +1292,10 @@
           { value: "30", label: "Up to 30 days (Single entry · No extension)", fee: 0, multi: false },
           { value: "60", label: "31–60 days (1x 30-day extension · ~$45)", fee: 45, multi: false }
         ],
+        zh: [
+          { value: "30", label: "30天以内（单次入境 · 无需续签）", fee: 0, multi: false },
+          { value: "60", label: "31–60天（含1次30天旅游续签 · 约$45）", fee: 45, multi: false }
+        ],
         km: [
           { value: "30", label: "រហូតដល់ ៣០ថ្ងៃ (ចូលម្តង · មិនបន្ត)", fee: 0, multi: false },
           { value: "60", label: "៣១–៦០ថ្ងៃ (បន្ត ៣០ថ្ងៃ ១ដង · ប្រហែល $45)", fee: 45, multi: false }
@@ -1199,6 +1315,13 @@
           { value: "ext3", label: "+3 Months Extension (Single entry · ~$80)", fee: 80, multi: false },
           { value: "ext6", label: "+6 Months Extension (Multiple entry · ~$155)", fee: 155, multi: true },
           { value: "ext12", label: "+12 Months Extension (Multiple entry · ~$290)", fee: 290, multi: true }
+        ],
+        zh: [
+          { value: "30", label: "30天以内（仅入境签 · 不续签）", fee: 0, multi: false },
+          { value: "ext1", label: "+1个月续签（单次入境 · 约$45）", fee: 45, multi: false },
+          { value: "ext3", label: "+3个月续签（单次入境 · 约$80）", fee: 80, multi: false },
+          { value: "ext6", label: "+6个月续签（多次往返 · 约$155）", fee: 155, multi: true },
+          { value: "ext12", label: "+12个月续签（多次往返 · 约$290）", fee: 290, multi: true }
         ],
         km: [
           { value: "30", label: "រហូតដល់ ៣០ថ្ងៃ (ទិដ្ឋាការចូលតែប៉ុណ្ណោះ)", fee: 0, multi: false },
@@ -1245,15 +1368,19 @@
         ? t.breakdownLabels.ext
         : state.lang === "ko"
           ? `현지 비자 연장 예상 (${selectedStay.value.replace("ext", "")}개월 · 에이전시 기준)`
-          : state.lang === "km"
-            ? `ការបន្តទិដ្ឋាការ (${selectedStay.value.replace("ext", "")}ខែ · ប៉ាន់ស្មាន)`
-            : `In-Country Extension (${selectedStay.value.replace("ext", "")}m · Est. via agent)`;
+          : state.lang === "zh"
+            ? `境内签证续签预估（${selectedStay.value.replace("ext", "")}个月 · 代理参考价）`
+            : state.lang === "km"
+              ? `ការបន្តទិដ្ឋាការ (${selectedStay.value.replace("ext", "")}ខែ · ប៉ាន់ស្មាន)`
+              : `In-Country Extension (${selectedStay.value.replace("ext", "")}m · Est. via agent)`;
 
       const entryTypeLabel = state.lang === "ko"
         ? (selectedStay.multi ? "복수 입국 허용 (Multiple Entry)" : "단수 입국 (Single Entry)")
-        : state.lang === "km"
-          ? (selectedStay.multi ? "ចេញចូលច្រើនដង (Multiple Entry)" : "ចូលម្តង (Single Entry)")
-          : (selectedStay.multi ? "Multiple Entry Allowed" : "Single Entry Only");
+        : state.lang === "zh"
+          ? (selectedStay.multi ? "允许多次往返 (Multiple Entry)" : "单次入境 (Single Entry)")
+          : state.lang === "km"
+            ? (selectedStay.multi ? "ចេញចូលច្រើនដង (Multiple Entry)" : "ចូលម្តង (Single Entry)")
+            : (selectedStay.multi ? "Multiple Entry Allowed" : "Single Entry Only");
 
       let breakdownHtml = `
         <div class="flex justify-between gap-2">
@@ -1275,7 +1402,7 @@
       }
       breakdownHtml += `
         <div class="flex justify-between gap-2 pt-2 border-t border-slate-100 text-xs">
-          <dt class="text-slate-500">${state.lang === "ko" ? "입국 유형" : state.lang === "km" ? "ប្រភេទចូល" : "Entry Type"}</dt>
+          <dt class="text-slate-500">${state.lang === "ko" ? "입국 유형" : state.lang === "zh" ? "入境类型" : state.lang === "km" ? "ប្រភេទចូល" : "Entry Type"}</dt>
           <dd class="font-semibold ${selectedStay.multi ? "text-emerald-700" : "text-slate-700"}">${entryTypeLabel}</dd>
         </div>
       `;
@@ -1285,18 +1412,24 @@
       if (visaType === "E_EB") {
         ruleNote = state.lang === "ko"
           ? "EB(비즈니스/취업) 안내: 6개월(약 $145~$163)·12개월(약 $285~$300) 연장 시 복수 입국이 가능합니다. 고용계약서·초청장이 필요하며, 실제 취업/사업 시 연간 워크퍼밋(약 $130, FWCMS)이 별도입니다."
+          : state.lang === "zh"
+          ? "EB 商务/工作续签提示：6个月（约$145–$163）及12个月（约$285–$300）续签享多次往返，需提供雇佣合同或公司证明，在柬工作另需办理年度工作证（约$130）。"
           : state.lang === "en"
           ? "EB Business/Work Note: 6-month (~$145–$163) and 12-month (~$285–$300 via agent) extensions allow multiple entry. Employment/company letter required; a separate annual Work Permit (~$130 via FWCMS) applies if working."
           : "សម្គាល់ EB៖ ការបន្ត ៦ខែ (~$155) និង ១២ខែ (~$290) អនុញ្ញាតឱ្យចេញចូលច្រើនដង។ ត្រូវការលិខិតការងារ និងប័ណ្ណការងារប្រចាំឆ្នាំ (~$130) ដាច់ដោយឡែក។";
       } else if (visaType === "E_ER") {
         ruleNote = state.lang === "ko"
           ? "ER(은퇴) 안내: 만 55세 이상 신청 가능하며 연금·자금 증빙이 필요합니다. 6개월(약 $155)·12개월(약 $290) 연장 시 복수 입국이 허용됩니다."
+          : state.lang === "zh"
+          ? "ER 退休续签提示：适用于年满55岁且具备养老金或存款证明的申请人，6个月（约$155）及12个月（约$290）续签享多次往返。"
           : state.lang === "en"
           ? "ER Retirement Note: Available to applicants aged 55+ with proof of pension or savings. 6-month (~$155) and 12-month (~$290) extensions grant multiple entry."
           : "សម្គាល់ ER៖ សម្រាប់អ្នកមានអាយុ ៥៥ឆ្នាំឡើងទៅ ដោយមានភស្តុតាងប្រាក់សោធន ឬប្រាក់សន្សំ។ ការបន្ត ៦ខែ និង ១២ខែ អាចចេញចូលច្រើនដង។";
       } else {
         ruleNote = state.lang === "ko"
           ? "관광 비자(Type T): 최대 60일(30일 기본 + 1회 30일 연장)까지만 체류 가능하며 현지에서 장기 비자로 전환할 수 없습니다. 2026년 10월부터 여권 스티커 없이 이메일 v-Pass로 발급됩니다."
+          : state.lang === "zh"
+          ? "旅游签证（Type T）：最长停留60天（30天+1次30天续签），不可在境内转为长期签证。2026年10月起改发电子邮件 v-Pass。"
           : state.lang === "en"
           ? "Tourist Visa (Type T): 60-day maximum (30 days + one 30-day extension) and cannot be converted to long-term visas in-country. Issued digitally as an email v-Pass since Oct 2026."
           : "ទិដ្ឋាការទេសចរណ៍ (Type T)៖ អាចស្នាក់នៅអតិបរមា ៦០ថ្ងៃ (៣០ថ្ងៃ + បន្ត ៣០ថ្ងៃ ១ដង) និងមិនអាចប្តូរទៅទិដ្ឋាការរយៈពេលវែងបានទេ។";
@@ -1334,7 +1467,7 @@
     function renderArticles() {
       const t = UI[state.lang];
       const heroArt = ARTICLES.find(a => a.featured) || ARTICLES[0];
-      const heroData = heroArt[state.lang];
+      const heroData = heroArt[state.lang] || heroArt.en;
 
       const heroEl = document.getElementById("hero-container");
       if (state.category === "all" && !state.search.trim()) {
@@ -1370,7 +1503,7 @@
       const filtered = ARTICLES.filter(a => {
         if (state.category !== "all" && a.category !== state.category) return false;
         if (!q) return true;
-        const d = a[state.lang];
+        const d = a[state.lang] || a.en;
         return d.title.toLowerCase().includes(q) || d.summary.toLowerCase().includes(q) || d.tags.some(tg => tg.toLowerCase().includes(q));
       });
 
@@ -1384,7 +1517,7 @@
       } else {
         empty.classList.add("hidden");
         grid.innerHTML = filtered.map(a => {
-          const d = a[state.lang];
+          const d = a[state.lang] || a.en;
           return `
             <article data-open-article="${a.id}" class="editorial-card cursor-pointer rounded-xl overflow-hidden border border-slate-200 bg-white flex flex-col">
               <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
@@ -1419,15 +1552,17 @@
       if (!art) return;
       state.activeArticleId = id;
       const t = UI[state.lang];
-      const d = art[state.lang];
+      const d = art[state.lang] || art.en;
 
       document.getElementById("modal-category-badge").textContent = t.nav[art.category];
       document.getElementById("modal-copy-btn").textContent = t.copyLink;
       const colDisclaimer = art.category === "column"
         ? (state.lang === "ko"
             ? "※ 본 칼럼(Ray's Column)은 작성자 개인의 생각과 제언을 담은 글이며, 특정 기관이나 정부의 공식 입장이 아닙니다."
-            : state.lang === "km"
-              ? "សម្គាល់៖ អត្ថបទ Ray's Column នេះជាទស្សនៈ និងគំនិតផ្ទាល់ខ្លួនរបស់អ្នកនិពន្ធ មិនមែនជាជំហរផ្លូវការរបស់ស្ថាប័ន ឬរដ្ឋាភិបាលណាមួយឡើយ។"
+            : state.lang === "zh"
+              ? "※ 本专栏（Ray's Column）仅代表作者个人观点与建议，不代表任何政府或机构的官方立场。"
+              : state.lang === "km"
+                ? "សម្គាល់៖ អត្ថបទ Ray's Column នេះជាទស្សនៈ និងគំនិតផ្ទាល់ខ្លួនរបស់អ្នកនិពន្ធ មិនមែនជាជំហរផ្លូវការរបស់ស្ថាប័ន ឬរដ្ឋាភិបាលណាមួយឡើយ។"
               : "Editor's Note: Ray's Column reflects the personal opinions and perspectives of the author and does not represent the official position of any government or institution.")
         : "";
       const disclaimerBanner = colDisclaimer
@@ -1464,7 +1599,7 @@
         <div class="pt-2"><a href="${art.url || ('articles/' + art.id + '.html')}" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0f4c5c] hover:underline">Open standalone SEO page ↗</a></div>
         <div class="pt-3">${renderAdSlot("inline")}</div>
         <div class="pt-4 border-t border-slate-200">
-          <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">${state.lang === "ko" ? "관련 리포트" : state.lang === "km" ? "អត្ថបទពាក់ព័ន្ធ" : "Related Reports"}</div>
+          <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">${state.lang === "ko" ? "관련 리포트" : state.lang === "zh" ? "相关深度报告" : state.lang === "km" ? "អត្ថបទពាក់ព័ន្ធ" : "Related Reports"}</div>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
             ${ARTICLES.filter(x => x.id !== art.id).slice(0, 3).map(rel => `
               <button type="button" data-rel-id="${rel.id}" class="text-left p-2.5 rounded-lg border border-slate-200 hover:border-[#0f4c5c] transition">
@@ -1501,6 +1636,7 @@
     const CG_LABELS = {
       en: { restaurants: "Restaurants", cafe: "Cafes", spa: "Spa & Massage", hotel: "Hotels", bar: "Bars & Lounges", title: "Phnom Penh City Guide", sub: "Explore verified Phnom Penh restaurants, cafes, spas, hotels, and bars with direct Google Maps links." },
       ko: { restaurants: "레스토랑", cafe: "카페", spa: "스파·마사지", hotel: "호텔", bar: "바·라운지", title: "프놈펜 시티 가이드", sub: "검증된 프놈펜 레스토랑·카페·스파·호텔·바 정보를 지역별 필터와 구글 지도로 한눈에 확인하세요." },
+      zh: { restaurants: "餐厅美食", cafe: "咖啡馆", spa: "水疗按摩", hotel: "酒店住宿", bar: "酒吧酒廊", title: "金边城市生活指南", sub: "按区域筛选金边精选餐厅、咖啡馆、水疗、酒店与酒吧，支持实时地图定位与谷歌导航。" },
       km: { restaurants: "ភោជនីយដ្ឋាន", cafe: "ហាងកាហ្វេ", spa: "ស្ប៉ា និងម៉ាស្សា", hotel: "សណ្ឋាគារ", bar: "បារ និងឡោនជ៍", title: "មគ្គុទ្ទេសក៍ទីក្រុងភ្នំពេញ", sub: "ស្វែងរកភោជនីយដ្ឋាន ហាងកាហ្វេ ស្ប៉ា សណ្ឋាគារ និងបារនៅភ្នំពេញ។" }
     };
 
@@ -1569,7 +1705,7 @@
         const remaining = list.length - visible.length;
         if (remaining > 0) {
           moreWrap.classList.remove("hidden");
-          moreBtn.textContent = state.lang === "ko" ? `더 보기 (+${remaining}곳 남음)` : state.lang === "km" ? `បង្ហាញបន្ថែម (+${remaining})` : `Load More (+${remaining} remaining)`;
+          moreBtn.textContent = state.lang === "ko" ? `더 보기 (+${remaining}곳 남음)` : state.lang === "zh" ? `加载更多（剩余 ${remaining} 家）` : state.lang === "km" ? `បង្ហាញបន្ថែម (+${remaining})` : `Load More (+${remaining} remaining)`;
         } else {
           moreWrap.classList.add("hidden");
         }
@@ -1584,7 +1720,7 @@
           const photoBlock = r.realPhoto
             ? `<div class="relative aspect-[16/10] bg-slate-100 overflow-hidden"><img src="${r.realPhoto}" alt="${r.name}" loading="lazy" class="w-full h-full object-cover" /></div>`
             : ``;
-          const locBtnLabel = state.lang === "ko" ? "지도 위치" : state.lang === "km" ? "មើលលើផែនទី" : "Locate";
+          const locBtnLabel = state.lang === "ko" ? "지도 위치" : state.lang === "zh" ? "地图定位" : state.lang === "km" ? "មើលលើផែនទី" : "Locate";
           return `
           <article class="editorial-card rounded-xl overflow-hidden border border-slate-200 bg-white flex flex-col">
             ${photoBlock}
@@ -1671,7 +1807,7 @@
 
         const titleEl = document.getElementById("map-header-title");
         const countEl = document.getElementById("map-pin-count");
-        if (titleEl) titleEl.textContent = state.lang === "ko" ? "프놈펜 실시간 인터랙티브 지도" : state.lang === "km" ? "ផែនទីភ្នំពេញផ្ទាល់" : "Phnom Penh Live Interactive Map";
+        if (titleEl) titleEl.textContent = state.lang === "ko" ? "프놈펜 실시간 인터랙티브 지도" : state.lang === "zh" ? "金边实时交互地图" : state.lang === "km" ? "ផែនទីភ្នំពេញផ្ទាល់" : "Phnom Penh Live Interactive Map";
         if (countEl) countEl.textContent = `${bounds.length} pins`;
 
         if (bounds.length > 0) {
@@ -1698,6 +1834,7 @@
       const labels = {
         en: { badge: "Daily Hot Issue Briefing", title: "Cambodia & ASEAN Issue News", sub: "Curated 3-line summaries and practical impact analysis for residents, travelers, and investors.", all: "All Issues", cambodia: "Cambodia", economy: "ASEAN & Economy", travel: "Travel & Infra", barTitle: "Today's Top Issues", viewAll: "View all news →" },
         ko: { badge: "매일 업데이트 이슈 브리핑", title: "캄보디아 · 동남아 핫이슈 뉴스", sub: "핵심 3줄 요약과 프놈펜 거주자·여행자·투자자 관점의 실전 영향 분석을 정리합니다.", all: "전체 이슈", cambodia: "캄보디아", economy: "경제·ASEAN", travel: "여행·인프라", barTitle: "오늘의 핵심 이슈 브리핑", viewAll: "이슈 뉴스 전체 보기 →" },
+        zh: { badge: "每日热点资讯速递", title: "柬埔寨与东南亚热点新闻", sub: "精选三点核心摘要及面向在柬居民、旅客与投资者的实用影响分析。", all: "全部资讯", cambodia: "柬埔寨", economy: "经济·东盟", travel: "旅行·基建", barTitle: "今日核心热点简报", viewAll: "查看全部热点资讯 →" },
         km: { badge: "សង្ខេបព័ត៌មានប្រចាំថ្ងៃ", title: "ព័ត៌មានសំខាន់ៗ កម្ពុជា និងអាស៊ាន", sub: "សង្ខេបខ្លីៗ ៣ចំណុច និងការវិភាគផលប៉ះពាល់ជាក់ស្តែងសម្រាប់អ្នករស់នៅ និងអ្នកដំណើរ។", all: "ទាំងអស់", cambodia: "កម្ពុជា", economy: "សេដ្ឋកិច្ច និងអាស៊ាន", travel: "ទេសចរណ៍", barTitle: "ព័ត៌មានសំខាន់ថ្ងៃនេះ", viewAll: "មើលព័ត៌មានទាំងអស់ →" }
       }[l];
 
@@ -1754,16 +1891,16 @@
 
     function renderLiveWidgetAndTop5() {
       const l = state.lang;
-      document.getElementById("live-widget-title").textContent = l === "ko" ? "프놈펜 라이브 브리핑" : l === "km" ? "ព័ត៌មានភ្នំពេញផ្ទាល់" : "Phnom Penh Live Briefing";
-      document.getElementById("live-weather-lbl").textContent = l === "ko" ? "현재 시즌" : l === "km" ? "រដូវកាល" : "Season";
-      document.getElementById("live-weather-sub").textContent = l === "ko" ? "건기 · 맑음 (최적기)" : l === "km" ? "រដូវប្រាំង · មេឃស្រឡះ" : "Dry Season · Clear";
-      document.getElementById("live-fx-lbl").textContent = l === "ko" ? "기준 환율" : l === "km" ? "អត្រាប្តូរប្រាក់" : "Ref. Rate";
-      document.getElementById("live-holiday-lbl").textContent = l === "ko" ? "다가오는 캄보디아 공휴일" : l === "km" ? "ថ្ងៃឈប់សម្រាកខាងមុខ" : "Upcoming Cambodia Holidays";
+      document.getElementById("live-widget-title").textContent = l === "ko" ? "프놈펜 라이브 브리핑" : l === "zh" ? "金边实时简报" : l === "km" ? "ព័ត៌មានភ្នំពេញផ្ទាល់" : "Phnom Penh Live Briefing";
+      document.getElementById("live-weather-lbl").textContent = l === "ko" ? "현재 시즌" : l === "zh" ? "当前季节" : l === "km" ? "រដូវកាល" : "Season";
+      document.getElementById("live-weather-sub").textContent = l === "ko" ? "건기 · 맑음 (최적기)" : l === "zh" ? "旱季 · 晴朗舒适" : l === "km" ? "រដូវប្រាំង · មេឃស្រឡះ" : "Dry Season · Clear";
+      document.getElementById("live-fx-lbl").textContent = l === "ko" ? "기준 환율" : l === "zh" ? "参考汇率" : l === "km" ? "អត្រាប្តូរប្រាក់" : "Ref. Rate";
+      document.getElementById("live-holiday-lbl").textContent = l === "ko" ? "다가오는 캄보디아 공휴일" : l === "zh" ? "柬埔寨近期法定假日" : l === "km" ? "ថ្ងៃឈប់សម្រាកខាងមុខ" : "Upcoming Cambodia Holidays";
 
       const holidays = [
-        { date: "2027-01-01", en: "New Year's Day", ko: "신정 (New Year)", km: "ទិវាចូលឆ្នាំសកល" },
-        { date: "2027-01-07", en: "Victory Day", ko: "승전기념일 (Jan 7)", km: "ទិវាជ័យជម្នះ ៧ មករា" },
-        { date: "2027-04-14", en: "Khmer New Year", ko: "크메르 신년 (쫄츠남)", km: "ពិធីបុណ្យចូលឆ្នាំខ្មែរ" }
+        { date: "2027-01-01", en: "New Year's Day", ko: "신정 (New Year)", zh: "元旦 (New Year)", km: "ទិវាចូលឆ្នាំសកល" },
+        { date: "2027-01-07", en: "Victory Day", ko: "승전기념일 (Jan 7)", zh: "胜利日 (1月7日)", km: "ទិវាជ័យជម្នះ ៧ មករា" },
+        { date: "2027-04-14", en: "Khmer New Year", ko: "크메르 신년 (쫄츠남)", zh: "柬埔寨新年 (宋干节)", km: "ពិធីបុណ្យចូលឆ្នាំខ្មែរ" }
       ];
       const now = new Date();
       document.getElementById("live-holiday-list").innerHTML = holidays.map(h => {
@@ -1771,7 +1908,7 @@
         return `<div class="flex items-center justify-between"><span class="text-slate-200">${h[l]}</span><span class="font-mono font-bold text-amber-300">D-${diff}</span></div>`;
       }).join("");
 
-      document.getElementById("top5-title").textContent = l === "ko" ? "인기 리포트 TOP 5" : l === "km" ? "អត្ថបទពេញនិយម TOP 5" : "Top 5 Popular Reports";
+      document.getElementById("top5-title").textContent = l === "ko" ? "인기 리포트 TOP 5" : l === "zh" ? "热门报告 TOP 5" : l === "km" ? "អត្ថបទពេញនិយម TOP 5" : "Top 5 Popular Reports";
       document.getElementById("top5-list").innerHTML = ARTICLES.slice(0, 5).map((a, i) => `
         <li data-top5-id="${a.id}" class="cursor-pointer group flex items-start gap-2.5">
           <span class="font-extrabold text-[#0f4c5c] text-sm leading-none mt-0.5">${i + 1}</span>
@@ -1788,6 +1925,7 @@
       const tabLabels = {
         en: { visa: "Visa Calculator", fx: "USD / KHR / KRW Currency", budget: "Trip & Living Budget" },
         ko: { visa: "비자 비용 계산기", fx: "달러·리엘·원화 환율", budget: "여행·한달살기 예산" },
+        zh: { visa: "签证费用计算器", fx: "美元/瑞尔/韩元汇率", budget: "旅行与月度预算" },
         km: { visa: "គណនាទិដ្ឋាការ", fx: "ប្តូរប្រាក់ USD/KHR", budget: "គណនាថវិកាធ្វើដំណើរ" }
       }[l];
       document.querySelectorAll(".tool-subtab").forEach(btn => {
@@ -1802,12 +1940,12 @@
       });
 
       // FX & Change
-      document.getElementById("fx-title").textContent = l === "ko" ? "USD ↔ KHR(리엘) ↔ KRW 환율 계산기" : l === "km" ? "ឧបករណ៍ប្តូរប្រាក់ USD / KHR / KRW" : "USD ↔ KHR (Riel) ↔ KRW Converter";
-      document.getElementById("fx-change-title").textContent = l === "ko" ? "프놈펜 달러 결제 · 리엘 거스름돈 계산" : l === "km" ? "គណនាប្រាក់អាប់ដុល្លារ និងរៀល" : "Phnom Penh Street Change Helper";
-      document.getElementById("fx-bill-lbl").textContent = l === "ko" ? "결제 금액 (USD)" : l === "km" ? "តម្លៃទំនិញ (USD)" : "Bill Amount (USD)";
-      document.getElementById("fx-paid-lbl").textContent = l === "ko" ? "낸 현금 (USD)" : l === "km" ? "ប្រាក់ដែលបានបង់ (USD)" : "Cash Paid (USD)";
-      document.getElementById("fx-out-label").textContent = l === "ko" ? "환산 결과" : l === "km" ? "លទ្ធផលប្តូរប្រាក់" : "Converted Amount";
-      document.getElementById("fx-change-out-lbl").textContent = l === "ko" ? "받을 거스름돈" : l === "km" ? "ប្រាក់អាប់ត្រូវទទួល" : "Change Due";
+      document.getElementById("fx-title").textContent = l === "ko" ? "USD ↔ KHR(리엘) ↔ KRW 환율 계산기" : l === "zh" ? "美元 ↔ 瑞尔 (KHR) ↔ 韩元汇率换算器" : l === "km" ? "ឧបករណ៍ប្តូរប្រាក់ USD / KHR / KRW" : "USD ↔ KHR (Riel) ↔ KRW Converter";
+      document.getElementById("fx-change-title").textContent = l === "ko" ? "프놈펜 달러 결제 · 리엘 거스름돈 계산" : l === "zh" ? "金边美元付款 · 瑞尔找零助手" : l === "km" ? "គណនាប្រាក់អាប់ដុល្លារ និងរៀល" : "Phnom Penh Street Change Helper";
+      document.getElementById("fx-bill-lbl").textContent = l === "ko" ? "결제 금액 (USD)" : l === "zh" ? "消费金额 (USD)" : l === "km" ? "តម្លៃទំនិញ (USD)" : "Bill Amount (USD)";
+      document.getElementById("fx-paid-lbl").textContent = l === "ko" ? "낸 현금 (USD)" : l === "zh" ? "支付现金 (USD)" : l === "km" ? "ប្រាក់ដែលបានបង់ (USD)" : "Cash Paid (USD)";
+      document.getElementById("fx-out-label").textContent = l === "ko" ? "환산 결과" : l === "zh" ? "换算结果" : l === "km" ? "លទ្ធផលប្តូរប្រាក់" : "Converted Amount";
+      document.getElementById("fx-change-out-lbl").textContent = l === "ko" ? "받을 거스름돈" : l === "zh" ? "应收找零" : l === "km" ? "ប្រាក់អាប់ត្រូវទទួល" : "Change Due";
 
       const usd = Number(document.getElementById("fx-usd").value) || 0;
       const khrRate = Number(document.getElementById("fx-khr-rate").value) || 4050;
@@ -1824,13 +1962,13 @@
       document.getElementById("fx-change-sub").textContent = `= $${diff.toFixed(2)} USD (${Math.round(diff * khrRate).toLocaleString()} KHR)`;
 
       // Budget
-      document.getElementById("bud-title").textContent = l === "ko" ? "캄보디아 여행 · 한 달 살기 예산 계산기" : l === "km" ? "ឧបករណ៍គណនាថវិកាធ្វើដំណើរ និងស្នាក់នៅ" : "Cambodia Trip & Monthly Living Budget";
-      document.getElementById("bud-days-lbl").textContent = l === "ko" ? "체류 일수 (박)" : l === "km" ? "ចំនួនថ្ងៃស្នាក់នៅ" : "Stay Length (Days)";
-      document.getElementById("bud-hotel-lbl").textContent = l === "ko" ? "숙소 (1박 기준)" : l === "km" ? "សណ្ឋាគារ (ក្នុង១យប់)" : "Accommodation (per night)";
-      document.getElementById("bud-food-lbl").textContent = l === "ko" ? "식비·카페 (1일)" : l === "km" ? "អាហារ និងកាហ្វេ (ក្នុង១ថ្ងៃ)" : "Food & Coffee (per day)";
-      document.getElementById("bud-trans-lbl").textContent = l === "ko" ? "이동·툭툭/그랩 (1일)" : l === "km" ? "ការធ្វើដំណើរ (ក្នុង១ថ្ងៃ)" : "Transport / Grab (per day)";
-      document.getElementById("bud-act-lbl").textContent = l === "ko" ? "투어·스파·기타 (1일)" : l === "km" ? "កម្សាន្ត និងស្ប៉ា (ក្នុង១ថ្ងៃ)" : "Activities & Spa (per day)";
-      document.getElementById("bud-res-lbl").textContent = l === "ko" ? "예상 총 예산" : l === "km" ? "ថវិកាសរុបប៉ាន់ស្មាន" : "Estimated Total Budget";
+      document.getElementById("bud-title").textContent = l === "ko" ? "캄보디아 여행 · 한 달 살기 예산 계산기" : l === "zh" ? "柬埔寨旅行与月度生活预算计算器" : l === "km" ? "ឧបករណ៍គណនាថវិកាធ្វើដំណើរ និងស្នាក់នៅ" : "Cambodia Trip & Monthly Living Budget";
+      document.getElementById("bud-days-lbl").textContent = l === "ko" ? "체류 일수 (박)" : l === "zh" ? "停留天数" : l === "km" ? "ចំនួនថ្ងៃស្នាក់នៅ" : "Stay Length (Days)";
+      document.getElementById("bud-hotel-lbl").textContent = l === "ko" ? "숙소 (1박 기준)" : l === "zh" ? "住宿（每晚）" : l === "km" ? "សណ្ឋាគារ (ក្នុង១យប់)" : "Accommodation (per night)";
+      document.getElementById("bud-food-lbl").textContent = l === "ko" ? "식비·카페 (1일)" : l === "zh" ? "餐饮与咖啡（每天）" : l === "km" ? "អាហារ និងកាហ្វេ (ក្នុង១ថ្ងៃ)" : "Food & Coffee (per day)";
+      document.getElementById("bud-trans-lbl").textContent = l === "ko" ? "이동·툭툭/그랩 (1일)" : l === "zh" ? "打车与交通（每天）" : l === "km" ? "ការធ្វើដំណើរ (ក្នុង១ថ្ងៃ)" : "Transport / Grab (per day)";
+      document.getElementById("bud-act-lbl").textContent = l === "ko" ? "투어·스파·기타 (1일)" : l === "zh" ? "景点·水疗与其他（每天）" : l === "km" ? "កម្សាន្ត និងស្ប៉ា (ក្នុង១ថ្ងៃ)" : "Activities & Spa (per day)";
+      document.getElementById("bud-res-lbl").textContent = l === "ko" ? "예상 총 예산" : l === "zh" ? "预计总预算" : l === "km" ? "ថវិកាសរុបប៉ាន់ស្មាន" : "Estimated Total Budget";
 
       const days = Number(document.getElementById("bud-days").value) || 7;
       const hotel = Number(document.getElementById("bud-hotel").value) || 45;
@@ -1838,7 +1976,7 @@
       const trans = Number(document.getElementById("bud-trans").value) || 10;
       const act = Number(document.getElementById("bud-act").value) || 15;
 
-      document.getElementById("bud-days-val").textContent = `${days} ${l === "ko" ? "일" : l === "km" ? "ថ្ងៃ" : "days"}`;
+      document.getElementById("bud-days-val").textContent = `${days} ${l === "ko" ? "일" : l === "zh" ? "天" : l === "km" ? "ថ្ងៃ" : "days"}`;
       document.getElementById("bud-hotel-val").textContent = `$${hotel}`;
       document.getElementById("bud-food-val").textContent = `$${food}`;
       document.getElementById("bud-trans-val").textContent = `$${trans}`;

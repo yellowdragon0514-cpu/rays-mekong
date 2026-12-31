@@ -12,8 +12,8 @@
   <title>Settling Into Phnom Penh: Dual USD/KHR Currency Tips &amp; First-Week Essentials — Rays Mekong research</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
-  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
+  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans SC','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
 </head>
 <body class="bg-white text-slate-900 min-h-screen flex flex-col">
   <header class="border-b border-slate-200 bg-white sticky top-0 z-20">
@@ -25,6 +25,7 @@
       <div class="flex items-center gap-1.5">
         <button type="button" onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white">EN</button>
         <button type="button" onclick="setLang('ko')" id="btn-ko" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">한국어</button>
+        <button type="button" onclick="setLang('zh')" id="btn-zh" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">中文</button>
         <button type="button" onclick="setLang('km')" id="btn-km" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">ខ្មែរ</button>
       </div>
     </div>
@@ -47,6 +48,13 @@
       <p class="text-base text-slate-600">공항 도착비자 지폐 상태 기준부터 프놈펜 일상에서 USD와 KHR(리엘)을 스마트하게 쓰는 방법까지 핵심만 정리했습니다.</p>
       <img src="../../../../assets/2026/12/27/phnom-penh-riverside.jpg" alt="프놈펜 첫 정착 가이드: 달러·리엘 이중 통화 구조와 현금 결제 실전 팁" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
       <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">캄보디아는 미국 달러(USD)와 자국 화폐 리엘(KHR)이 함께 통용되는 독특한 경제 구조를 갖고 있습니다. 공항 도착비자(관광 $30, 일반 $35)를 현금으로 결제할 때는 찢어지거나 낙서·심하게 접힌 달러 지폐가 거절될 수 있으므로 반드시 깨끗한 신권 위주로 준비해야 합니다.</p><p class="leading-relaxed text-slate-800">일상생활에서는 고액 결제에 USD, 소액 거스름돈이나 로컬 상점 결제에 KHR이 자연스럽게 섞여 쓰이므로 소액 리엘과 카드를 함께 챙기는 것이 편리합니다.</p><p class="leading-relaxed text-slate-800">장기 체류를 준비한다면 입국 직후 숙소 주소 증빙과 여권 사본을 깔끔히 디지털 보관해 두면 비자 연장 및 현지 계좌·통신 개통 절차가 훨씬 빨라집니다.</p></div>
+    </div>
+
+    <div id="sec-zh" class="hidden space-y-5">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">初到金边安家指南：美元与瑞尔双币结算习惯及第一周必备清单</h1>
+      <p class="text-base text-slate-600">为什么在机场办落地签必须准备崭新无损美元纸币？详解金边日常消费如何灵活搭配美元、瑞尔与扫码支付。</p>
+      <img src="../../../../assets/2026/12/27/phnom-penh-riverside.jpg" alt="初到金边安家指南：美元与瑞尔双币结算习惯及第一周必备清单" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
+      <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">柬埔寨实行独特的美元（USD）与本币瑞尔（KHR）双币流通制度。如果在机场办理落地签（旅游30美元/商务35美元）并现金支付，移民官会拒收破损、涂写或严重折皱的美元纸币，务必提前备好干净新钞。</p><p class="leading-relaxed text-slate-800">日常在金边生活时，大额消费多以美元标价，小额找零或本地菜市场交易则常以瑞尔（约4,050瑞尔兑1美元）结算，随身携带少量瑞尔零钱与手机扫码最省心。</p><p class="leading-relaxed text-slate-800">打算长期定居的新住户，建议抵达第一周即将护照首页、电子v-Pass与租房合同扫描存档，后续办理银行开户、续签和驾照换领都会事半功倍。</p></div>
     </div>
 
     <div id="sec-km" class="hidden space-y-5">
@@ -95,7 +103,7 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','km'].forEach(k=>{
+      ['en','ko','zh','km'].forEach(k=>{
         document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
         document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });

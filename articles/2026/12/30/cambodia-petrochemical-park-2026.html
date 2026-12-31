@@ -12,8 +12,8 @@
   <title>CNCEC Explores Petrochemical &amp; Fertilizer Industrial Park Investment in Cambodia — Rays Mekong research</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
-  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
+  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans SC','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
 </head>
 <body class="bg-white text-slate-900 min-h-screen flex flex-col">
   <header class="border-b border-slate-200 bg-white sticky top-0 z-20">
@@ -25,6 +25,7 @@
       <div class="flex items-center gap-1.5">
         <button type="button" onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white">EN</button>
         <button type="button" onclick="setLang('ko')" id="btn-ko" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">한국어</button>
+        <button type="button" onclick="setLang('zh')" id="btn-zh" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">中文</button>
         <button type="button" onclick="setLang('km')" id="btn-km" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">ខ្មែរ</button>
       </div>
     </div>
@@ -47,6 +48,13 @@
       <p class="text-base text-slate-600">80개국 이상에 진출한 CNCEC가 현지 기업과 협력해 정유·원자재·농업용 비료 생산 산업단지 조성을 논의했습니다.</p>
       <img src="../../../../assets/2026/12/30/industrial-energy-park.jpg" alt="중국 CNCEC, 캄보디아 석유화학·비료 산업단지 합작 투자 검토" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
       <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">전 세계 80여 개국에 100개 이상의 지사를 둔 중국화학공정집단(CNCEC)이 2026년 12월 말 캄보디아 총리와의 면담에서 현지 기업과 합작으로 석유화학 산업단지 조성을 검토 중이라고 밝혔습니다.</p><p class="leading-relaxed text-slate-800">제안된 산업단지는 석유화학 정제, 산업용 원자재 생산, 농업용 비료 제조에 초점을 맞추고 있어 캄보디아 농업의 비료 수입 의존도를 낮추고 에너지·산업 역량을 끌어올리는 것이 목표입니다.</p><p class="leading-relaxed text-slate-800">봉제·경공업 중심이었던 캄보디아 산업 구조가 중화학·에너지 인프라 투자 논의로 점차 확장되고 있다는 점에서 현지 진출 기업과 투자자들의 관심이 모이고 있습니다.</p></div>
+    </div>
+
+    <div id="sec-zh" class="hidden space-y-5">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">中国化学工程（CNCEC）考察柬埔寨石化与化肥工业园投资潜力</h1>
+      <p class="text-base text-slate-600">大型能源与化工基建意向落地探讨，如何补齐柬埔寨农业化肥自给与工业原材料短板。</p>
+      <img src="../../../../assets/2026/12/30/industrial-energy-park.jpg" alt="中国化学工程（CNCEC）考察柬埔寨石化与化肥工业园投资潜力" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
+      <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">2026年12月下旬，中国化学工程集团（CNCEC）向柬埔寨高层表达了与本地企业合资建设石化、工业原材料及化肥产业园区的意向。</p><p class="leading-relaxed text-slate-800">长期以来，柬埔寨农业所需的化肥与基础化工原料高度依赖进口。若本地化生产园区逐步成型，将有效降低农业与制造业的投入成本。</p><p class="leading-relaxed text-slate-800">此类重资产工业项目往往会带动港口配套、危化品物流、工程服务及周边工业地产的长期升级。</p></div>
     </div>
 
     <div id="sec-km" class="hidden space-y-5">
@@ -95,7 +103,7 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','km'].forEach(k=>{
+      ['en','ko','zh','km'].forEach(k=>{
         document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
         document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });

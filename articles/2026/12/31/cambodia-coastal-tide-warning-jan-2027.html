@@ -12,8 +12,8 @@
   <title>Cambodia Coast Travel Alert: Extreme Tides Forecast for Sihanoukville, Koh Rong &amp; Kampot — Rays Mekong research</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
-  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
+  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans SC','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
 </head>
 <body class="bg-white text-slate-900 min-h-screen flex flex-col">
   <header class="border-b border-slate-200 bg-white sticky top-0 z-20">
@@ -25,6 +25,7 @@
       <div class="flex items-center gap-1.5">
         <button type="button" onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white">EN</button>
         <button type="button" onclick="setLang('ko')" id="btn-ko" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">한국어</button>
+        <button type="button" onclick="setLang('zh')" id="btn-zh" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">中文</button>
         <button type="button" onclick="setLang('km')" id="btn-km" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">ខ្មែរ</button>
       </div>
     </div>
@@ -47,6 +48,13 @@
       <p class="text-base text-slate-600">캄보디아 수자원기상부가 향후 두 달간 해안 지역 극단적 만조·간조 가능성을 경고하며 섬 페리 이용객과 해안 여행자의 사전 일정 확인을 당부했습니다.</p>
       <img src="../../../../assets/2026/12/31/koh-rong-coast.jpg" alt="캄보디아 해안 여행 주의보: 시아누크빌·코롱섬·캄폿 1~2월 이상 조수 예보" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
       <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">캄보디아 수자원기상부는 2026년 12월 31일 발표를 통해 향후 두 달(2027년 1~2월) 동안 캄보디아 해안 전역에서 평소보다 극단적인 만조와 간조가 발생할 수 있다고 경고했습니다.</p><p class="leading-relaxed text-slate-800">이로 인해 저지대 해안의 일시적 침수나 해상 운항 차질이 생길 수 있어, 시아누크빌·코롱섬·코롱산loem·캄폿 구간 고속 페리나 보트 투어를 이용하는 여행자들의 주의가 필요합니다.</p><p class="leading-relaxed text-slate-800">1~2월은 캄보디아 건기 최고 성수기이지만, 섬 일정을 마치고 프놈펜 테초 국제공항(KTI)으로 바로 이동할 계획이라면 페리 운항 시간을 하루 전 재확인하고 이동 여유 시간을 넉넉히 잡는 것이 안전합니다.</p></div>
+    </div>
+
+    <div id="sec-zh" class="hidden space-y-5">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">柬埔寨海岛出行提醒：2027年1至2月西哈努克、高龙岛与贡布极端潮汐预警</h1>
+      <p class="text-base text-slate-600">旱季虽然晴空万里，但气象部门针对沿海极端涨退潮发布预警——海岛渡轮、低洼海滩与机场衔接的实用应对建议。</p>
+      <img src="../../../../assets/2026/12/31/koh-rong-coast.jpg" alt="柬埔寨海岛出行提醒：2027年1至2月西哈努克、高龙岛与贡布极端潮汐预警" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
+      <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">柬埔寨水资源与气象部面向西哈努克省、高龙岛、高龙撒冷岛、贡布及白马沿海发布预警，预计2027年1月至2月将出现异常高潮与低潮现象。</p><p class="leading-relaxed text-slate-800">尽管旱季气候晴朗少雨，但极端潮汐仍可能导致低洼海岸道路短时漫水，并促使部分海岛快船临时调整靠泊码头或发船时间。</p><p class="leading-relaxed text-slate-800">计划前往海岛度假的旅客，建议出发前24小时向船务公司或酒店复核班次，若回程需当日直奔德崇国际机场（KTI）搭机，务必多预留数小时缓冲。</p></div>
     </div>
 
     <div id="sec-km" class="hidden space-y-5">
@@ -95,7 +103,7 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','km'].forEach(k=>{
+      ['en','ko','zh','km'].forEach(k=>{
         document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
         document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });

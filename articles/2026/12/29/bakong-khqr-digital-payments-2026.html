@@ -12,8 +12,8 @@
   <title>Paying With KHQR in Cambodia: Bakong Local Banks vs. the Bakong Tourists App — Rays Mekong research</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
-  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
+  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans SC','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
 </head>
 <body class="bg-white text-slate-900 min-h-screen flex flex-col">
   <header class="border-b border-slate-200 bg-white sticky top-0 z-20">
@@ -25,6 +25,7 @@
       <div class="flex items-center gap-1.5">
         <button type="button" onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white">EN</button>
         <button type="button" onclick="setLang('ko')" id="btn-ko" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">한국어</button>
+        <button type="button" onclick="setLang('zh')" id="btn-zh" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">中文</button>
         <button type="button" onclick="setLang('km')" id="btn-km" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">ខ្មែរ</button>
       </div>
     </div>
@@ -47,6 +48,13 @@
       <p class="text-base text-slate-600">프놈펜 카페부터 로컬 상점까지 보편화된 KHQR 결제 구조와, 단기 여행자가 바콩 투어리스트 앱 사용 시 주의할 인증·수수료 포인트를 정리했습니다.</p>
       <img src="../../../../assets/2026/12/29/khqr-mobile-pay.jpg" alt="캄보디아 KHQR·바콩(Bakong) 결제 실전 가이드: 거주자 은행 앱 vs 관광객 앱" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
       <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">프놈펜과 시엠립에서는 캄보디아 중앙은행(NBC)의 바콩(Bakong) 네트워크 기반 통합 QR 코드인 KHQR 결제가 카페, 마트, 식당은 물론 소규모 상점까지 일상화되어 있습니다. ACLEDA, Canadia, Sathapana, Vattanac, KB Prasac, Phillip Bank 등 주요 현지 은행 계좌가 있으면 앱 하나로 USD와 리엘(KHR)을 즉시 결제할 수 있습니다.</p><p class="leading-relaxed text-slate-800">현지 계좌가 없는 단기 여행자를 위해 이메일 가입 후 공항·호텔에서 충전해 KHQR로 결제할 수 있는 &#x27;Bakong Tourists&#x27; 앱도 제공됩니다.</p><p class="leading-relaxed text-slate-800">다만 실제 여행자 후기에 따르면 신분 인증에 며칠이 걸릴 수 있고 해외 카드 연동 시 수수료 부담이 생길 수 있으므로, 출발 전 미리 가입을 시도하되 깨끗한 USD 현금과 소액 리엘을 반드시 비상용으로 함께 챙기는 것이 안전합니다.</p></div>
+    </div>
+
+    <div id="sec-zh" class="hidden space-y-5">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">在柬埔寨用KHQR扫码支付：本地银行App与Bakong Tourists游客版怎么选</h1>
+      <p class="text-base text-slate-600">从路边咖啡摊到大型商场全覆盖——一文读懂柬埔寨央行巴孔（Bakong）统一扫码体系与游客无卡支付方案。</p>
+      <img src="../../../../assets/2026/12/29/khqr-mobile-pay.jpg" alt="在柬埔寨用KHQR扫码支付：本地银行App与Bakong Tourists游客版怎么选" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
+      <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">如今在金边和暹粒生活，几乎所有咖啡馆、餐厅、超市甚至突突车都张贴了柬埔寨国家银行（NBC）推出的统一KHQR二维码。只要拥有ABA、ACLEDA、Canadia、Sathapana、Vattanac、KB Prasac等任意本地银行App，即可零手续费实时完成美元或瑞尔扫码支付。</p><p class="leading-relaxed text-slate-800">对于没有本地银行账户的短期游客，柬埔寨央行专门推出了官方应用“Bakong Tourists”。只需护照注册并通过Visa/Mastercard或合作网点充值，就能像本地人一样扫遍全国KHQR商户，彻底省去找零烦恼。</p><p class="leading-relaxed text-slate-800">此外，巴孔系统已打通与泰国、越南、老挝等周边国家的跨境二维码互联，成为东南亚最具代表性的普惠数字支付基础设施之一。</p></div>
     </div>
 
     <div id="sec-km" class="hidden space-y-5">
@@ -95,7 +103,7 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','km'].forEach(k=>{
+      ['en','ko','zh','km'].forEach(k=>{
         document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
         document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });

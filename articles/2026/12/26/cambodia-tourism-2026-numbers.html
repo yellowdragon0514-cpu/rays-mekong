@@ -12,8 +12,8 @@
   <title>Cambodia Tourism in 2026: What Lower Visitor Numbers Mean for Angkor Wat Travelers — Rays Mekong research</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
-  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
+  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans SC','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
 </head>
 <body class="bg-white text-slate-900 min-h-screen flex flex-col">
   <header class="border-b border-slate-200 bg-white sticky top-0 z-20">
@@ -25,6 +25,7 @@
       <div class="flex items-center gap-1.5">
         <button type="button" onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white">EN</button>
         <button type="button" onclick="setLang('ko')" id="btn-ko" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">한국어</button>
+        <button type="button" onclick="setLang('zh')" id="btn-zh" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">中文</button>
         <button type="button" onclick="setLang('km')" id="btn-km" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">ខ្មែរ</button>
       </div>
     </div>
@@ -47,6 +48,13 @@
       <p class="text-base text-slate-600">2026년 1~10월 외국인 입국객이 272만 명으로 전년 대비 42.6% 줄고 앙코르 유적 방문객도 23.3% 감소하면서, 오히려 한적한 여행과 숙소 가성비가 높아졌습니다.</p>
       <img src="../../../../assets/2026/12/26/angkor-sunrise.jpg" alt="2026 캄보디아 관광 통계 분석: 방문객 감소가 시엠립 여행자에게 주는 의외의 장점" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
       <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">캄보디아 관광부 공식 발표에 따르면 2026년 1~10월 외국인 관광객은 272만 명으로 전년 동기 대비 42.6% 감소했습니다. 2025년 연간 557만 명·관광 수입 약 38억 7,000만 달러를 기록했던 것과 비교하면 뚜렷한 조정 국면입니다.</p><p class="leading-relaxed text-slate-800">시엠립 앙코르 유적지 역시 2026년 1~11월 누적 외국인 방문객이 66만 4,000여 명으로 전년 대비 23.3% 줄어들었습니다.</p><p class="leading-relaxed text-slate-800">현지 숙박·여행 업계에는 부담이지만, 지금 앙코르와트를 찾는 자유여행자 입장에서는 일출 명소의 혼잡도가 크게 낮아지고 부티크 호텔 예약과 프라이빗 투어 가격 경쟁력이 높아진 시기이기도 합니다.</p></div>
+    </div>
+
+    <div id="sec-zh" class="hidden space-y-5">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">2026柬埔寨旅游数据透视：游客量回调背后，对吴哥游与酒店房价意味着什么</h1>
+      <p class="text-base text-slate-600">前10个月国际游客272万人次、吴哥古迹前11个月66.4万外国游客——真实数据下的2027旱季出行红利。</p>
+      <img src="../../../../assets/2026/12/26/angkor-sunrise.jpg" alt="2026柬埔寨旅游数据透视：游客量回调背后，对吴哥游与酒店房价意味着什么" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
+      <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">官方统计显示，2026年1至10月柬埔寨共接待国际游客272万人次（同比下降42.6%），吴哥古迹群1至11月接待外国游客逾66.4万人次（同比下降23.3%），较2025年全年的557万人次出现明显回调。</p><p class="leading-relaxed text-slate-800">为扭转客流，柬埔寨政府已在12月底宣布投入4,000万美元升级暹粒旅游设施，并同步推动签证便利化与直飞航线恢复。</p><p class="leading-relaxed text-slate-800">对2027年初旱季计划造访的自由行旅客而言，眼下反而是难得的“体验红利期”：吴哥日出与巴戎寺不再过度拥挤，四五星级精品酒店也普遍给出极具吸引力的房价。</p></div>
     </div>
 
     <div id="sec-km" class="hidden space-y-5">
@@ -95,7 +103,7 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','km'].forEach(k=>{
+      ['en','ko','zh','km'].forEach(k=>{
         document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
         document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });

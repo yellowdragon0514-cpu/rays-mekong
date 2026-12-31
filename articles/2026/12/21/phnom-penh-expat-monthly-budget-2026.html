@@ -12,8 +12,8 @@
   <title>Real Cost of Living in Phnom Penh (2026): Solo, Remote Worker &amp; Family Monthly Budgets — Rays Mekong research</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
-  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
+  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans SC','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
 </head>
 <body class="bg-white text-slate-900 min-h-screen flex flex-col">
   <header class="border-b border-slate-200 bg-white sticky top-0 z-20">
@@ -25,6 +25,7 @@
       <div class="flex items-center gap-1.5">
         <button type="button" onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white">EN</button>
         <button type="button" onclick="setLang('ko')" id="btn-ko" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">한국어</button>
+        <button type="button" onclick="setLang('zh')" id="btn-zh" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">中文</button>
         <button type="button" onclick="setLang('km')" id="btn-km" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">ខ្មែរ</button>
       </div>
     </div>
@@ -47,6 +48,13 @@
       <p class="text-base text-slate-600">주거·공과금·식비·교통·코워킹까지 라이프스타일 3단계별 2026년 프놈펜 월간 실지출 기준(USD)을 항목별로 정리했습니다.</p>
       <img src="../../../../assets/2026/12/21/living-coworking-lounge.jpg" alt="2026 프놈펜 한 달 살기·주재원 실제 생활비 결산: 1인·노마드·가족 예산표" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
       <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">프놈펜은 주거와 외식 대부분이 미국 달러(USD)로 결제되어 예산 계산이 명확합니다. 뚤뚬뿡(TTP) 기준 실속형 1인 노마드는 월 $900~$1,250(스튜디오 $350, 전기·인터넷 $60, 식비·카페 $300, 교통 $80, 여가·비자 적립 $150)으로 쾌적하게 생활할 수 있습니다.</p><p class="leading-relaxed text-slate-800">BKK1에서 수영장·헬스장이 있는 신축 콘도와 한식·양식 외식을 즐기는 표준 1인 주재원·사업가 라이프스타일은 보통 월 $1,600~$2,300 선입니다(콘도 $600~$800, 공과금 $90, 외식·카페 $500, 교통 $120, 코워킹·운동 $150, 보험·여비 $200).</p><p class="leading-relaxed text-slate-800">자녀가 있는 가족 단위는 국제학교 학비와 2~3베드 주거 규모에 따라 월 $3,500~$6,500 이상을 잡는 것이 현실적입니다. 상단 &#x27;무료 계산기&#x27; 탭의 예산 계산기에서 본인 조건에 맞게 직접 시뮬레이션해 보세요.</p></div>
+    </div>
+
+    <div id="sec-zh" class="hidden space-y-5">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">2026金边真实生活成本账单：单身数字游民、舒适外派与家庭月度预算</h1>
+      <p class="text-base text-slate-600">按美元逐项拆解房租、水电、餐饮、打车、健身与保险，给出三大档次2026年金边真实月度开支参考。</p>
+      <img src="../../../../assets/2026/12/21/living-coworking-lounge.jpg" alt="2026金边真实生活成本账单：单身数字游民、舒适外派与家庭月度预算" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
+      <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">由于金边外籍租房与餐饮多以美元计价，预算规划非常透明。居住在TTP或桑园区的精简型单身数字游民，每月900至1,250美元即可生活得很自在（单间350美元、水电网60美元、餐饮300美元、打车80美元、休闲与签证预留150美元）。</p><p class="leading-relaxed text-slate-800">居住在BKK1带泳池健身房新公寓、经常打卡餐厅与咖啡馆的中产外派人士，月均支出约1,600至2,300美元（房租600–800美元、水电网90美元、餐饮500美元、交通120美元、联合办公/健身150美元、保险与旅行储备200美元）。</p><p class="leading-relaxed text-slate-800">带孩子的家庭受国际学校学费与大户型房租影响，月预算通常在3,500至6,500美元以上。欢迎使用本站“免费工具”中的旅行与生活预算计算器按自身情况精确测算。</p></div>
     </div>
 
     <div id="sec-km" class="hidden space-y-5">
@@ -95,7 +103,7 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','km'].forEach(k=>{
+      ['en','ko','zh','km'].forEach(k=>{
         document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
         document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });

@@ -12,8 +12,8 @@
   <title>Grocery Shopping in Phnom Penh: Aeon Mall, Makro, Korean Marts &amp; Local Wet Markets — Rays Mekong research</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
-  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
+  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans SC','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
 </head>
 <body class="bg-white text-slate-900 min-h-screen flex flex-col">
   <header class="border-b border-slate-200 bg-white sticky top-0 z-20">
@@ -25,6 +25,7 @@
       <div class="flex items-center gap-1.5">
         <button type="button" onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white">EN</button>
         <button type="button" onclick="setLang('ko')" id="btn-ko" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">한국어</button>
+        <button type="button" onclick="setLang('zh')" id="btn-zh" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">中文</button>
         <button type="button" onclick="setLang('km')" id="btn-km" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">ខ្មែរ</button>
       </div>
     </div>
@@ -47,6 +48,13 @@
       <p class="text-base text-slate-600">신선한 열대과일부터 한국 식자재·대용량 생필품까지, 프놈펜 거주자들이 장바구니 물가를 아끼는 마트 조합과 배달 앱 팁.</p>
       <img src="../../../../assets/2026/12/23/living-fresh-market.jpg" alt="프놈펜 장보기·마트 완전 가이드: 이온몰·마크로·한인마트·로컬시장 활용법" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
       <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">프놈펜은 전통 시장부터 일본·한국 대형 마트까지 장보기 인프라가 매우 잘 갖춰져 있습니다. 이온몰(1호점 톤레바삭, 2호점 센속, 3호점 민체이)은 위생적인 신선식품, 일본식 도시락, 유제품과 수입 식자재 쇼핑의 기준점입니다.</p><p class="leading-relaxed text-slate-800">대용량 생필품과 육류·음료는 센속의 마크로(Makro)와 칩몽(Chip Mong) 슈퍼마켓이 가성비가 뛰어나며, BKK1·뚤꼭·센속 일대에는 김치·삼겹살·한국 반찬을 매일 공급하는 한인마트도 촘촘히 자리 잡고 있습니다.</p><p class="leading-relaxed text-slate-800">망고·용과·코코넛·허브 같은 제철 과일과 채소는 뚤뚬뿡·오르세이 같은 로컬 시장에서 사면 대형 마트의 절반 이하 가격으로 구할 수 있고, 외출이 귀찮을 때는 그랩마트(GrabMart)와 냠24(Nham24)로 30분 만에 콘도 문 앞까지 배달받을 수 있습니다.</p></div>
+    </div>
+
+    <div id="sec-zh" class="hidden space-y-5">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">金边买菜与商超全攻略：永旺商场、万客隆（Makro）、中韩超市与本地菜市场</h1>
+      <p class="text-base text-slate-600">从热带水果到中韩进口食材及批发日用品，看懂金边居民如何搭配采购既新鲜又省钱。</p>
+      <img src="../../../../assets/2026/12/23/living-fresh-market.jpg" alt="金边买菜与商超全攻略：永旺商场、万客隆（Makro）、中韩超市与本地菜市场" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
+      <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">金边拥有从传统早市到国际大型商超的完整采购网络。永旺商场（1期百色河、2期森速、3期棉芷）以洁净生鲜、日式便当、乳制品和进口烘焙品成为品质标杆。</p><p class="leading-relaxed text-slate-800">大宗日用品、肉类与餐饮采购首选森速区万客隆（Makro）和集茂（Chip Mong）超市；同时在BKK1、堆谷区与钻石岛周边遍布众多中国超市与韩国超市，新鲜调味料、火锅食材与泡菜一应俱全。</p><p class="leading-relaxed text-slate-800">想买高性价比当季芒果、火龙果、椰子与香草，逛逛俄罗斯市场（TTP）或乌亚西市场往往只需商场半价；不想出门时用GrabMart或Nham24下单，30分钟即可送到公寓门口。</p></div>
     </div>
 
     <div id="sec-km" class="hidden space-y-5">
@@ -95,7 +103,7 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','km'].forEach(k=>{
+      ['en','ko','zh','km'].forEach(k=>{
         document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
         document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });

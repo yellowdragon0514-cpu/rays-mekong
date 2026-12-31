@@ -12,8 +12,8 @@
   <title>Cambodia Pushes Direct Agricultural &amp; Aquaculture Exports to China Beyond Cashews and Pepper — Rays Mekong research</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
-  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
+  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans SC','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
 </head>
 <body class="bg-white text-slate-900 min-h-screen flex flex-col">
   <header class="border-b border-slate-200 bg-white sticky top-0 z-20">
@@ -25,6 +25,7 @@
       <div class="flex items-center gap-1.5">
         <button type="button" onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white">EN</button>
         <button type="button" onclick="setLang('ko')" id="btn-ko" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">한국어</button>
+        <button type="button" onclick="setLang('zh')" id="btn-zh" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">中文</button>
         <button type="button" onclick="setLang('km')" id="btn-km" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">ខ្មែរ</button>
       </div>
     </div>
@@ -47,6 +48,13 @@
       <p class="text-base text-slate-600">YBN 투자홀딩스와의 회담에서 캄보디아 정부가 담수·해양 양식과 축산업의 대중국 직수출 및 도매 유통 플랫폼 협력을 강조했습니다.</p>
       <img src="../../../../assets/2026/12/31/cambodia-agri-port.jpg" alt="캄보디아, 캐슈넛·후추 넘어 수산·축산물 대중국 직접 수출 투자 확대" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
       <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">캄보디아가 기존 주력 수출품인 캐슈넛과 후추를 넘어 수산 양식과 축산업 분야의 대중국 직접 수출 확대에 속도를 내고 있습니다. 2026년 12월 말 YBN 투자홀딩스와의 회담에서 캄보디아 총리는 담수·해양 어류 양식과 축산물의 직수출 잠재력을 직접 강조했습니다.</p><p class="leading-relaxed text-slate-800">농산물 도매 시장 플랫폼을 운영하는 YBN 투자홀딩스는 생산자와 구매자를 직접 연결해 판로 확보와 유통 비용 절감에 강점을 갖고 있어, 현지 농축수산 기업들의 시장 접근성 개선이 기대됩니다.</p><p class="leading-relaxed text-slate-800">캄보디아 현지에 진출한 무역·식품 가공·콜드체인 물류 사업자들에게는 향후 농수산 가공 및 대중국 직수출 공급망 확대가 중요한 기회 요인으로 부상하고 있습니다.</p></div>
+    </div>
+
+    <div id="sec-zh" class="hidden space-y-5">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">柬埔寨力推水产与农产品直接出口中国：冷链与加工投资迎来新风口</h1>
+      <p class="text-base text-slate-600">YBN投资控股对接柬埔寨水产畜牧直供中国市场，解析农业加工与冷链物流的2027年商机。</p>
+      <img src="../../../../assets/2026/12/31/cambodia-agri-port.jpg" alt="柬埔寨力推水产与农产品直接出口中国：冷链与加工投资迎来新风口" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
+      <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">2026年底，YBN投资控股与柬埔寨方面深入洽谈，计划依托大型批发分销网络将柬埔寨水产养殖与畜牧产品直接出口至中国市场。</p><p class="leading-relaxed text-slate-800">随着检验检疫标准逐步对接，柬埔寨农业正从原粮与初级原料出口，加速迈向标准化分级、冷链保鲜与精深加工。</p><p class="leading-relaxed text-slate-800">对于关注东南亚农业供应链的企业而言，具备检疫合规资质的冷库、包装厂及直采贸易平台将在2027年展现更高利润空间。</p></div>
     </div>
 
     <div id="sec-km" class="hidden space-y-5">
@@ -95,7 +103,7 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','km'].forEach(k=>{
+      ['en','ko','zh','km'].forEach(k=>{
         document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
         document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });

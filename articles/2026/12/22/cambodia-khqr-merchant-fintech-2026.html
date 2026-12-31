@@ -12,8 +12,8 @@
   <title>Accepting KHQR &amp; Cross-Border QR Payments for Your Phnom Penh Cafe, Shop or Clinic — Rays Mekong research</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
-  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
+  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans SC','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
 </head>
 <body class="bg-white text-slate-900 min-h-screen flex flex-col">
   <header class="border-b border-slate-200 bg-white sticky top-0 z-20">
@@ -25,6 +25,7 @@
       <div class="flex items-center gap-1.5">
         <button type="button" onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white">EN</button>
         <button type="button" onclick="setLang('ko')" id="btn-ko" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">한국어</button>
+        <button type="button" onclick="setLang('zh')" id="btn-zh" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">中文</button>
         <button type="button" onclick="setLang('km')" id="btn-km" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">ខ្មែរ</button>
       </div>
     </div>
@@ -47,6 +48,13 @@
       <p class="text-base text-slate-600">수수료 부담 없는 캄보디아 통합 KHQR 결제 스탠드 설치법, 태국·베트남·투어리스트 크로스보더 QR 결제, 그리고 직원용 음성 알림 단말기 활용 팁.</p>
       <img src="../../../../assets/2026/12/22/biz-khqr-retail.jpg" alt="프놈펜 매장·카페·병원 창업 필수: KHQR 가맹점 연동과 해외 관광객 QR 결제 받기" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
       <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">2026년 프놈펜에서 카페·식당·병원·소매점을 운영할 때 가장 중요한 결제 수단은 현금이나 카드 단말기가 아니라 통합 KHQR입니다. 캄보디아 중앙은행 바콩(Bakong) 망 덕분에 KHQR 스탠드 하나만 두면 현지 모든 은행 앱의 달러·리엘 송금을 수수료 부담 없이 실시간으로 받을 수 있습니다.</p><p class="leading-relaxed text-slate-800">여기에 태국·베트남·라오스 은행 앱과 외국인용 &#x27;Bakong Tourists&#x27; 앱의 크로스보더 QR 결제가 연동되어, 별도 해외 카드 단말기 없이도 관광객 결제를 자연스럽게 흡수할 수 있습니다.</p><p class="leading-relaxed text-slate-800">직원이 여러 명인 매장이라면 ABA PayWay·아클레다 등에서 제공하는 음성 입금 알림 스피커(Soundbox)와 캐셔 전용 서브 계정을 연결해 두면, 본사 자금 계좌를 노출하지 않고도 입금 누락과 먹튀를 완벽하게 막을 수 있습니다.</p></div>
+    </div>
+
+    <div id="sec-zh" class="hidden space-y-5">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">金边开店与餐饮必备：接入KHQR收款及承接泰国、越南与国际游客扫码支付</h1>
+      <p class="text-base text-slate-600">一块KHQR立牌如何取代传统现金与POS机？详解零费率收款、跨境扫码与多员工门店语音播报防漏单方案。</p>
+      <img src="../../../../assets/2026/12/22/biz-khqr-retail.jpg" alt="金边开店与餐饮必备：接入KHQR收款及承接泰国、越南与国际游客扫码支付" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
+      <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">2026年在金边经营咖啡馆、餐厅、诊所或零售店，KHQR已取代现金与实体刷卡机成为第一收款通道。依托央行巴孔网络，商家只需摆放一块KHQR立牌，即可免手续费实时接收全柬所有主流银行App的美元与瑞尔付款。</p><p class="leading-relaxed text-slate-800">更实用的是，央行跨境二维码互联让来自泰国、越南、老挝的访客以及使用Bakong Tourists的国际游客都能直接扫描同一张KHQR立牌完成本币扣款，无需额外购置外卡终端。</p><p class="leading-relaxed text-slate-800">针对多名收银员的门店，强烈建议配置ABA PayWay、ACLEDA等银行提供的语音播报音箱（Soundbox）并开通收银子账号，既能实时听音核账杜绝漏单，又能保护老板主账户资金安全。</p></div>
     </div>
 
     <div id="sec-km" class="hidden space-y-5">
@@ -95,7 +103,7 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','km'].forEach(k=>{
+      ['en','ko','zh','km'].forEach(k=>{
         document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
         document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });

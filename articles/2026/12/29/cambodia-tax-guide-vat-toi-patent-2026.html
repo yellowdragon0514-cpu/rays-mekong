@@ -12,8 +12,8 @@
   <title>Cambodia Corporate Tax Essentials (2026): VAT, 20% TOI, Patent Tax &amp; Monthly E-Filing — Rays Mekong research</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
-  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
+  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans SC','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
 </head>
 <body class="bg-white text-slate-900 min-h-screen flex flex-col">
   <header class="border-b border-slate-200 bg-white sticky top-0 z-20">
@@ -25,6 +25,7 @@
       <div class="flex items-center gap-1.5">
         <button type="button" onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white">EN</button>
         <button type="button" onclick="setLang('ko')" id="btn-ko" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">한국어</button>
+        <button type="button" onclick="setLang('zh')" id="btn-zh" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">中文</button>
         <button type="button" onclick="setLang('km')" id="btn-km" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">ខ្មែរ</button>
       </div>
     </div>
@@ -47,6 +48,13 @@
       <p class="text-base text-slate-600">소·중·대 납세자 등급별 연간 영업세($100~$750+), 매월 20~25일 무실적 신고 의무, 그리고 원천징수·부가세 관리 포인트를 정리했습니다.</p>
       <img src="../../../../assets/2026/12/29/biz-tax-accounting.jpg" alt="2026 캄보디아 법인 세무 핵심 정리: 부가세(10%)·법인세(20%)·영업세(Patent Tax) 신고 일정" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
       <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">캄보디아 국세청(GDT)은 매출과 업종에 따라 법인을 소·중·대 납세자로 분류합니다. 기본 법인세(TOI)는 20%, 부가가치세(VAT)는 10%이며, 매월 매출의 1%를 법인세 예납(Prepayment of TOI)으로 신고합니다.</p><p class="leading-relaxed text-slate-800">모든 등록 법인은 매년 3월 31일까지 영업세(Patent Tax)를 납부해야 합니다. 소납세자 40만 리엘(약 $100), 중납세자 120만 리엘(약 $300), 대납세자 300만~500만 리엘(약 $750~)이며 등록된 업종 코드별로 각각 부과되므로 실제 영위할 업종만 넣는 것이 절세 팁입니다.</p><p class="leading-relaxed text-slate-800">가장 중요한 점은 매출이 $0인 달에도 매월 20~25일(전자신고 기준)까지 부가세·급여세·원천세·법인세 예납 신고(Nil Filing)를 반드시 제출해야 한다는 것입니다. 누락 시 자동 가산세가 부과되므로 설립 첫 달부터 현지 세무 기장을 연결해 두어야 안전합니다.</p></div>
+    </div>
+
+    <div id="sec-zh" class="hidden space-y-5">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">2026柬埔寨企业税务核心指南：10%增值税、20%所得税、专利税与月度零申报</h1>
+      <p class="text-base text-slate-600">梳理GDT小中大纳税人分类、每年3月31日专利税标准（100至750美元+），以及无营收也必须按月申报的关键合规红线。</p>
+      <img src="../../../../assets/2026/12/29/biz-tax-accounting.jpg" alt="2026柬埔寨企业税务核心指南：10%增值税、20%所得税、专利税与月度零申报" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
+      <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">柬埔寨税务总局（GDT）按营业额与行业将企业划分为小型、中型和大型纳税人。标准企业所得税（TOI）税率为20%，增值税（VAT）为10%，此外每月须按营业额预缴1%的所得税预付款。</p><p class="leading-relaxed text-slate-800">所有注册企业须在每年3月31日前缴纳年度专利税（Patent Tax）：小型纳税人40万瑞尔（约100美元），中型120万瑞尔（约300美元），大型300万至500万瑞尔（约750美元起）。注意专利税按登记经营类目分别征收，注册时切忌盲目多填业务范围。</p><p class="leading-relaxed text-slate-800">最关键的合规要点是：即便当月营业额为零，企业也必须在次月20日至25日前完成增值税、工资税、预扣税与1%预缴税的在线月度申报（零申报），逾期将自动产生罚款。</p></div>
     </div>
 
     <div id="sec-km" class="hidden space-y-5">
@@ -95,7 +103,7 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','km'].forEach(k=>{
+      ['en','ko','zh','km'].forEach(k=>{
         document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
         document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });

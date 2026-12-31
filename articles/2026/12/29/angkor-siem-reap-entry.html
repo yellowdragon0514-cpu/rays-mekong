@@ -12,8 +12,8 @@
   <title>Siem Reap &amp; Angkor Wat Planning: Avoiding Single-Entry Visa Traps on Regional Trips — Rays Mekong research</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
-  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+Khmer:wght@400;600&display=swap" />
+  <style>body{font-family:'Pretendard','Inter','Noto Sans KR','Noto Sans SC','Noto Sans Khmer',sans-serif;word-break:keep-all;}</style>
 </head>
 <body class="bg-white text-slate-900 min-h-screen flex flex-col">
   <header class="border-b border-slate-200 bg-white sticky top-0 z-20">
@@ -25,6 +25,7 @@
       <div class="flex items-center gap-1.5">
         <button type="button" onclick="setLang('en')" id="btn-en" class="px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white">EN</button>
         <button type="button" onclick="setLang('ko')" id="btn-ko" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">한국어</button>
+        <button type="button" onclick="setLang('zh')" id="btn-zh" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">中文</button>
         <button type="button" onclick="setLang('km')" id="btn-km" class="px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700">ខ្មែរ</button>
       </div>
     </div>
@@ -47,6 +48,13 @@
       <p class="text-base text-slate-600">태국·베트남과 묶어 여행할 때 단수 e-Visa 규정 때문에 발생하는 재입국 실수를 막는 실전 동선 설계 팁.</p>
       <img src="../../../../assets/2026/12/29/bayon-siem-reap.jpg" alt="시엠립·앙코르와트 여행 전 체크리스트: 단수 입국 주의와 주변국 연계 동선" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
       <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">캄보디아 관광 e-Visa(Type T)와 일반 e-Visa(Type E)는 모두 기본 단수 입국(Single Entry)입니다. 시엠립 앙코르와트 일정 중간에 태국이나 베트남으로 잠시 나갔다 돌아오면 기존 비자는 즉시 효력이 끝나 새 비자를 다시 발급받아야 합니다.</p><p class="leading-relaxed text-slate-800">발급일로부터 3개월 이내에 입국해야 하며, 입국 후 체류 기간은 30일입니다. e-Visa 공식 심사 기간은 영업일 기준 3일이므로 주말과 공휴일을 고려해 출발 최소 1~2주 전 신청하는 것이 안전합니다.</p><p class="leading-relaxed text-slate-800">여행 기간이 31~60일 사이로 늘어난다면 만료 전 프놈펜 이민국에서 1회 30일 연장(약 $45)을 진행하는 것이 일일 $10 초과체류 벌금을 피하는 가장 확실한 방법입니다.</p></div>
+    </div>
+
+    <div id="sec-zh" class="hidden space-y-5">
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">暹粒与吴哥窟行程规划：避开单次入境签证陷阱与周边跨国连游技巧</h1>
+      <p class="text-base text-slate-600">将柬埔寨与泰国、越南串联旅行时，如何避免因单次电子签失效而多花签证费，并合理安排出签时间。</p>
+      <img src="../../../../assets/2026/12/29/bayon-siem-reap.jpg" alt="暹粒与吴哥窟行程规划：避开单次入境签证陷阱与周边跨国连游技巧" class="w-full max-h-96 object-cover rounded-xl border border-slate-200" />
+      <div class="space-y-4 text-[15px]"><p class="leading-relaxed text-slate-800">柬埔寨旅游电子签（Type T）和普通电子签（Type E）默认均为单次入境（Single Entry）。如果行程中途离开柬埔寨前往泰国或越南再返回，原签证即刻失效，必须重新办理新签证。</p><p class="leading-relaxed text-slate-800">电子签自签发之日起3个月内有效，入境后可停留30天。尽管官方审核为3个工作日，但避开周末与节假日提前1至2周申请最为稳妥。</p><p class="leading-relaxed text-slate-800">若计划停留31至60天，务必在到期前前往金边移民局合法续签一次30天（约45美元），远比每日10美元的逾期罚款划算。</p></div>
     </div>
 
     <div id="sec-km" class="hidden space-y-5">
@@ -95,7 +103,7 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','km'].forEach(k=>{
+      ['en','ko','zh','km'].forEach(k=>{
         document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
         document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });
