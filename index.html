@@ -229,11 +229,25 @@
           <button type="button" data-cuisine="khmer" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
           <button type="button" data-cuisine="vietnamese" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
           <button type="button" data-cuisine="indian" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cuisine="other" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
         </div>
-        <input id="dining-search-input" type="text" class="w-full md:w-64 px-3.5 py-2 text-xs border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0f4c5c]" />
+        <div class="flex items-center gap-2 w-full md:w-auto">
+          <select id="dining-area-select" class="px-3 py-2 text-xs font-semibold border border-slate-300 rounded-lg bg-white text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#0f4c5c]">
+            <option value="all">All Areas</option>
+            <option value="BKK">BKK</option>
+            <option value="Daun Penh">Daun Penh</option>
+            <option value="Riverside">Riverside</option>
+            <option value="TTP">TTP</option>
+            <option value="Tuol Kork">Tuol Kork</option>
+            <option value="Chamkar Mon">Chamkar Mon</option>
+            <option value="Sen Sok">Sen Sok</option>
+          </select>
+          <input id="dining-search-input" type="text" class="flex-1 md:w-56 px-3.5 py-2 text-xs border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0f4c5c]" />
+        </div>
       </div>
 
       <div id="dining-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      <div id="dining-more-wrap" class="hidden mt-7 text-center"><button type="button" id="dining-more-btn" class="px-6 py-2.5 rounded-lg bg-slate-900 hover:bg-[#0f4c5c] text-white text-xs font-bold transition"></button></div>
       <div id="dining-empty" class="hidden py-12 text-center border border-slate-200 rounded-lg bg-slate-50 text-sm text-slate-600"></div>
     </section>
 
@@ -400,7 +414,7 @@
           countSuffix: "곳",
           empty: "조건에 맞는 레스토랑이 없습니다.",
           mapBtn: "구글 지도 열기 →",
-          cuisines: { all: "전체", korean: "한식당", chinese: "중식당", japanese: "일식당", western: "양식당", khmer: "크메르식당", vietnamese: "베트남식당", indian: "인도식당" }
+          cuisines: { all: "전체", korean: "한식당", chinese: "중식당", japanese: "일식당", western: "양식당", khmer: "크메르식당", vietnamese: "베트남식당", indian: "인도식당", other: "기타 아시안" }
         },
         toolsCta: "비자 계산기",
         searchPlaceholder: "비자, e-Arrival, 프놈펜, 앙코르와트 검색...",
@@ -485,7 +499,7 @@
           countSuffix: "places",
           empty: "No restaurants match your filter.",
           mapBtn: "Open in Google Maps →",
-          cuisines: { all: "All", korean: "Korean", chinese: "Chinese", japanese: "Japanese", western: "Western", khmer: "Khmer", vietnamese: "Vietnamese", indian: "Indian" }
+          cuisines: { all: "All", korean: "Korean", chinese: "Chinese", japanese: "Japanese", western: "Western", khmer: "Khmer", vietnamese: "Vietnamese", indian: "Indian", other: "Other Asian" }
         },
         toolsCta: "Visa Calculator",
         searchPlaceholder: "Search visa, e-Arrival, Phnom Penh, Angkor Wat...",
@@ -570,7 +584,7 @@
           countSuffix: "កន្លែង",
           empty: "មិនមានភោជនីយដ្ឋានត្រូវនឹងការស្វែងរកទេ។",
           mapBtn: "បើក Google Maps →",
-          cuisines: { all: "ទាំងអស់", korean: "កូរ៉េ", chinese: "ចិន", japanese: "ជប៉ុន", western: "អឺរ៉ុប", khmer: "ខ្មែរ", vietnamese: "វៀតណាម", indian: "ឥណ្ឌា" }
+          cuisines: { all: "ទាំងអស់", korean: "កូរ៉េ", chinese: "ចិន", japanese: "ជប៉ុន", western: "អឺរ៉ុប", khmer: "ខ្មែរ", vietnamese: "វៀតណាម", indian: "ឥណ្ឌា", other: "អាស៊ីផ្សេងៗ" }
         },
         toolsCta: "គណនាទិដ្ឋាការ",
         searchPlaceholder: "ស្វែងរក ទិដ្ឋាការ, e-Arrival, ភ្នំពេញ, អង្គរវត្ត...",
@@ -878,6 +892,8 @@
       view: "magazine",
       category: "all",
       cuisine: "all",
+      diningArea: "all",
+      diningLimit: 24,
       search: "",
       diningSearch: "",
       activeArticleId: null,
@@ -1218,25 +1234,37 @@
       const q = state.diningSearch.trim().toLowerCase();
       const list = RESTAURANTS.filter(r => {
         if (state.cuisine !== "all" && r.cuisine !== state.cuisine) return false;
+        if (state.diningArea !== "all" && (r.area || "") !== state.diningArea) return false;
         if (!q) return true;
-        return r.name.toLowerCase().includes(q) || r.address.toLowerCase().includes(q) || (r[state.lang] || "").toLowerCase().includes(q);
+        return r.name.toLowerCase().includes(q) || (r.address || "").toLowerCase().includes(q) || (r.area || "").toLowerCase().includes(q) || (r[state.lang] || "").toLowerCase().includes(q);
       });
 
       document.getElementById("dining-count-badge").textContent = `${list.length} ${dt.countSuffix}`;
       const grid = document.getElementById("dining-grid");
       const empty = document.getElementById("dining-empty");
+      const moreWrap = document.getElementById("dining-more-wrap");
+      const moreBtn = document.getElementById("dining-more-btn");
 
       if (list.length === 0) {
         grid.innerHTML = "";
         empty.classList.remove("hidden");
+        moreWrap.classList.add("hidden");
       } else {
         empty.classList.add("hidden");
-        grid.innerHTML = list.map(r => `
+        const visible = list.slice(0, state.diningLimit);
+        const remaining = list.length - visible.length;
+        if (remaining > 0) {
+          moreWrap.classList.remove("hidden");
+          moreBtn.textContent = state.lang === "ko" ? `더 보기 (+${remaining}곳 남음)` : state.lang === "km" ? `បង្ហាញបន្ថែម (+${remaining})` : `Load More (+${remaining} remaining)`;
+        } else {
+          moreWrap.classList.add("hidden");
+        }
+        grid.innerHTML = visible.map(r => `
           <article class="editorial-card rounded-xl overflow-hidden border border-slate-200 bg-white flex flex-col">
             <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden">
-              <img src="${r.image}" alt="${r.name}" class="w-full h-full object-cover" />
-              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-slate-900/85 text-white text-[11px] font-bold">${dt.cuisines[r.cuisine]}</span>
-              <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[11px] font-extrabold">★ ${r.rating} (${r.reviews})</span>
+              <img src="${r.image}" alt="${r.name}" loading="lazy" class="w-full h-full object-cover" />
+              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-slate-900/85 text-white text-[11px] font-bold">${dt.cuisines[r.cuisine] || r.cuisine}</span>
+              ${r.rating ? `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[11px] font-extrabold">★ ${r.rating} (${r.reviews})</span>` : `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-white/90 text-slate-800 text-[11px] font-bold">${r.area || "Phnom Penh"}</span>`}
             </div>
             <div class="p-4 flex-1 flex flex-col justify-between">
               <div>
@@ -1504,12 +1532,25 @@
     document.querySelectorAll(".cuisine-pill").forEach(btn => {
       btn.addEventListener("click", () => {
         state.cuisine = btn.dataset.cuisine;
+        state.diningLimit = 24;
         renderDining();
       });
     });
 
     document.getElementById("dining-search-input").addEventListener("input", (e) => {
       state.diningSearch = e.target.value;
+      state.diningLimit = 24;
+      renderDining();
+    });
+
+    document.getElementById("dining-area-select").addEventListener("change", (e) => {
+      state.diningArea = e.target.value;
+      state.diningLimit = 24;
+      renderDining();
+    });
+
+    document.getElementById("dining-more-btn").addEventListener("click", () => {
+      state.diningLimit += 24;
       renderDining();
     });
 
