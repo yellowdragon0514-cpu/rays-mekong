@@ -1,5 +1,341 @@
 [
   {
+    "id": "news-nbc-cyberattack-liability-2026",
+    "category": "cambodia",
+    "date": "2026-12-30",
+    "source": "Cambodia / Khmer Times (NBC)",
+    "en": {
+      "title": "National Bank of Cambodia Warns Lenders Are Liable for Negligent Cyberattack Losses",
+      "bullets": [
+        "The National Bank of Cambodia (NBC) warned commercial banks and financial institutions that they will be held legally liable for customer losses caused by cyberattacks resulting from institutional negligence.",
+        "Local banks are accelerating upgrades to customer account protections, personal data encryption, and real-time fraud monitoring ahead of 2027.",
+        "The directive reinforces consumer trust across Cambodia's rapidly expanding KHQR and mobile-first banking ecosystem."
+      ],
+      "impact": "Expats and local businesses holding ABA, ACLEDA, or KB PRASAC accounts gain stronger regulatory backing while still needing separate daily-spend KHQR limits."
+    },
+    "ko": {
+      "title": "캄보디아 중앙은행(NBC), 보안 과실로 인한 사이버 해킹 피해 은행 배상 책임 경고",
+      "bullets": [
+        "캄보디아 중앙은행(NBC)이 금융기관의 보안 관리 소홀로 발생한 사이버 공격 고객 피해에 대해 관련 법령상 은행의 법적 책임을 엄격히 묻겠다고 경고했습니다.",
+        "현지 주요 은행들은 2027년을 앞두고 고객 계좌 보안 강화, 개인정보 보호 체계 및 실시간 이상거래 탐지 시스템 업그레이드에 속도를 내고 있습니다.",
+        "KHQR 기반 모바일 뱅킹 비중이 급증하는 가운데 금융 소비자 보호 기준이 한 단계 높아졌다는 평가입니다."
+      ],
+      "impact": "ABA·아클레다·KB프라삭 등 현지 계좌를 쓰는 교민과 법인에 제도적 안전망이 강화되지만, 일상 KHQR용 소액 계좌 분리는 여전히 필수입니다."
+    },
+    "zh": {
+      "title": "柬埔寨央行（NBC）警告：银行若因疏忽致网络攻击客户受损须承担法律责任",
+      "bullets": [
+        "柬埔寨国家银行（NBC）明确警告，若因金融机构自身疏忽导致网络攻击并造成客户资金损失，银行须依法承担赔偿责任。",
+        "柬埔寨各大银行正加速升级客户账户防护、个人数据加密及实时反欺诈监测系统，迎接2027年数字金融高峰。",
+        "此举有助于进一步巩固当地高速普及的KHQR扫码与手机银行生态的用户信任。"
+      ],
+      "impact": "在柬常驻人士及企业使用ABA、ACLEDA等账户将获得更强监管保障，但仍建议将日常扫码账户与主储蓄账户分离。"
+    },
+    "km": {
+      "title": "ធនាគារជាតិ (NBC) ព្រមានថាធនាគារត្រូវទទួលខុសត្រូវចំពោះការខាតបង់អតិថិជនពីការវាយប្រហារតាមអ៊ីនធឺណិតដោយការធ្វេសប្រហែស",
+      "bullets": [
+        "ធនាគារជាតិនៃកម្ពុជាបានព្រមានថា គ្រឹះស្ថានធនាគារត្រូវទទួលខុសត្រូវតាមច្បាប់ ប្រសិនបើអតិថិជនខាតបង់ប្រាក់ដោយសារការធ្វេសប្រហែសផ្នែកសន្តិសុខសាយប័រ។",
+        "ធនាគារនានាកំពុងពង្រឹងប្រព័ន្ធការពារគណនី និងទិន្នន័យផ្ទាល់ខ្លួនរបស់អតិថិជនមុនចូលឆ្នាំ ២០២៧។",
+        "វិធានការនេះជួយបង្កើនទំនុកចិត្តលើការទូទាត់ឌីជីថល KHQR នៅទូទាំងប្រទេស។"
+      ],
+      "impact": "អ្នកប្រើប្រាស់ធនាគារឌីជីថលទទួលបានការការពារកាន់តែរឹងមាំ ខណៈគួរតែបែងចែកគណនីចំណាយប្រចាំថ្ងៃ។"
+    }
+  },
+  {
+    "id": "news-ta-prohm-south-gate-restored-2026",
+    "category": "travel",
+    "date": "2026-12-31",
+    "source": "Cambodia / Khmer Times (APSARA · ASI)",
+    "en": {
+      "title": "Restored South Gate of Ta Prohm Temple Officially Inaugurated After 3-Year Conservation",
+      "bullets": [
+        "APSARA National Authority and the Archaeological Survey of India (ASI) inaugurated the newly restored South Gate of Ta Prohm temple in Siem Reap on Dec 30.",
+        "The three-year joint conservation project stabilized ancient sandstone masonry and iconic carvings while preserving the temple's signature jungle atmosphere.",
+        "Nearby, the Angkor Welcome Centre and Interpretation Centre next to Angkor Enterprise are also open to give travelers deeper Khmer Empire context before touring."
+      ],
+      "impact": "2027 Siem Reap visitors can now enter Ta Prohm via the freshly restored South Gate for less-crowded morning photo routes."
+    },
+    "ko": {
+      "title": "씨엠립 타프롬 사원 남문, 3년 복원 마치고 공식 개방",
+      "bullets": [
+        "압사라 청(APSARA)과 인도 고고학조사국(ASI)이 12월 30일 씨엠립 타프롬(Ta Prohm) 사원 남문 복원 완료를 공식 기념하고 개방했습니다.",
+        "3년에 걸친 공동 복원 작업을 통해 사암 구조물과 정교한 조각을 안전하게 보강하면서도 거대한 나무뿌리가 어우러진 특유의 정글 분위기를 살렸습니다.",
+        "앙코르 엔터프라이즈 인근 앙코르 웰컴·해설 센터도 함께 운영돼 사원 투어 전 크메르 제국 역사를 한눈에 살펴볼 수 있습니다."
+      ],
+      "impact": "2027년 씨엠립 여행객은 붐비는 동·서문 대신 새로 복원된 남문 코스로 한결 쾌적한 오전 타프롬 투어를 즐길 수 있습니다."
+    },
+    "zh": {
+      "title": "暹粒塔布笼寺南门历时三年修复正式落成开放",
+      "bullets": [
+        "仙女机构（APSARA）与印度考古调查局（ASI）于12月30日正式为修复完工的暹粒塔布笼寺南门举行启用仪式。",
+        "历时三年的联合保护工程在加固古老砂岩结构与雕刻的同时，完整保留了古树盘根的原始丛林风貌。",
+        "毗邻吴哥票务中心的吴哥游客欢迎与解说中心也同步向游客展示高棉帝国历史脉络。"
+      ],
+      "impact": "2027年赴暹粒自由行旅客可优先选择新开放的南门清晨路线，避开主入口人流并拍摄最佳光影。"
+    },
+    "km": {
+      "title": "ខ្លោងទ្វារខាងត្បូងប្រាសាទតាព្រហ្មត្រូវបានសម្ពោធដាក់ឱ្យដំណើរការក្រោយការជួសជុល ៣ ឆ្នាំ",
+      "bullets": [
+        "អាជ្ញាធរជាតិអប្សរា និងស្ថាប័នបុរាណវិទ្យាឥណ្ឌា (ASI) បានសម្ពោធខ្លោងទ្វារខាងត្បូងប្រាសាទតាព្រហ្ម នៅថ្ងៃទី ៣០ ធ្នូ ២០២៦។",
+        "ការជួសជុលរយៈពេល ៣ ឆ្នាំបានពង្រឹងរចនាសម្ព័ន្ធថ្មភក់បុរាណ ដោយរក្សាបាននូវសម្រស់ធម្មជាតិដើម។",
+        "មជ្ឈមណ្ឌលស្វាគមន៍ និងបកស្រាយអង្គរក៏ជួយផ្តល់ព័ត៌មានប្រវត្តិសាស្ត្រដល់ភ្ញៀវទេសចរផងដែរ។"
+      ],
+      "impact": "ភ្ញៀវទេសចរឆ្នាំ ២០២៧ អាចចូលទស្សនាប្រាសាទតាព្រហ្មតាមខ្លោងទ្វារខាងត្បូងថ្មីប្រកបដោយសុវត្ថិភាព និងស្រស់ស្អាត។"
+    }
+  },
+  {
+    "id": "news-sambor-prei-kuk-unesco-review-2026",
+    "category": "travel",
+    "date": "2026-12-30",
+    "source": "Cambodia / Khmer Times",
+    "en": {
+      "title": "Cambodia Reviews Conservation & Visitor Upgrades at UNESCO-Listed Sambor Prei Kuk",
+      "bullets": [
+        "Authorities launched a comprehensive review of conservation and tourism infrastructure at the UNESCO-listed Sambor Prei Kuk temple zone in Kampong Thom province.",
+        "Officials aim to solve on-site operational bottlenecks and upgrade visitor facilities to attract more overland travelers moving between Phnom Penh and Siem Reap.",
+        "Positioned along National Road 6, the 7th-century pre-Angkorian brick temple complex is being positioned as Cambodia's premier mid-route heritage stop."
+      ],
+      "impact": "Road-trippers driving Phnom Penh–Siem Reap in 2027 can expect better signage, shaded trails, and smoother site access at Kampong Thom."
+    },
+    "ko": {
+      "title": "캄보디아, 유네스코 세계유산 '삼보르 프레이 쿡' 보존 및 관광 인프라 점검 착수",
+      "bullets": [
+        "캄보디아 당국이 캄퐁톰(Kampong Thom)주 유네스코 세계유산 삼보르 프레이 쿡(Sambor Prei Kuk) 사원군의 보존 현황과 관광 시설 개선 점검에 착수했습니다.",
+        "현장 운영 애로사항을 해소하고 방문객 편의시설을 업그레이드해 프놈펜~씨엠립 육로 이동객 유치를 확대한다는 계획입니다.",
+        "6번 국도 중간에 위치한 7세기 앙코르 이전 벽돌 사원 유적지로, 2027년 핵심 연계 문화 코스로 부상하고 있습니다."
+      ],
+      "impact": "프놈펜과 씨엠립을 차량으로 오가는 여행자라면 2027년 반나절 경유 코스로 삼보르 프레이 쿡을 넣기 한층 수월해집니다."
+    },
+    "zh": {
+      "title": "柬埔寨启动世界遗产三波坡雷古寺保护与旅游设施升级评估",
+      "bullets": [
+        "柬埔寨相关部门已对磅同省联合国教科文组织世界遗产三波坡雷古寺（Sambor Prei Kuk）开展保护进展与旅游配套升级评估。",
+        "此举旨在解决景区运营短板并改善游客体验，吸引更多往返金边与暹粒的陆路自驾及包车游客。",
+        "这座坐落于6号公路沿线的7世纪前吴哥砖石古迹群正被打造为2027年中途文化打卡核心站点。"
+      ],
+      "impact": "2027年沿6号公路往返金边与暹粒的旅客，可期待更完善的景区导览与半日顺游体验。"
+    },
+    "km": {
+      "title": "កម្ពុជាពិនិត្យឡើងវិញនូវការអភិរក្ស និងការលើកកម្ពស់ទេសចរណ៍នៅប្រាសាទសំបូរព្រៃគុក",
+      "bullets": [
+        "អាជ្ញាធរកម្ពុជាកំពុងពិនិត្យវឌ្ឍនភាពការអភិរក្ស និងកែលម្អហេដ្ឋារចនាសម្ព័ន្ធទេសចរណ៍នៅរមណីយដ្ឋានបេតិកភណ្ឌពិភពលោកសំបូរព្រៃគុក ខេត្តកំពង់ធំ។",
+        "គោលដៅគឺដោះស្រាយបញ្ហាប្រតិបត្តិការ និងបង្កើនភាពទាក់ទាញសម្រាប់ភ្ញៀវជាតិ និងអន្តរជាតិ។",
+        "ទីតាំងតាមបណ្តោយផ្លូវជាតិលេខ ៦ នេះជាចំណុចឈប់សម្រាកវប្បធម៌ដ៏សំខាន់រវាងភ្នំពេញ និងសៀមរាប។"
+      ],
+      "impact": "អ្នកធ្វើដំណើរតាមផ្លូវគោករវាងភ្នំពេញ និងសៀមរាបនឹងទទួលបានបទពិសោធន៍ទស្សនាកាន់តែងាយស្រួល។"
+    }
+  },
+  {
+    "id": "news-moc-made-in-cambodia-agrotourism-2026",
+    "category": "cambodia",
+    "date": "2026-12-31",
+    "source": "Cambodia / Khmer Times (MoC · MoT)",
+    "en": {
+      "title": "Cambodia Expands #MadeInCambodia Push & Rural Agro-Transport as Chinese Group Eyes Agro-Tourism",
+      "bullets": [
+        "The Ministry of Commerce reviewed progress on its #MadeInCambodia campaign to boost domestic trade and shelf space for locally produced goods.",
+        "Three Cambodian ministries are coordinating rural road and agricultural transport upgrades to cut farm-to-market logistics costs.",
+        "Separately, China's Xiongtong Holding Group signaled interest in using Cambodia as a strategic ASEAN base for agro-tourism development."
+      ],
+      "impact": "Local F&B brands, agri-processors, and eco-resort operators face growing government backing and fresh cross-border partnership demand in 2027."
+    },
+    "ko": {
+      "title": "캄보디아 '#MadeInCambodia' 내수 확대·농촌 물류 개선…중국 기업 농촌관광 투자 검토",
+      "bullets": [
+        "캄보디아 상무부(MoC)가 국산 제품 판로 확대와 내수 진작을 위한 '#MadeInCambodia' 캠페인 성과를 점검했습니다.",
+        "관련 3개 부처는 농산물 운송비 절감과 지역 경제 활성화를 위해 농촌 도로·물류 인프라 협력을 강화하고 있습니다.",
+        "별도로 중국 슝퉁 홀딩 그룹(Xiongtong)이 캄보디아를 아세안 농촌관광(Agro-tourism) 거점으로 삼는 투자 방안을 검토 중입니다."
+      ],
+      "impact": "현지 식품 가공·로컬 브랜드·에코리조트 사업자는 2027년 정부 판로 지원과 외국인 합작 수요 확대를 기대할 수 있습니다."
+    },
+    "zh": {
+      "title": "柬埔寨深化“柬埔寨制造”与农村农运基建，中企拟布局东盟农业旅游基地",
+      "bullets": [
+        "柬埔寨商业部（MoC）总结“#MadeInCambodia”推广成效，持续扩大本土制造商品在国内市场的流通渠道。",
+        "柬埔寨三部委正加强跨部门协作，升级农村道路与农产品运输体系，降低产地到市场的物流成本。",
+        "与此同时，中国雄通控股集团（Xiongtong Holding Group）正考察将柬埔寨打造成面向东盟市场的农业旅游战略基地。"
+      ],
+      "impact": "本土食品加工、农业供应链及生态度假项目将在2027年迎来政策扶持与跨境资本合作新机遇。"
+    },
+    "km": {
+      "title": "ក្រសួងពាណិជ្ជកម្មពង្រឹងយុទ្ធនាការ #MadeInCambodia ខណៈក្រុមហ៊ុនចិនសម្លឹងមើលការវិនិយោគកសិ-ទេសចរណ៍",
+      "bullets": [
+        "ក្រសួងពាណិជ្ជកម្មបានពិនិត្យវឌ្ឍនភាពយុទ្ធនាការ #MadeInCambodia ដើម្បីជំរុញពាណិជ្ជកម្មក្នុងស្រុក និងផលិតផលខ្មែរ។",
+        "ក្រសួងចំនួន ៣ កំពុងសហការលើកកម្ពស់ហេដ្ឋារចនាសម្ព័ន្ធជនបទ ដើម្បីសម្រួលការដឹកជញ្ជូនកសិផល។",
+        "ក្រុមហ៊ុនចិន Xiongtong កំពុងពិចារណាកម្ពុជាជាមូលដ្ឋានកសិ-ទេសចរណ៍សម្រាប់ទីផ្សារអាស៊ាន។"
+      ],
+      "impact": "អាជីវកម្មកែច្នៃកសិផល និងរមណីយដ្ឋានធម្មជាតិនឹងមានឱកាសទីផ្សារកាន់តែទូលំទូលាយក្នុងឆ្នាំ ២០២៧។"
+    }
+  },
+  {
+    "id": "news-korea-2026-inflation-2-7-pct",
+    "category": "economy",
+    "date": "2026-12-31",
+    "source": "South Korea / CNA · Reuters",
+    "en": {
+      "title": "South Korea 2026 Inflation Quickens to 2.7% as December CPI Hits 2.9% YoY",
+      "bullets": [
+        "South Korea's full-year 2026 consumer inflation quickened to 2.7%, with December CPI accelerating to 2.9% YoY—beating the 2.68% Reuters consensus.",
+        "On a monthly basis, December consumer prices rose 0.4% MoM versus the 0.2% forecast, up from November's 2.8% annual pace.",
+        "Hotter year-end inflation keeps the Bank of Korea's cautious, tightening-biased rate stance alive entering early 2027."
+      ],
+      "impact": "Higher-for-longer Korean rates may continue supporting the won near 1,330/USD, helping Koreans sending funds into USD-based Cambodia."
+    },
+    "ko": {
+      "title": "한국 2026년 연간 물가 2.7%·12월 2.9% 상승…한은 긴축 기조 유지 변수",
+      "bullets": [
+        "한국의 2026년 연간 소비자물가 상승률이 2.7%를 기록했으며, 12월 물가는 전년 동월 대비 2.9% 올라 시장 전망치(2.68%)를 웃돌았습니다.",
+        "12월 전월 대비 상승률도 0.4%로 예상치(0.2%)를 상회하며 11월(연 2.8%)보다 오름폭이 커졌습니다.",
+        "연말 물가 압력이 이어지면서 2027년 초 한국은행의 신중한 통화정책 기조가 유지될 가능성이 높아졌습니다."
+      ],
+      "impact": "한국 금리 인하 속도 조절은 원화 강세(1,330원대)를 지지해 캄보디아 달러 송금·체류비 부담을 줄여 주는 요인으로 작용할 수 있습니다."
+    },
+    "zh": {
+      "title": "韩国2026年全年通胀升至2.7%，12月CPI同比涨2.9%超预期",
+      "bullets": [
+        "韩国2026年全年消费者物价指数（CPI）升至2.7%，其中12月同比上涨2.9%，高于路透调查预期的2.68%。",
+        "12月CPI环比上涨0.4%（预期0.2%），较11月2.8%的同比增速进一步加快。",
+        "年末通胀抬头使韩国央行在进入2027年初时继续维持偏紧缩的利率立场。"
+      ],
+      "impact": "韩国利率维持高位有望支撑韩元在1,330附近走强，利好韩企与韩侨向美元计价的柬埔寨市场汇款及消费。"
+    },
+    "km": {
+      "title": "អតិផរណាកូរ៉េខាងត្បូងឆ្នាំ ២០២៦ កើនដល់ ២.៧% ខណៈខែធ្នូឡើងដល់ ២.៩%",
+      "bullets": [
+        "អតិផរណាប្រចាំឆ្នាំ ២០២៦ របស់កូរ៉េខាងត្បូងបានកើនឡើងដល់ ២.៧% ដោយខែធ្នូកើន ២.៩% ខ្ពស់ជាងការព្យាករណ៍។",
+        "សន្ទស្សន៍តម្លៃទំនិញខែធ្នូកើន ០.៤% ធៀបនឹងខែមុន លើសការរំពឹងទុក ០.២%។",
+        "សម្ពាធតម្លៃនេះធ្វើឱ្យធនាគារកណ្តាលកូរ៉េបន្តរក្សាជំហរអត្រាការប្រាក់ប្រុងប្រយ័ត្ននៅដើមឆ្នាំ ២០២៧។"
+      ],
+      "impact": "អត្រាការប្រាក់កូរ៉េខ្ពស់អាចជួយរក្សាស្ថិរភាពប្រាក់វ៉ុន សម្រាប់ការផ្ទេរប្រាក់មកកម្ពុជា។"
+    }
+  },
+  {
+    "id": "news-korea-kospi-5177-yearend-2026",
+    "category": "economy",
+    "date": "2026-12-31",
+    "source": "South Korea / MOFE Korea",
+    "en": {
+      "title": "KOSPI Closes 2026 at 5,177.80 With 3-Year KTB Yield at 3.511% on Year-End Session",
+      "bullets": [
+        "According to South Korea's Ministry of Finance and Economy (MOFE) daily indicators on Dec 31, the benchmark KOSPI closed 2026 at 5,177.80.",
+        "The tech-heavy KOSDAQ finished at 779.11 while the 3-year Korea Treasury Bond (KTB) yield held at 3.511%.",
+        "Strong year-end Korean equity valuations reinforce outbound retail travel and SME investment appetite across ASEAN entering 2027."
+      ],
+      "impact": "Robust Korean capital-market liquidity supports sustained Korean tourist arrivals and corporate expansion into Phnom Penh and Siem Reap."
+    },
+    "ko": {
+      "title": "2026년 연말 코스피 5,177.80 마감·국고채 3년물 3.511% 기록",
+      "bullets": [
+        "한국 기획재정부(MOFE) 12월 31일 일일 경제지표에 따르면 코스피(KOSPI)가 5,177.80으로 2026년을 마감했습니다.",
+        "코스닥(KOSDAQ)은 779.11을 기록했고, 국고채 3년물 금리는 3.511% 수준을 유지했습니다.",
+        "견조한 연말 한국 증시 흐름은 2027년 아세안 지역 해외여행 수요와 중소·중견기업의 동남아 진출 여력을 뒷받침하고 있습니다."
+      ],
+      "impact": "한국 자산시장의 견조한 유동성은 2027년 캄보디아행 한국인 방문객 및 기업 투자 수요에 긍정적인 배경으로 작용합니다."
+    },
+    "zh": {
+      "title": "韩国股市2026年收官：KOSPI报5,177.80点，3年期国债收益率3.511%",
+      "bullets": [
+        "据韩国企划财政部（MOFE）12月31日每日经济指标，韩国综合股价指数（KOSPI）收于5,177.80点。",
+        "科斯达克（KOSDAQ）报779.11点，3年期韩国国债收益率维持在3.511%。",
+        "年末股市强势表现有助于提振2027年韩国居民出境东南亚旅游及企业赴东盟投资意愿。"
+      ],
+      "impact": "韩国资本市场景气度有望持续带动2027年赴柬韩国商旅与企业落地需求。"
+    },
+    "km": {
+      "title": "ផ្សារភាគហ៊ុនកូរ៉េ KOSPI បិទឆ្នាំ ២០២៦ នៅកម្រិត ៥,១៧៧.៨០ ពិន្ទុ",
+      "bullets": [
+        "តាមទិន្នន័យក្រសួងហិរញ្ញវត្ថុកូរ៉េ (MOFE) ថ្ងៃទី ៣១ ធ្នូ សន្ទស្សន៍ KOSPI បិទនៅ ៥,១៧៧.៨០ ពិន្ទុ។",
+        "សន្ទស្សន៍ KOSDAQ ស្ថិតនៅ ៧៧៩.១១ ពិន្ទុ និងអត្រាប័ណ្ណរតនាគារ ៣ ឆ្នាំនៅ ៣.៥១១%។",
+        "ទីផ្សារហិរញ្ញវត្ថុរឹងមាំជួយគាំទ្រការធ្វើដំណើរ និងការវិនិយោគរបស់កូរ៉េមកអាស៊ានក្នុងឆ្នាំ ២០២៧។"
+      ],
+      "impact": "សេដ្ឋកិច្ចកូរ៉េរឹងមាំគឺជាសញ្ញាវិជ្ជមានសម្រាប់ទេសចរ និងវិនិយោគិនកូរ៉េមកកម្ពុជា។"
+    }
+  },
+  {
+    "id": "news-china-asean-ai-cooperation-2026",
+    "category": "economy",
+    "date": "2026-12-31",
+    "source": "China · ASEAN / China Daily",
+    "en": {
+      "title": "China & ASEAN Push Affordable, Adaptable AI Cooperation for 2027 Digital Integration",
+      "bullets": [
+        "Regional policy commentary on Dec 31 highlighted growing China–ASEAN cooperation to make artificial intelligence affordable, accessible, and adaptable for Southeast Asian economies.",
+        "Priorities include practical AI deployment in logistics, agriculture, e-commerce, and SME productivity rather than high-cost frontier infrastructure alone.",
+        "Cambodia's participation in ASEAN digital connectivity initiatives positions local tech startups and service firms to tap lower-cost regional AI tools."
+      ],
+      "impact": "SMEs and digital agencies in Phnom Penh can leverage low-cost ASEAN-tailored AI stacks in 2027 to automate multilingual commerce and logistics."
+    },
+    "ko": {
+      "title": "중국·아세안, 2027년 '저비용·맞춤형 AI 협력'으로 동남아 디지털 통합 가속",
+      "bullets": [
+        "12월 31일 역내 정책 분석에 따르면 중국과 아세안은 동남아 각국 여건에 맞는 저비용·고접근성 AI 협력을 2027년 핵심 과제로 추진하고 있습니다.",
+        "초대형 인프라 경쟁보다 물류·농업·이커머스·중소기업 생산성 향상 등 실용 분야에 AI를 빠르게 적용하는 데 초점을 맞추고 있습니다.",
+        "아세안 디지털 연결성 프로그램에 참여 중인 캄보디아 스타트업과 서비스 기업에도 저비용 AI 도입 기회가 넓어지고 있습니다."
+      ],
+      "impact": "프놈펜의 중소기업·온라인 커머스·콘텐츠 팀은 2027년 다국어 자동화와 저비용 AI 툴을 활용해 운영 효율을 크게 높일 수 있습니다."
+    },
+    "zh": {
+      "title": "中国与东盟推动普惠、适配型AI合作，加速2027区域数字经济一体化",
+      "bullets": [
+        "12月31日区域政策分析指出，中国与东盟正着力推动价格更低、易于获取且贴合本地需求的AI技术合作，赋能东南亚数字一体化。",
+        "合作重点聚焦物流、智慧农业、跨境电商与中小企业提效等实用场景，降低新兴市场智能化门槛。",
+        "深度参与东盟数字互联互通的柬埔寨初创企业与服务商，将更容易接入高性价比的区域AI工具链。"
+      ],
+      "impact": "2027年金边中小企业与跨境电商团队可借助普惠AI工具大幅提升多语言运营与供应链效率。"
+    },
+    "km": {
+      "title": "ចិន និងអាស៊ានជំរុញកិច្ចសហប្រតិបត្តិការ AI តម្លៃសមរម្យសម្រាប់សមាហរណកម្មឌីជីថលឆ្នាំ ២០២៧",
+      "bullets": [
+        "កិច្ចសហប្រតិបត្តិការចិន-អាស៊ានផ្តោតលើការធ្វើឱ្យបច្ចេកវិទ្យា AI មានតម្លៃសមរម្យ និងងាយស្រួលប្រើប្រាស់នៅអាស៊ីអាគ្នេយ៍។",
+        "វិស័យអាទិភាពរួមមាន ភស្តុភារកម្ម កសិកម្ម ពាណិជ្ជកម្មអេឡិចត្រូនិក និងសហគ្រាសធុនតូច និងមធ្យម។",
+        "កម្ពុជាអាចទាញយកប្រយោជន៍ពីបច្ចេកវិទ្យាឌីជីថលតំបន់ដើម្បីបង្កើនផលិតភាពអាជីវកម្ម។"
+      ],
+      "impact": "សហគ្រាសធុនតូចនៅភ្នំពេញអាចប្រើប្រាស់ AI តម្លៃទាបដើម្បីបង្កើនប្រសិទ្ធភាពការងារក្នុងឆ្នាំ ២០២៧។"
+    }
+  },
+  {
+    "id": "news-cambodia-vietnam-moc-bai-bavet-2026",
+    "category": "economy",
+    "date": "2026-12-31",
+    "source": "Cambodia · Vietnam / Khmer Times · VNA",
+    "en": {
+      "title": "Cambodia & Vietnam Advance E-Customs & Joint Inspection Plans at Moc Bai–Bavet Border",
+      "bullets": [
+        "Cambodian and Vietnamese trade officials are advancing electronic customs data exchange and simplified procedures at the Moc Bai–Bavet International Border Gate.",
+        "Both sides are studying a joint inspection mechanism to cut cross-border truck waiting times and lower bilateral freight costs.",
+        "Legal procedures have also been streamlined across international crossings including Tan Nam–Meun Chey, strengthening Ho Chi Minh City–Phnom Penh supply chains."
+      ],
+      "impact": "Manufacturers in Bavet SEZs and Phnom Penh importers sourcing via Ho Chi Minh City can expect faster overland customs turnaround in 2027."
+    },
+    "ko": {
+      "title": "캄보디아·베트남, 바벳-목바이 국경 전자통관·합동검사 추진으로 육로 물류 단축",
+      "bullets": [
+        "캄보디아와 베트남 통상 당국이 바벳(Bavet)–목바이(Moc Bai) 국제 국경 검문소에서 전자 통관 데이터 교환과 통관 절차 간소화를 추진하고 있습니다.",
+        "양국은 화물차 대기 시간과 국경 물류비를 줄이기 위한 합동 검사(Joint Inspection) 도입 방안도 공동 검토 중입니다.",
+        "탄남–믄체이 등 주요 국제 검문소의 법적 절차도 간소화돼 호치민~프놈펜 공급망 연결성이 한층 강화됩니다."
+      ],
+      "impact": "바벳 경제특구(SEZ) 입주 공장과 호치민 경유 원자재를 들여오는 프놈펜 수입 기업은 2027년 육로 통관 시간 단축 효과를 기대할 수 있습니다."
+    },
+    "zh": {
+      "title": "柬越推进木牌—巴域口岸电子通关与联合查验，降本提速陆路物流",
+      "bullets": [
+        "柬埔寨与越南经贸部门正加快推进木牌（Moc Bai）—巴域（Bavet）国际口岸电子海关数据交换与通关流程简化。",
+        "双方正在研究联合查验机制，以压缩跨境货车排队时间并降低双边货运成本。",
+        "包括新南—棉芷在内的多个国际口岸法律程序也已完成优化，进一步打通胡志明市至金边供应链。"
+      ],
+      "impact": "巴域经济特区工厂及经胡志明市采购货物的金边贸易商将在2027年迎来更顺畅的跨境陆运通关体验。"
+    },
+    "km": {
+      "title": "កម្ពុជា និងវៀតណាមជំរុញប្រព័ន្ធគយអេឡិចត្រូនិក និងការត្រួតពិនិត្យរួមនៅច្រកបាវិត-ម៉ុកបៃ",
+      "bullets": [
+        "មន្ត្រីពាណិជ្ជកម្មកម្ពុជា-វៀតណាមកំពុងជំរុញការផ្លាស់ប្តូរទិន្នន័យគយអេឡិចត្រូនិក និងសម្រួលនីតិវិធីនៅច្រកព្រំដែនបាវិត-ម៉ុកបៃ។",
+        "ភាគីទាំងពីរកំពុងសិក្សាយន្តការត្រួតពិនិត្យរួម ដើម្បីកាត់បន្ថយពេលវេលារង់ចាំ និងថ្លៃដឹកជញ្ជូន។",
+        "នីតិវិធីច្បាប់នៅច្រកអន្តរជាតិផ្សេងទៀត រួមទាំងម៉ឺនជ័យ-តាន់ណាម ក៏ត្រូវបានសម្រួលផងដែរ។"
+      ],
+      "impact": "រោងចក្រនៅតំបន់សេដ្ឋកិច្ចពិសេសបាវិត និងក្រុមហ៊ុននាំចូលនឹងទទួលបានការដឹកជញ្ជូនឆ្លងព្រំដែនរហ័សជាងមុន។"
+    }
+  },
+  {
     "id": "news-gdce-aeo-customs-incentives",
     "category": "economy",
     "date": "2026-12-31",

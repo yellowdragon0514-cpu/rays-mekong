@@ -3874,5 +3874,105 @@
     "lat": 11.5586681,
     "lng": 104.9248123,
     "zh": "位于金边隆边区 (Daun Penh)的精选精选酒店，适合日常探店与休闲出行。"
+  },
+  {
+    "id": "cg-bar-garrison",
+    "type": "bar",
+    "area": "BKK1",
+    "name": "The Garrison",
+    "hours": "18:00-01:00",
+    "price": "$$$",
+    "address": "Langka Lane, Street 51, BKK1, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5544,104.9258",
+    "image": "assets/guide-bar.jpg",
+    "lat": 11.5544,
+    "lng": 104.9258,
+    "en": {
+      "desc": "Hidden Peaky Blinders-inspired speakeasy tucked off Langka Lane with moody lighting and craft cocktails."
+    },
+    "ko": {
+      "desc": "랑카 레인(Langka Lane) 안쪽에 숨겨진 피키 블라인더스 콘셉트의 스피크이지 바. 감각적인 분위기와 수준 높은 시그니처 칵테일로 유명합니다."
+    },
+    "zh": {
+      "desc": "隐身于BKK1 Langka Lane巷内的英伦复古风地下酒吧，氛围私密幽暗，主打精致手作鸡尾酒。"
+    },
+    "km": {
+      "desc": "បារបែប Speakeasy ដ៏ល្បីនៅក្នុងច្រក Langka Lane ផ្លូវ ៥១ ជាមួយស្រាក្រឡុកពិសេស។"
+    }
+  },
+  {
+    "id": "cg-cafe-afternoon-club",
+    "type": "cafe",
+    "area": "BKK1",
+    "name": "The Afternoon Club",
+    "hours": "09:00-21:00",
+    "price": "$$",
+    "address": "Street 310, BKK1, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5504,104.9242",
+    "image": "assets/guide-cafe.jpg",
+    "lat": 11.5504,
+    "lng": 104.9242,
+    "en": {
+      "desc": "Relaxed BKK1 neighborhood cafe on Street 310 celebrated for house-brewed craft ginger beer, sodas, and laid-back weekend vibes."
+    },
+    "ko": {
+      "desc": "BKK1 310번가의 여유로운 감성 카페. 직접 만든 수제 진저비어와 크래프트 소다로 주말 오후 휴식처로 사랑받는 곳입니다."
+    },
+    "zh": {
+      "desc": "位于BKK1 310街的社区特色咖啡馆，以自酿精酿姜汁汽水与惬意周末氛围深受本地人与外籍客喜爱。"
+    },
+    "km": {
+      "desc": "ហាងកាហ្វេបរិយាកាសស្រស់ស្រាយនៅផ្លូវ ៣១០ BKK1 ល្បីខាងភេសជ្ជៈ Ginger Beer ធ្វើដោយដៃ។"
+    }
+  },
+  {
+    "id": "cg-hotel-caravan-ehm",
+    "type": "hotel",
+    "area": "Daun Penh",
+    "name": "Caravan Hotel by EHM",
+    "hours": "Open 24 hours",
+    "price": "$$$",
+    "address": "58 Street 228, Daun Penh, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5608,104.9241",
+    "image": "assets/guide-hotel.jpg",
+    "lat": 11.5608,
+    "lng": 104.9241,
+    "en": {
+      "desc": "4-star boutique hotel near Street 240 rated 4.8/5, offering a courtyard pool, spa, and quiet central location."
+    },
+    "ko": {
+      "desc": "240번가 인근 평점 4.8의 4성급 부티크 호텔. 도심 속 수영장과 스파, 조용한 객실로 비즈니스·여행객 모두 만족도가 높습니다."
+    },
+    "zh": {
+      "desc": "毗邻240街的高口碑四星精品酒店（评分4.8/5），配备庭院泳池与水疗中心，闹中取静交通便利。"
+    },
+    "km": {
+      "desc": "សណ្ឋាគារប៊ូទិកផ្កាយ ៤ នៅផ្លូវ ២២៨ មានអាងហែលទឹក និងស្ប៉ា ទទួលបានពិន្ទុ ៤.៨/៥។"
+    }
+  },
+  {
+    "id": "cg-hotel-soma-riverside",
+    "type": "hotel",
+    "area": "Riverside",
+    "name": "SOMA Hotel Riverside",
+    "hours": "Open 24 hours",
+    "price": "$$$",
+    "address": "199 Preah Sisowath Quay, Daun Penh, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5718,104.9288",
+    "image": "assets/guide-hotel.jpg",
+    "lat": 11.5718,
+    "lng": 104.9288,
+    "en": {
+      "desc": "Stylish 4.5-star riverside hotel directly on Sisowath Quay rated 4.6/5 with Tonle Sap river views and spa facilities."
+    },
+    "ko": {
+      "desc": "시소왓 키(Sisowath Quay) 리버사이드에 위치한 4.5성급 호텔(평점 4.6). 톤레삽 강 전망과 스파 시설, 도보 관광 접근성이 뛰어납니다."
+    },
+    "zh": {
+      "desc": "坐落于西索瓦码头河滨大道的4.5星时尚酒店（评分4.6/5），坐拥洞里萨河景并配套水疗设施。"
+    },
+    "km": {
+      "desc": "សណ្ឋាគារផ្កាយ ៤.៥ នៅតាមបណ្តោយវិថីព្រះស៊ីសុវត្ថិ មានទេសភាពទន្លេ និងសេវាស្ប៉ា។"
+    }
   }
 ]

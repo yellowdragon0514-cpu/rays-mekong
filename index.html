@@ -228,7 +228,7 @@
               </div>
               <div class="rounded-md bg-slate-800/80 p-2.5">
                 <div id="live-fx-lbl" class="text-[10px] text-slate-400 uppercase"></div>
-                <div class="text-sm font-extrabold text-amber-300 mt-0.5">4,050 KHR</div>
+                <div class="text-sm font-extrabold text-amber-300 mt-0.5">4,085 KHR</div>
                 <div class="text-[10px] text-slate-400">per $1 USD</div>
               </div>
             </div>
@@ -447,7 +447,7 @@
             </div>
             <div>
               <label for="fx-khr-rate" class="block text-xs font-bold text-slate-600 mb-1.5">KHR per $1</label>
-              <input id="fx-khr-rate" type="number" step="50" value="4050" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:ring-2 focus:ring-[#0f4c5c] focus:outline-none" />
+              <input id="fx-khr-rate" type="number" step="50" value="4085" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:ring-2 focus:ring-[#0f4c5c] focus:outline-none" />
             </div>
             <div>
               <label for="fx-krw-rate" class="block text-xs font-bold text-slate-600 mb-1.5">KRW per $1</label>
@@ -1972,7 +1972,7 @@
       document.getElementById("fx-change-out-lbl").textContent = l === "ko" ? "받을 거스름돈" : l === "zh" ? "应收找零" : l === "km" ? "ប្រាក់អាប់ត្រូវទទួល" : "Change Due";
 
       const usd = Number(document.getElementById("fx-usd").value) || 0;
-      const khrRate = Number(document.getElementById("fx-khr-rate").value) || 4050;
+      const khrRate = Number(document.getElementById("fx-khr-rate").value) || 4085;
       const krwRate = Number(document.getElementById("fx-krw-rate").value) || 1333;
       document.getElementById("fx-out-khr").textContent = `${Math.round(usd * khrRate).toLocaleString()} KHR`;
       document.getElementById("fx-out-krw").textContent = `₩${Math.round(usd * krwRate).toLocaleString()}`;

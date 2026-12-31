@@ -4919,5 +4919,86 @@
     "lat": 11.5536963,
     "lng": 104.9216599,
     "zh": "位于金边万景岗 (BKK)的人气西餐厅，支持地图定位与直达导航。 营业时间：11:30-14:30, 17:30-22:30。"
+  },
+  {
+    "id": "nik-the-greek",
+    "cuisine": "western",
+    "name": "Nik the Greek",
+    "rating": "5.0",
+    "reviews": "531",
+    "address": "#64ZB Street 360, BKK1, Phnom Penh",
+    "hours": "Tue-Sat: 10AM - 10:30PM; Mon: 12PM - 10:30PM; Sun: 10AM - 10PM",
+    "phone": "070 356 945",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5515,104.9228",
+    "image": "assets/food-western.jpg",
+    "area": "BKK1",
+    "lat": 11.5515,
+    "lng": 104.9228,
+    "en": {
+      "desc": "Cozy owner-run Greek taverna in BKK1 praised for authentic gyros platters, homemade moussaka, and warm hospitality."
+    },
+    "ko": {
+      "desc": "BKK1 360번가의 인기 그리스 가정식 레스토랑. 정통 기로스 플래터와 홈메이드 무사카, 친절한 주인장 응대로 평점 5.0을 유지하는 맛집입니다."
+    },
+    "zh": {
+      "desc": "位于BKK1 360街的口碑希腊小馆，由老板亲自打理，主打正宗希腊烤肉拼盘与手工千层茄子（Moussaka），评分高达5.0。"
+    },
+    "km": {
+      "desc": "ភោជនីយដ្ឋានក្រិកដ៏ល្បីនៅ BKK1 ផ្លូវ ៣៦០ ដែលមានម្ហូប Gyros និង Moussaka រសជាតិដើម។"
+    }
+  },
+  {
+    "id": "taste-budz-bkk1",
+    "cuisine": "indian",
+    "name": "Taste Budz",
+    "rating": "4.4",
+    "reviews": "349",
+    "address": "#13E Street 51 (near St. 282), BKK1, Phnom Penh",
+    "hours": "Mon-Sun: 8AM - 2PM, 5:30PM - 10PM",
+    "phone": "017 913 812",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5553,104.9255",
+    "image": "assets/food-indian.jpg",
+    "area": "BKK1",
+    "lat": 11.5553,
+    "lng": 104.9255,
+    "en": {
+      "desc": "All-day Keralan and South Indian eatery in BKK1 known for crispy dosas, kadala curry, and strong vegetarian options."
+    },
+    "ko": {
+      "desc": "BKK1 51번가 인근 남인도·케랄라 전문 식당. 바삭한 도사(Dosa)와 카달라 커리, 채식 메뉴가 잘 갖춰져 있어 가성비 좋은 점심·저녁으로 인기입니다."
+    },
+    "zh": {
+      "desc": "位于BKK1 51街的南印度喀拉拉风味餐厅，以酥脆印度薄饼（Dosa）、鹰嘴豆咖喱及丰富素食选择广受好评。"
+    },
+    "km": {
+      "desc": "ភោជនីយដ្ឋានឥណ្ឌាខាងត្បូងនៅ BKK1 ល្បីខាងនំ Dosa និងការីបួសរសជាតិឆ្ងាញ់។"
+    }
+  },
+  {
+    "id": "machida-shoten-bkk1",
+    "cuisine": "japanese",
+    "name": "Machida Shoten",
+    "rating": "4.5",
+    "reviews": "320",
+    "address": "Street 63, BKK1, Phnom Penh",
+    "hours": "Mon-Sun: 11AM - 2AM",
+    "phone": "",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5522,104.9219",
+    "image": "assets/food-japanese.jpg",
+    "area": "BKK1",
+    "lat": 11.5522,
+    "lng": 104.9219,
+    "en": {
+      "desc": "Yokohama Iekei-style Japanese ramen house on Street 63 serving rich tonkotsu-shoyu bowls until 2 AM."
+    },
+    "ko": {
+      "desc": "BKK1 63번가의 요코하마 이에케 스타일 일본 라멘 전문점. 진한 돈코츠 소유 라멘을 새벽 2시까지 즐길 수 있어 야식 명소로 꼽힙니다."
+    },
+    "zh": {
+      "desc": "位于BKK1 63街的横滨家系日式拉面店，浓厚豚骨酱油汤底营业至凌晨2点，是金边热门深夜食堂。"
+    },
+    "km": {
+      "desc": "ហាងមីរ៉ាមេនជប៉ុនបែបយូកូហាម៉ានៅផ្លូវ ៦៣ BKK1 បើករហូតដល់ម៉ោង ២ ទៀបភ្លឺ។"
+    }
   }
 ]
