@@ -983,28 +983,90 @@
       }
     }
 
+    const STAY_OPTIONS_BY_VISA = {
+      T: {
+        ko: [
+          { value: "30", label: "30일 이내 (단수 입국 · 연장 없음)", fee: 0, multi: false },
+          { value: "60", label: "31~60일 (관광 30일 1회 연장 · 약 $45)", fee: 45, multi: false }
+        ],
+        en: [
+          { value: "30", label: "Up to 30 days (Single entry · No extension)", fee: 0, multi: false },
+          { value: "60", label: "31–60 days (1x 30-day extension · ~$45)", fee: 45, multi: false }
+        ],
+        km: [
+          { value: "30", label: "រហូតដល់ ៣០ថ្ងៃ (ចូលម្តង · មិនបន្ត)", fee: 0, multi: false },
+          { value: "60", label: "៣១–៦០ថ្ងៃ (បន្ត ៣០ថ្ងៃ ១ដង · ប្រហែល $45)", fee: 45, multi: false }
+        ]
+      },
+      E: {
+        ko: [
+          { value: "30", label: "30일 이내 (입국 비자만 · 연장 없음)", fee: 0, multi: false },
+          { value: "ext1", label: "+1개월 연장 (단수 입국 · 약 $45)", fee: 45, multi: false },
+          { value: "ext3", label: "+3개월 연장 (단수 입국 · 약 $80)", fee: 80, multi: false },
+          { value: "ext6", label: "+6개월 연장 (복수 입국 · 약 $155)", fee: 155, multi: true },
+          { value: "ext12", label: "+12개월 연장 (복수 입국 · 약 $290)", fee: 290, multi: true }
+        ],
+        en: [
+          { value: "30", label: "Up to 30 days (Entry visa only)", fee: 0, multi: false },
+          { value: "ext1", label: "+1 Month Extension (Single entry · ~$45)", fee: 45, multi: false },
+          { value: "ext3", label: "+3 Months Extension (Single entry · ~$80)", fee: 80, multi: false },
+          { value: "ext6", label: "+6 Months Extension (Multiple entry · ~$155)", fee: 155, multi: true },
+          { value: "ext12", label: "+12 Months Extension (Multiple entry · ~$290)", fee: 290, multi: true }
+        ],
+        km: [
+          { value: "30", label: "រហូតដល់ ៣០ថ្ងៃ (ទិដ្ឋាការចូលតែប៉ុណ្ណោះ)", fee: 0, multi: false },
+          { value: "ext1", label: "បន្ត +១ខែ (ចូលម្តង · ប្រហែល $45)", fee: 45, multi: false },
+          { value: "ext3", label: "បន្ត +៣ខែ (ចូលម្តង · ប្រហែល $80)", fee: 80, multi: false },
+          { value: "ext6", label: "បន្ត +៦ខែ (ចេញចូលច្រើនដង · ប្រហែល $155)", fee: 155, multi: true },
+          { value: "ext12", label: "បន្ត +១២ខែ (ចេញចូលច្រើនដង · ប្រហែល $290)", fee: 290, multi: true }
+        ]
+      }
+    };
+
     function renderCalculator() {
       const t = UI[state.lang];
       const visaSelect = document.getElementById("calc-visa-type");
       const entrySelect = document.getElementById("calc-entry-method");
       const staySelect = document.getElementById("calc-stay-option");
 
+      const { visaType, travelers } = state.calc;
+      const stayGroup = visaType === "T" ? "T" : "E";
+      const validStays = STAY_OPTIONS_BY_VISA[stayGroup][state.lang];
+
+      // Auto-correct stayOption if user switched between T and E visas
+      if (!validStays.some(o => o.value === state.calc.stayOption)) {
+        state.calc.stayOption = validStays[0].value;
+      }
+
       visaSelect.innerHTML = t.visaOptions.map(o => `<option value="${o.value}" ${state.calc.visaType === o.value ? "selected" : ""}>${o.label}</option>`).join("");
       entrySelect.innerHTML = t.entryOptions.map(o => `<option value="${o.value}" ${state.calc.entryMethod === o.value ? "selected" : ""}>${o.label}</option>`).join("");
-      staySelect.innerHTML = t.stayOptions.map(o => `<option value="${o.value}" ${state.calc.stayOption === o.value ? "selected" : ""}>${o.label}</option>`).join("");
+      staySelect.innerHTML = validStays.map(o => `<option value="${o.value}" ${state.calc.stayOption === o.value ? "selected" : ""}>${o.label}</option>`).join("");
 
-      document.getElementById("calc-travelers").value = state.calc.travelers;
-      document.getElementById("calc-travelers-val").textContent = String(state.calc.travelers);
+      document.getElementById("calc-travelers").value = travelers;
+      document.getElementById("calc-travelers-val").textContent = String(travelers);
 
-      const { visaType, stayOption, travelers } = state.calc;
+      const selectedStay = validStays.find(o => o.value === state.calc.stayOption) || validStays[0];
       const baseFee = visaType === "T" ? 30 : 35;
-      const hasTouristExt = visaType === "T" && stayOption === "60";
-      const extFee = hasTouristExt ? 45 : 0;
+      const extFee = selectedStay.fee || 0;
       const perPerson = baseFee + extFee;
       const total = perPerson * travelers;
 
-      document.getElementById("result-total-usd").textContent = `$${total}`;
+      document.getElementById("result-total-usd").textContent = extFee > 0 ? `~$${total}` : `$${total}`;
       document.getElementById("result-total-sub").textContent = `${travelers} ${t.resultSubSuffix}`;
+
+      const extRowLabel = visaType === "T"
+        ? t.breakdownLabels.ext
+        : state.lang === "ko"
+          ? `현지 비자 연장 예상 (${selectedStay.value.replace("ext", "")}개월 · 에이전시 기준)`
+          : state.lang === "km"
+            ? `ការបន្តទិដ្ឋាការ (${selectedStay.value.replace("ext", "")}ខែ · ប៉ាន់ស្មាន)`
+            : `In-Country Extension (${selectedStay.value.replace("ext", "")}m · Est. via agent)`;
+
+      const entryTypeLabel = state.lang === "ko"
+        ? (selectedStay.multi ? "복수 입국 허용 (Multiple Entry)" : "단수 입국 (Single Entry)")
+        : state.lang === "km"
+          ? (selectedStay.multi ? "ចេញចូលច្រើនដង (Multiple Entry)" : "ចូលម្តង (Single Entry)")
+          : (selectedStay.multi ? "Multiple Entry Allowed" : "Single Entry Only");
 
       let breakdownHtml = `
         <div class="flex justify-between gap-2">
@@ -1016,41 +1078,41 @@
           <dd class="font-bold text-emerald-700">${t.breakdownLabels.free}</dd>
         </div>
       `;
-      if (hasTouristExt) {
+      if (extFee > 0) {
         breakdownHtml += `
           <div class="flex justify-between gap-2">
-            <dt class="text-slate-600">${t.breakdownLabels.ext} (~$45 × ${travelers})</dt>
+            <dt class="text-slate-600">${extRowLabel} (~$${extFee} × ${travelers})</dt>
             <dd class="font-bold text-slate-900">~$${extFee * travelers}</dd>
           </div>
         `;
       }
+      breakdownHtml += `
+        <div class="flex justify-between gap-2 pt-2 border-t border-slate-100 text-xs">
+          <dt class="text-slate-500">${state.lang === "ko" ? "입국 유형" : state.lang === "km" ? "ប្រភេទចូល" : "Entry Type"}</dt>
+          <dd class="font-semibold ${selectedStay.multi ? "text-emerald-700" : "text-slate-700"}">${entryTypeLabel}</dd>
+        </div>
+      `;
       document.getElementById("result-breakdown").innerHTML = breakdownHtml;
 
       let ruleNote = "";
-      if (visaType === "T" && stayOption === "long") {
+      if (visaType === "E_EB") {
         ruleNote = state.lang === "ko"
-          ? "주의: 관광 비자(T)는 30일 1회 연장(최대 60일)까지만 가능합니다. 3~12개월 장기 체류라면 일반 비자(Type E, $35)로 입국 후 EB/ER 연장을 선택하세요."
+          ? "EB(비즈니스/취업) 안내: 6개월(약 $145~$163)·12개월(약 $285~$300) 연장 시 복수 입국이 가능합니다. 고용계약서·초청장이 필요하며, 실제 취업/사업 시 연간 워크퍼밋(약 $130, FWCMS)이 별도입니다."
           : state.lang === "en"
-          ? "Note: Tourist Visas (T) can only be extended once for 30 days (60-day maximum). For 3–12 month stays, enter on an Ordinary Visa (Type E, $35) and extend into EB or ER."
-          : "សម្គាល់៖ ទិដ្ឋាការទេសចរណ៍ (T) អាចបន្តបានតែ ១ដង (សរុបអតិបរមា ៦០ថ្ងៃ)។ សម្រាប់ ៣–១២ខែ សូមជ្រើសរើសទិដ្ឋាការធម្មតា (Type E, $35)។";
-      } else if (visaType === "E_EB") {
-        ruleNote = state.lang === "ko"
-          ? "EB(비즈니스/취업) 연장: 입국 후 1·3·6·12개월 연장 가능하며 6·12개월은 복수 입국을 지원합니다. 고용계약서 또는 초청장이 필요하며, 실제 근로 시 워크퍼밋은 별도입니다."
-          : state.lang === "en"
-          ? "EB Extension: Extendable for 1, 3, 6, or 12 months inside Cambodia (6m & 12m allow multiple entry). Requires an employment contract or invitation letter; separate work permit rules apply."
-          : "ការបន្ត EB៖ អាចបន្ត ១, ៣, ៦ ឬ ១២ខែ (៦ខែ និង ១២ខែ អាចចេញចូលច្រើនដង) ដោយត្រូវការកិច្ចសន្យាការងារ ឬលិខិតអញ្ជើញ។";
+          ? "EB Business/Work Note: 6-month (~$145–$163) and 12-month (~$285–$300 via agent) extensions allow multiple entry. Employment/company letter required; a separate annual Work Permit (~$130 via FWCMS) applies if working."
+          : "សម្គាល់ EB៖ ការបន្ត ៦ខែ (~$155) និង ១២ខែ (~$290) អនុញ្ញាតឱ្យចេញចូលច្រើនដង។ ត្រូវការលិខិតការងារ និងប័ណ្ណការងារប្រចាំឆ្នាំ (~$130) ដាច់ដោយឡែក។";
       } else if (visaType === "E_ER") {
         ruleNote = state.lang === "ko"
-          ? "ER(은퇴) 연장: 만 55세 이상 신청 가능하며 연금 또는 충분한 자금 증빙 시 1년 단위로 연장할 수 있습니다."
+          ? "ER(은퇴) 안내: 만 55세 이상 신청 가능하며 연금·자금 증빙이 필요합니다. 6개월(약 $155)·12개월(약 $290) 연장 시 복수 입국이 허용됩니다."
           : state.lang === "en"
-          ? "ER Extension: Available to applicants aged 55+ with proof of pension or savings, extendable up to 1 year at a time."
-          : "ការបន្ត ER៖ សម្រាប់អ្នកមានអាយុ ៥៥ឆ្នាំឡើងទៅ ដោយមានភស្តុតាងប្រាក់សោធន ឬប្រាក់សន្សំ អាចបន្តបានរហូតដល់ ១ឆ្នាំម្តង។";
+          ? "ER Retirement Note: Available to applicants aged 55+ with proof of pension or savings. 6-month (~$155) and 12-month (~$290) extensions grant multiple entry."
+          : "សម្គាល់ ER៖ សម្រាប់អ្នកមានអាយុ ៥៥ឆ្នាំឡើងទៅ ដោយមានភស្តុតាងប្រាក់សោធន ឬប្រាក់សន្សំ។ ការបន្ត ៦ខែ និង ១២ខែ អាចចេញចូលច្រើនដង។";
       } else {
         ruleNote = state.lang === "ko"
-          ? "2026년 10월 3일부터 여권 실물 스티커 대신 이메일 v-Pass가 발급됩니다. 입국 7일 전 arrival.gov.kh 무료 신고를 잊지 마세요."
+          ? "관광 비자(Type T): 최대 60일(30일 기본 + 1회 30일 연장)까지만 체류 가능하며 현지에서 장기 비자로 전환할 수 없습니다. 2026년 10월부터 여권 스티커 없이 이메일 v-Pass로 발급됩니다."
           : state.lang === "en"
-          ? "Since Oct 3, 2026, Cambodia issues electronic v-Passes by email instead of physical passport stickers. File your free e-Arrival at arrival.gov.kh within 7 days before arrival."
-          : "ចាប់ពីថ្ងៃទី ៣ តុលា ២០២៦ កម្ពុជាប្រើប្រាស់ v-Pass តាមអ៊ីមែលជំនួសស្ទីគ័រ។ កុំភ្លេចបំពេញ e-Arrival ឥតគិតថ្លៃនៅ arrival.gov.kh។";
+          ? "Tourist Visa (Type T): 60-day maximum (30 days + one 30-day extension) and cannot be converted to long-term visas in-country. Issued digitally as an email v-Pass since Oct 2026."
+          : "ទិដ្ឋាការទេសចរណ៍ (Type T)៖ អាចស្នាក់នៅអតិបរមា ៦០ថ្ងៃ (៣០ថ្ងៃ + បន្ត ៣០ថ្ងៃ ១ដង) និងមិនអាចប្តូរទៅទិដ្ឋាការរយៈពេលវែងបានទេ។";
       }
       document.getElementById("result-rule-note").textContent = ruleNote;
     }
