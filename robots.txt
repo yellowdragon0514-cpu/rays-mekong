@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mekong-brief.pages.dev/sitemap.xml
+Sitemap: https://rays-mekong.pages.dev/sitemap.xml
