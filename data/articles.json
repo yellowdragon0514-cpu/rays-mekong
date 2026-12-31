@@ -1,8 +1,314 @@
 [
   {
+    "id": "techo-airport-kti-2026-guide",
+    "category": "travel",
+    "featured": true,
+    "date": "2026-12-31",
+    "readTime": "5 min",
+    "image": "assets/phnom-penh-hero.jpg",
+    "source": "Techo International Airport (KTI) Flight Operations",
+    "en": {
+      "title": "Flying Into Phnom Penh in 2026: Techo International Airport (KTI) Routes & Arrival Guide",
+      "summary": "With the old Phnom Penh airport permanently closed, Techo International Airport (KTI) in Kandal Stung now handles international flights from Incheon, Singapore, Bangkok, Kuala Lumpur, and more.",
+      "tags": [
+        "Techo Airport",
+        "KTI",
+        "Phnom Penh"
+      ],
+      "body": [
+        "Travelers flying to Cambodia's capital now arrive at Techo International Airport (KTI), located in Kandal Stung roughly 22 km from central Phnom Penh, following the permanent closure of the legacy Phnom Penh International Airport.",
+        "Daily international departures and arrivals at KTI connect Phnom Penh directly with major Asian and Middle Eastern hubs, including Incheon (ICN), Singapore (SIN), Bangkok Suvarnabhumi (BKK), Kuala Lumpur (KUL), Ho Chi Minh City (SGN), Hong Kong (HKG), and Abu Dhabi (AUH), alongside domestic links to Siem Reap Angkor International Airport (SAI).",
+        "Before boarding a KTI-bound flight, make sure your free Cambodia e-Arrival card (arrival.gov.kh) is submitted within 7 days of arrival and save your digital v-Pass email on your phone for faster immigration clearance."
+      ]
+    },
+    "ko": {
+      "title": "2026 프놈펜 신공항 테초 국제공항(KTI) 입국·노선 완전 가이드",
+      "summary": "기존 프놈펜 국제공항이 영구 폐쇄되고 칸달스퉁의 테초 국제공항(KTI)으로 이전하면서 인천·싱가포르·방콕 등 주요 직항 노선과 입국 동선이 새롭게 바뀌었습니다.",
+      "tags": [
+        "테초국제공항",
+        "KTI",
+        "프놈펜"
+      ],
+      "body": [
+        "기존 프놈펜 국제공항이 영구 폐쇄됨에 따라, 현재 프놈펜으로 입국하는 모든 국제선과 국내선 여객기는 프놈펜 도심에서 약 22km 떨어진 칸달스퉁 지역의 테초 국제공항(KTI)을 이용합니다.",
+        "테초 국제공항에서는 인천(ICN), 싱가포르(SIN), 방콕 수완나품(BKK), 쿠알라룸푸르(KUL), 호치민(SGN), 홍콩(HKG), 아부다비(AUH) 등 주요 국제 노선과 시엠립 앙코르 국제공항(SAI) 국내선이 운항 중입니다.",
+        "출발 전 7일 이내에 공식 사이트(arrival.gov.kh)에서 무료 e-Arrival 입국신고를 완료하고, 이메일로 받은 v-Pass와 숙소 주소를 휴대폰에 저장해 두면 신공항 입국 심사를 빠르게 통과할 수 있습니다."
+      ]
+    },
+    "km": {
+      "title": "មគ្គុទ្ទេសក៍អាកាសយានដ្ឋានអន្តរជាតិតេជោ (KTI) ឆ្នាំ ២០២៦៖ ជើងហោះហើរ និងការមកដល់ភ្នំពេញ",
+      "summary": "បន្ទាប់ពីអាកាសយានដ្ឋានភ្នំពេញចាស់ត្រូវបានបិទជាស្ថាពរ អាកាសយានដ្ឋានអន្តរជាតិតេជោ (KTI) នៅកណ្ដាលស្ទឹង កំពុងទទួលជើងហោះហើរអន្តរជាតិសំខាន់ៗ។",
+      "tags": [
+        "អាកាសយានដ្ឋានតេជោ",
+        "KTI",
+        "ភ្នំពេញ"
+      ],
+      "body": [
+        "អ្នកដំណើរដែលហោះហើរមកកាន់រាជធានីភ្នំពេញ ឥឡូវនេះមកដល់អាកាសយានដ្ឋានអន្តរជាតិតេជោ (KTI) ស្ថិតនៅស្រុកកណ្ដាលស្ទឹង ចម្ងាយប្រហែល ២២គីឡូម៉ែត្រពីកណ្តាលក្រុងភ្នំពេញ។",
+        "អាកាសយានដ្ឋាន KTI ភ្ជាប់ជើងហោះហើរផ្ទាល់ជាមួយទីក្រុងធំៗដូចជា អ៊ីនឈុន (ICN), សិង្ហបុរី (SIN), បាងកក (BKK), កូឡាឡាំពួរ (KUL), ហូជីមិញ (SGN), ហុងកុង (HKG), អាប៊ូដាប៊ី (AUH) និងជើងហោះហើរក្នុងស្រុកទៅសៀមរាប (SAI)។",
+        "មុនពេលឡើងយន្តហោះ សូមបំពេញកាត e-Arrival ឥតគិតថ្លៃនៅ arrival.gov.kh ក្នុងរយៈពេល ៧ថ្ងៃមុនមកដល់ និងរក្សាទុកអ៊ីមែល v-Pass ក្នុងទូរស័ព្ទ។"
+      ]
+    }
+  },
+  {
+    "id": "cambodia-agri-direct-export-2026",
+    "category": "business",
+    "featured": false,
+    "date": "2026-12-31",
+    "readTime": "4 min",
+    "image": "assets/phnom-penh-cafe.jpg",
+    "source": "Construction & Property / Khmer Times",
+    "en": {
+      "title": "Cambodia Pushes Direct Agricultural & Aquaculture Exports to China Beyond Cashews and Pepper",
+      "summary": "YBN Investment Holding met Cambodia's leadership to explore wholesale-backed direct exports spanning freshwater fish, marine aquaculture, and livestock.",
+      "tags": [
+        "Agribusiness",
+        "Exports",
+        "Investment"
+      ],
+      "body": [
+        "Cambodia is broadening its agricultural export pitch to Chinese investors beyond flagship crops like cashew nuts and Kampot pepper. In late December 2026 discussions with YBN Investment Holding, Cambodia's Prime Minister spotlighted freshwater and marine aquaculture alongside livestock farming as priority sectors for direct import channels into China.",
+        "YBN Investment Holding operates wholesale agricultural market platforms designed to connect growers directly with institutional buyers, helping reduce distribution bottlenecks that have historically compressed Cambodian farm margins.",
+        "For regional trade and agribusiness operators in Phnom Penh, the shift highlights growing policy backing for cold-chain logistics, food processing, and direct cross-border wholesale agreements."
+      ]
+    },
+    "ko": {
+      "title": "캄보디아, 캐슈넛·후추 넘어 수산·축산물 대중국 직접 수출 투자 확대",
+      "summary": "YBN 투자홀딩스와의 회담에서 캄보디아 정부가 담수·해양 양식과 축산업의 대중국 직수출 및 도매 유통 플랫폼 협력을 강조했습니다.",
+      "tags": [
+        "농업비즈니스",
+        "수출",
+        "투자"
+      ],
+      "body": [
+        "캄보디아가 기존 주력 수출품인 캐슈넛과 후추를 넘어 수산 양식과 축산업 분야의 대중국 직접 수출 확대에 속도를 내고 있습니다. 2026년 12월 말 YBN 투자홀딩스와의 회담에서 캄보디아 총리는 담수·해양 어류 양식과 축산물의 직수출 잠재력을 직접 강조했습니다.",
+        "농산물 도매 시장 플랫폼을 운영하는 YBN 투자홀딩스는 생산자와 구매자를 직접 연결해 판로 확보와 유통 비용 절감에 강점을 갖고 있어, 현지 농축수산 기업들의 시장 접근성 개선이 기대됩니다.",
+        "캄보디아 현지에 진출한 무역·식품 가공·콜드체인 물류 사업자들에게는 향후 농수산 가공 및 대중국 직수출 공급망 확대가 중요한 기회 요인으로 부상하고 있습니다."
+      ]
+    },
+    "km": {
+      "title": "កម្ពុជាជំរុញការនាំចេញផលិតផលកសិកម្ម និងវារីវប្បកម្មផ្ទាល់ទៅប្រទេសចិន",
+      "summary": "ក្រុមហ៊ុន YBN Investment Holding ពិភាក្សាអំពីការវិនិយោគលើវិស័យវារីវប្បកម្ម និងការចិញ្ចឹមសត្វ ដើម្បីនាំចេញផ្ទាល់ទៅទីផ្សារចិន។",
+      "tags": [
+        "កសិ-ធុរកិច្ច",
+        "ការនាំចេញ",
+        "វិនិយោគ"
+      ],
+      "body": [
+        "ក្រៅពីដំណាំស្នូលដូចជាស្វាយចន្ទី និងម្រេច រាជរដ្ឋាភិបាលកម្ពុជាកំពុងជំរុញសក្តានុពលនៃវិស័យវារីវប្បកម្ម (ត្រីទឹកសាប និងត្រីសមុទ្រ) និងការចិញ្ចឹមសត្វ សម្រាប់ការនាំចេញផ្ទាល់ទៅប្រទេសចិន។",
+        "ក្រុមហ៊ុន YBN Investment Holding ដែលមានបទពិសោធន៍គ្រប់គ្រងផ្សារបោះដុំកសិផល កំពុងសិក្សាវិធីភ្ជាប់ផលិតករកម្ពុជាផ្ទាល់ជាមួយអ្នកទិញ ដើម្បីដោះស្រាយបញ្ហាទីផ្សារ។",
+        "និន្នាការនេះបង្ហាញពីឱកាសថ្មីៗសម្រាប់ធុរកិច្ចកែច្នៃម្ហូបអាហារ និងប្រព័ន្ធដឹកជញ្ជូនត្រជាក់នៅកម្ពុជា។"
+      ]
+    }
+  },
+  {
+    "id": "cambodia-petrochemical-park-2026",
+    "category": "business",
+    "featured": false,
+    "date": "2026-12-30",
+    "readTime": "4 min",
+    "image": "assets/phnom-penh-hero.jpg",
+    "source": "Khmer Times Business Desk",
+    "en": {
+      "title": "CNCEC Explores Petrochemical & Fertilizer Industrial Park Investment in Cambodia",
+      "summary": "China National Chemical Engineering Corporation signaled interest in partnering with local firms on refining, raw materials, and fertilizer manufacturing.",
+      "tags": [
+        "Industry",
+        "Energy",
+        "FDI"
+      ],
+      "body": [
+        "China National Chemical Engineering Corporation (CNCEC), which operates over 100 branches across more than 80 countries, expressed formal interest in late December 2026 in establishing a petrochemical industrial park in Cambodia alongside local partners.",
+        "According to company leadership, the proposed industrial park would target petrochemical refining, industrial raw materials, and agricultural fertilizer production—sectors directly tied to lowering domestic farming input costs and strengthening Cambodia's energy supply chain.",
+        "For foreign investors monitoring Cambodia's industrial corridors, large-scale chemical and energy infrastructure proposals signal a gradual shift from pure light manufacturing toward heavier industrial capacity."
+      ]
+    },
+    "ko": {
+      "title": "중국 CNCEC, 캄보디아 석유화학·비료 산업단지 합작 투자 검토",
+      "summary": "80개국 이상에 진출한 CNCEC가 현지 기업과 협력해 정유·원자재·농업용 비료 생산 산업단지 조성을 논의했습니다.",
+      "tags": [
+        "산업단지",
+        "에너지",
+        "외국인투자"
+      ],
+      "body": [
+        "전 세계 80여 개국에 100개 이상의 지사를 둔 중국화학공정집단(CNCEC)이 2026년 12월 말 캄보디아 총리와의 면담에서 현지 기업과 합작으로 석유화학 산업단지 조성을 검토 중이라고 밝혔습니다.",
+        "제안된 산업단지는 석유화학 정제, 산업용 원자재 생산, 농업용 비료 제조에 초점을 맞추고 있어 캄보디아 농업의 비료 수입 의존도를 낮추고 에너지·산업 역량을 끌어올리는 것이 목표입니다.",
+        "봉제·경공업 중심이었던 캄보디아 산업 구조가 중화학·에너지 인프라 투자 논의로 점차 확장되고 있다는 점에서 현지 진출 기업과 투자자들의 관심이 모이고 있습니다."
+      ]
+    },
+    "km": {
+      "title": "ក្រុមហ៊ុន CNCEC សិក្សាបង្កើតសួនឧស្សាហកម្មគីមីឥន្ធនៈ និងជីកសិកម្មនៅកម្ពុជា",
+      "summary": "ក្រុមហ៊ុនវិស្វកម្មគីមីអន្តរជាតិ CNCEC បង្ហាញចំណាប់អារម្មណ៍សហការជាមួយក្រុមហ៊ុនក្នុងស្រុក ដើម្បីផលិតវត្ថុធាតុដើម និងជីកសិកម្ម។",
+      "tags": [
+        "ឧស្សាហកម្ម",
+        "ថាមពល",
+        "វិនិយោគ"
+      ],
+      "body": [
+        "ក្រុមហ៊ុន CNCEC ដែលមានប្រតិបត្តិការជាង ១០០សាខានៅក្នុងប្រទេសជាង ៨០ បានបង្ហាញចំណាប់អារម្មណ៍ក្នុងការបង្កើតសួនឧស្សាហកម្មគីមីឥន្ធនៈនៅកម្ពុជា ដោយសហការជាមួយក្រុមហ៊ុនក្នុងស្រុក។",
+        "គម្រោងនេះគ្រោងផ្តោតលើការចម្រាញ់គីមីឥន្ធនៈ ការផលិតវត្ថុធាតុដើម និងការផលិតជីកសិកម្ម ដើម្បីជួយពង្រឹងសមត្ថភាពឧស្សាហកម្ម និងវិស័យថាមពលកម្ពុជា។",
+        "នេះជាសញ្ញាវិជ្ជមានមួយសម្រាប់ការធ្វើពិពិធកម្មឧស្សាហកម្មកម្ពុជាឆ្ពោះទៅរកវិស័យឧស្សាហកម្មធុនធ្ងន់ និងកសិ-ឧស្សាហកម្ម។"
+      ]
+    }
+  },
+  {
+    "id": "bakong-khqr-digital-payments-2026",
+    "category": "living",
+    "featured": false,
+    "date": "2026-12-29",
+    "readTime": "5 min",
+    "image": "assets/phnom-penh-cafe.jpg",
+    "source": "National Bank of Cambodia / Bakong",
+    "en": {
+      "title": "Paying With KHQR in Cambodia: Bakong Local Banks vs. the Bakong Tourists App",
+      "summary": "Cambodia's unified KHQR code works almost everywhere from cafes to tuk-tuks—here is what residents and short-term visitors should know about fees and setup.",
+      "tags": [
+        "Bakong",
+        "KHQR",
+        "Cashless"
+      ],
+      "body": [
+        "Across Phnom Penh and Siem Reap, scanning a single KHQR code via Cambodia's National Bank (NBC) Bakong network has become the default way to pay at cafes, supermarkets, and local shops. Residents with a Cambodian bank account—such as ACLEDA, Canadia, Sathapana, Vattanac, KB Prasac, Phillip Bank, or Cambodia Post Bank—can scan any KHQR seamlessly in USD or KHR.",
+        "For short-term visitors without a local bank account, the NBC offers the Bakong Tourists app, which lets travelers register by email, top up balances at airports or partner hotels, exchange between USD and Riel, and pay merchants via KHQR.",
+        "However, recent traveler feedback highlights two practical caveats: register well before arrival because ID verification can take several days, and watch out for foreign card-link fees—topping up via partner channels or carrying clean USD cash remains essential as a backup."
+      ]
+    },
+    "ko": {
+      "title": "캄보디아 KHQR·바콩(Bakong) 결제 실전 가이드: 거주자 은행 앱 vs 관광객 앱",
+      "summary": "프놈펜 카페부터 로컬 상점까지 보편화된 KHQR 결제 구조와, 단기 여행자가 바콩 투어리스트 앱 사용 시 주의할 인증·수수료 포인트를 정리했습니다.",
+      "tags": [
+        "바콩",
+        "KHQR",
+        "현금없는결제"
+      ],
+      "body": [
+        "프놈펜과 시엠립에서는 캄보디아 중앙은행(NBC)의 바콩(Bakong) 네트워크 기반 통합 QR 코드인 KHQR 결제가 카페, 마트, 식당은 물론 소규모 상점까지 일상화되어 있습니다. ACLEDA, Canadia, Sathapana, Vattanac, KB Prasac, Phillip Bank 등 주요 현지 은행 계좌가 있으면 앱 하나로 USD와 리엘(KHR)을 즉시 결제할 수 있습니다.",
+        "현지 계좌가 없는 단기 여행자를 위해 이메일 가입 후 공항·호텔에서 충전해 KHQR로 결제할 수 있는 'Bakong Tourists' 앱도 제공됩니다.",
+        "다만 실제 여행자 후기에 따르면 신분 인증에 며칠이 걸릴 수 있고 해외 카드 연동 시 수수료 부담이 생길 수 있으므로, 출발 전 미리 가입을 시도하되 깨끗한 USD 현금과 소액 리엘을 반드시 비상용으로 함께 챙기는 것이 안전합니다."
+      ]
+    },
+    "km": {
+      "title": "ការទូទាត់តាម KHQR និងប្រព័ន្ធបាគង (Bakong)៖ អ្វីដែលអ្នករស់នៅ និងអ្នកទេសចរគួរដឹង",
+      "summary": "របៀបប្រើប្រាស់ KHQR នៅទូទាំងកម្ពុជាតាមរយៈធនាគារក្នុងស្រុក និងកម្មវិធី Bakong Tourists សម្រាប់ភ្ញៀវទេសចរ។",
+      "tags": [
+        "បាគង",
+        "KHQR",
+        "ការទូទាត់ឌីជីថល"
+      ],
+      "body": [
+        "ការស្កេន KHQR តាមរយៈប្រព័ន្ធបាគងរបស់ធនាគារជាតិនៃកម្ពុជា គឺជាវិធីទូទាត់ដ៏ពេញនិយមបំផុតនៅតាមហាងកាហ្វេ ផ្សារទំនើប និងអាជីវកម្មទូទៅ។ អ្នកមានគណនីធនាគារក្នុងស្រុកដូចជា ACLEDA, Canadia, Sathapana, Vattanac, KB Prasac ឬ Phillip Bank អាចស្កេនទូទាត់បានភ្លាមៗទាំងប្រាក់ដុល្លារ និងប្រាក់រៀល។",
+        "សម្រាប់អ្នកទេសចរដែលមិនមានគណនីធនាគារក្នុងស្រុក កម្មវិធី Bakong Tourists អនុញ្ញាតឱ្យចុះឈ្មោះតាមអ៊ីមែល បញ្ចូលទឹកប្រាក់នៅព្រលានយន្តហោះ ឬសណ្ឋាគារ និងស្កេន KHQR បាន។",
+        "យ៉ាងណាមិញ អ្នកទេសចរគួរចុះឈ្មោះផ្ទៀងផ្ទាត់អត្តសញ្ញាណមុនថ្ងៃធ្វើដំណើរ និងត្រៀមសាច់ប្រាក់ USD ស្អាតទុកបម្រុងផងដែរ ដើម្បីជៀសវាងថ្លៃសេវាភ្ជាប់កាតបរទេស។"
+      ]
+    }
+  },
+  {
+    "id": "cambodia-tourism-2026-numbers",
+    "category": "travel",
+    "featured": false,
+    "date": "2026-12-26",
+    "readTime": "4 min",
+    "image": "assets/angkor-sunrise.jpg",
+    "source": "Ministry of Tourism / Khmer Times / Xinhua",
+    "en": {
+      "title": "Cambodia Tourism in 2026: What Lower Visitor Numbers Mean for Angkor Wat Travelers",
+      "summary": "International arrivals fell 42.6% in Jan–Oct 2026 to 2.72 million while Angkor welcomed 664,000+ foreign guests—creating uncrowded temples and sharper deals.",
+      "tags": [
+        "Tourism",
+        "Angkor Wat",
+        "2026 Data"
+      ],
+      "body": [
+        "Official Ministry of Tourism data released in late 2026 shows Cambodia recorded 2.72 million international tourist arrivals during the first 10 months of 2026, a 42.6% year-on-year decline following 5.57 million arrivals and $3.87 billion in gross tourism revenue in full-year 2025.",
+        "At Angkor Archaeological Park in Siem Reap, foreign ticketed visitors totaled more than 664,000 through the first 11 months of 2026, down 23.3% year-on-year.",
+        "While the slowdown is a challenge for hospitality operators, independent travelers visiting Siem Reap right now benefit from noticeably quieter sunrise viewpoints at Angkor Wat, easier boutique hotel availability, and more competitive private tour rates."
+      ]
+    },
+    "ko": {
+      "title": "2026 캄보디아 관광 통계 분석: 방문객 감소가 시엠립 여행자에게 주는 의외의 장점",
+      "summary": "2026년 1~10월 외국인 입국객이 272만 명으로 전년 대비 42.6% 줄고 앙코르 유적 방문객도 23.3% 감소하면서, 오히려 한적한 여행과 숙소 가성비가 높아졌습니다.",
+      "tags": [
+        "관광통계",
+        "앙코르와트",
+        "시엠립"
+      ],
+      "body": [
+        "캄보디아 관광부 공식 발표에 따르면 2026년 1~10월 외국인 관광객은 272만 명으로 전년 동기 대비 42.6% 감소했습니다. 2025년 연간 557만 명·관광 수입 약 38억 7,000만 달러를 기록했던 것과 비교하면 뚜렷한 조정 국면입니다.",
+        "시엠립 앙코르 유적지 역시 2026년 1~11월 누적 외국인 방문객이 66만 4,000여 명으로 전년 대비 23.3% 줄어들었습니다.",
+        "현지 숙박·여행 업계에는 부담이지만, 지금 앙코르와트를 찾는 자유여행자 입장에서는 일출 명소의 혼잡도가 크게 낮아지고 부티크 호텔 예약과 프라이빗 투어 가격 경쟁력이 높아진 시기이기도 합니다."
+      ]
+    },
+    "km": {
+      "title": "ស្ថិតិទេសចរណ៍កម្ពុជាឆ្នាំ ២០២៦៖ ស្ថានភាពភ្ញៀវអន្តរជាតិ និងរមណីយដ្ឋានអង្គរ",
+      "summary": "ចំនួនភ្ញៀវទេសចរអន្តរជាតិមកកម្ពុជា និងអង្គរវត្តក្នុងឆ្នាំ ២០២៦ មានការថយចុះបើធៀបនឹងឆ្នាំ ២០២៥ ដែលធ្វើឱ្យការទស្សនាប្រាសាទកាន់តែស្ងប់ស្ងាត់។",
+      "tags": [
+        "ទេសចរណ៍",
+        "អង្គរវត្ត",
+        "ស្ថិតិ ២០២៦"
+      ],
+      "body": [
+        "យោងតាមរបាយការណ៍ក្រសួងទេសចរណ៍ ក្នុងរយៈពេល ១០ខែដំបូងនៃឆ្នាំ ២០២៦ កម្ពុជាទទួលបានភ្ញៀវទេសចរអន្តរជាតិចំនួន ២.៧២លាននាក់ ថយចុះ ៤២.៦% ធៀបនឹងរយៈពេលដូចគ្នាឆ្នាំមុន (ឆ្នាំ ២០២៥ ទទួលបាន ៥.៥៧លាននាក់)។",
+        "ដោយឡែក រមណីយដ្ឋានអង្គរនៅខេត្តសៀមរាប ទទួលបានភ្ញៀវបរទេសជាង ៦៦៤,០០០នាក់ ក្នុងរយៈពេល ១១ខែដំបូងនៃឆ្នាំ ២០២៦ ថយចុះ ២៣.៣%។",
+        "សម្រាប់អ្នកដំណើរដែលមកទស្សនាសៀមរាបនាពេលបច្ចុប្បន្ន ស្ថានភាពនេះផ្តល់ភាពងាយស្រួលក្នុងការកក់សណ្ឋាគារ និងទស្សនាថ្ងៃរះនៅអង្គរវត្តដោយមិនសូវមានភាពកកកុញ។"
+      ]
+    }
+  },
+  {
+    "id": "cambodia-visa-free-trial-2026",
+    "category": "visa",
+    "featured": false,
+    "date": "2026-12-24",
+    "readTime": "4 min",
+    "image": "assets/phnom-penh-hero.jpg",
+    "source": "Khmer Times / Cambodia e-Arrival",
+    "en": {
+      "title": "Cambodia's 2026 Visa-Free Trial & Who Still Needs an e-Visa Before Flying",
+      "summary": "Understanding Cambodia's 2026 multi-entry visa-free trial for Chinese visitors versus standard Type T ($30) and Type E ($35) requirements for other nationalities.",
+      "tags": [
+        "Visa Policy",
+        "e-Arrival",
+        "2026 Rules"
+      ],
+      "body": [
+        "To help revive regional travel demand in 2026, Cambodia rolled out a multi-entry visa-free trial for Chinese visitors. Even under visa-free entry, travelers are still required to complete the free Cambodia e-Arrival card (arrival.gov.kh) before landing.",
+        "For most other international nationalities—including Korean, US, and European passport holders—a Tourist Visa (Type T, $30) or Ordinary Visa (Type E, $35) remains required and can be obtained online via evisa.gov.kh within 3 business days or on arrival.",
+        "Always check your passport's remaining validity (at least 6 months required) and verify whether your planned land border crossing accepts e-Visa before booking multi-country Southeast Asia overland routes."
+      ]
+    },
+    "ko": {
+      "title": "2026 캄보디아 무비자 시범 조치와 한국인·일반 외국인 입국 규정 구분",
+      "summary": "2026년 중국인 대상 복수 무비자 시범 정책과 별개로, 한국인 및 일반 외국인이 챙겨야 할 $30 e-Visa 및 무료 e-Arrival 규정을 정리했습니다.",
+      "tags": [
+        "비자정책",
+        "무비자",
+        "입국규정"
+      ],
+      "body": [
+        "캄보디아는 2026년 관광 회복을 위해 중국 국적 방문객을 대상으로 복수 입국 무비자 시범 조치를 도입했습니다. 다만 무비자 대상자라 하더라도 입국 전 무료 e-Arrival 카드(arrival.gov.kh) 제출은 동일하게 의무입니다.",
+        "한국을 포함한 대부분의 일반 외국인 여행자는 기존과 동일하게 관광 비자(Type T, $30) 또는 일반·비즈니스 비자(Type E, $35)를 발급받아야 하며, 공식 포털(evisa.gov.kh)에서 영업일 3일 내 온라인 발급하거나 공항 도착비자로 받을 수 있습니다.",
+        "여권 잔여 유효기간 6개월 이상 조건과 육로 국경 e-Visa 허용 여부를 출발 전 반드시 확인해 두어야 동남아 연계 여행 시 차질이 없습니다."
+      ]
+    },
+    "km": {
+      "title": "គោលនយោបាយសាកល្បងលើកលែងទិដ្ឋាការឆ្នាំ ២០២៦ និងលក្ខខណ្ឌសម្រាប់ភ្ញៀវទូទៅ",
+      "summary": "ការយល់ដឹងអំពីការសាកល្បងលើកលែងទិដ្ឋាការសម្រាប់ភ្ញៀវចិន និងលក្ខខណ្ឌទិដ្ឋាការ $30/$35 សម្រាប់ភ្ញៀវអន្តរជាតិដទៃទៀត។",
+      "tags": [
+        "គោលនយោបាយទិដ្ឋាការ",
+        "e-Arrival",
+        "២០២៦"
+      ],
+      "body": [
+        "ដើម្បីជំរុញវិស័យទេសចរណ៍ក្នុងឆ្នាំ ២០២៦ កម្ពុជាបានដាក់ចេញការសាកល្បងលើកលែងទិដ្ឋាការចេញចូលច្រើនដងសម្រាប់ភ្ញៀវចិន ប៉ុន្តែពួកគេនៅតែត្រូវបំពេញកាត e-Arrival ឥតគិតថ្លៃនៅ arrival.gov.kh ដដែល។",
+        "សម្រាប់ភ្ញៀវអន្តរជាតិភាគច្រើនផ្សេងទៀត ទិដ្ឋាការទេសចរណ៍ (Type T, $30) ឬទិដ្ឋាការធម្មតា (Type E, $35) នៅតែចាំបាច់ ហើយអាចស្នើតាម evisa.gov.kh ឬពេលមកដល់។",
+        "អ្នកដំណើរទាំងអស់ត្រូវប្រាកដថាលិខិតឆ្លងដែនមានសុពលភាពយ៉ាងតិច ៦ខែ មុនពេលចេញដំណើរ។"
+      ]
+    }
+  },
+  {
     "id": "visa-2026-guide",
     "category": "visa",
-    "featured": true,
+    "featured": false,
     "date": "2026-12-31",
     "readTime": "5 min",
     "image": "assets/phnom-penh-hero.jpg",
