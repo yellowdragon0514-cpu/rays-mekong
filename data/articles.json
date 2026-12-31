@@ -1,5 +1,81 @@
 [
   {
+    "id": "rays-column-01-cambodia-drone-industry",
+    "category": "column",
+    "featured": false,
+    "date": "2026-12-31",
+    "readTime": "6 min",
+    "image": "assets/2026/12/31/column-01-drone-security.jpg",
+    "gallery": [
+      {
+        "src": "assets/2026/12/31/column-01-drone-rescue.jpg",
+        "caption": {
+          "en": "Heavy-lift emergency medical & firefighting rescue drone concept over Phnom Penh",
+          "ko": "프놈펜 도심 화재 진압 및 응급 구급 드론 운용 구상",
+          "km": "គំនិតដ្រូនពន្លត់អគ្គិភ័យ និងសង្គ្រោះបន្ទាន់លើទីក្រុងភ្នំពេញ"
+        }
+      },
+      {
+        "src": "assets/2026/12/31/column-01-drone-taxi.jpg",
+        "caption": {
+          "en": "Electric air-taxi (eVTOL) vertiport linking Techo Airport (KTI) and Koh Pich riverfront",
+          "ko": "테초 신공항(KTI)과 프놈펜 메콩강변·코픽을 잇는 드론택시(eVTOL) 버티포트 구상",
+          "km": "ចំណតដ្រូនតាក់ស៊ី (eVTOL) តភ្ជាប់អាកាសយានដ្ឋានតេជោ (KTI) និងកោះពេជ្រ"
+        }
+      }
+    ],
+    "url": "articles/2026/12/31/rays-column-01-cambodia-drone-industry.html",
+    "source": "Ray's Column (Author's Personal Opinion)",
+    "en": {
+      "title": "[Ray's Column #01] How Cambodia Can Capture Southeast Asia's Drone & Low-Altitude Niche Market",
+      "summary": "From border security and counter-UAS defense to firefighting, emergency medical rescue, and eVTOL drone taxis—why a government-backed regulatory sandbox can turn Cambodia into ASEAN's next drone hub.",
+      "tags": [
+        "Ray's Column",
+        "Drone Industry",
+        "eVTOL"
+      ],
+      "body": [
+        "Legacy heavy industries such as semiconductors, automobiles, and commercial airliners are already locked down by giant economies. Yet the fast-growing global market for mission-specific drones and the 'low-altitude economy' plays by different rules—rewarding agile regulatory sandboxes, modular assembly, and real-world testbeds over massive legacy factories. With 39 Special Economic Zones (SEZs), CDC QIP tax holidays, and the new Techo International Airport (KTI) logistics axis, Cambodia has a rare window to carve out a high-value regional niche.",
+        "1. Security, Defense & Counter-UAS Drones: Autonomous AI thermal-imaging drones are redefining border patrol, port and power-plant security, and tactical reconnaissance at a fraction of manned-aircraft costs. By backing domestic security/tactical drone platforms alongside Counter-UAS (anti-drone) defense systems, Cambodia can modernize national infrastructure protection while opening an export niche across ASEAN and emerging markets.",
+        "2. Firefighting & Emergency Medical Rescue Drones: Rapid high-rise growth in BKK1 and Koh Pich—combined with rush-hour traffic and remote island or Mekong river communities—creates an immediate public-service case for heavy-lift firefighting drones and rapid medical-delivery drones carrying blood, AEDs, and emergency trauma supplies within 10 minutes.",
+        "3. Urban Air Mobility (eVTOL Drone Taxis): Passenger air taxis are still in early commercialization worldwide. Dedicated pilot corridors linking Techo International Airport (KTI) to Phnom Penh's riverfront/Koh Pich in 10 minutes—or Sihanoukville to Koh Rong and Siem Reap's Angkor resort zone—could position Cambodia as one of Southeast Asia's earliest commercial UAM showcase destinations.",
+        "4. Four-Point Government Support Roadmap: (1) Designate dedicated BVLOS & eVTOL regulatory sandbox zones with SSCA; (2) Offer duty-free component imports and maximum 9-year CDC QIP tax holidays inside a dedicated SEZ Drone & Robotics Cluster; (3) Anchor early startup demand via public procurement for firefighting, medical rescue, and border patrol; and (4) Attract Korean, Japanese, and global drone joint ventures paired with university UAV engineering programs."
+      ]
+    },
+    "ko": {
+      "title": "[Ray's Column #01] 캄보디아, '국가 드론 산업'으로 동남아 틈새시장을 선점하라",
+      "summary": "경비·방어·전술 안보 드론부터 화재 진압·응급 구급·드론택시(eVTOL)까지 — 정부 지원과 규제 샌드박스로 캄보디아만의 저고도 경제 틈새시장을 여는 전략 제언.",
+      "tags": [
+        "작성자칼럼",
+        "드론산업",
+        "드론택시"
+      ],
+      "body": [
+        "반도체나 완성차, 대형 항공기 산업은 이미 거대 자본을 가진 강대국들이 시장을 장악했다. 하지만 지금 전 세계에서 가장 빠르게 커지고 있는 특수목적 드론과 '저고도 경제(Low-Altitude Economy)' 시장은 거대한 제철소보다 유연한 규제 샌드박스, 모듈형 조립 역량, 그리고 실증 테스트베드가 승부를 가른다. 39개 경제특구(SEZ), 신투자법(QIP), 그리고 테초 국제공항(KTI) 시대를 연 캄보디아가 국가 차원에서 드론 개발을 전략 지원한다면 동남아 특수 드론 개발·실증·수출의 핵심 틈새시장을 선점할 수 있다.",
+        "1. 경비·방어·전술 안보 드론: AI 열화상 센서와 자율비행 알고리즘을 탑재한 경비·정찰·대응(공격·방어) 드론은 국경 감시와 항만·발전소·SEZ 방호의 표준이 되고 있다. 정부가 자체 경비·정찰 플랫폼과 불법 드론을 탐지·무력화하는 안티드론(Counter-UAS) 방어 체계, 모듈형 전술 무인기 개발을 지원한다면 국방·치안 비용을 낮추는 동시에 아세안 및 신흥국 보안·방산 틈새시장까지 열 수 있다.",
+        "2. 화재 진압·응급 구급 드론: BKK1과 코픽을 중심으로 고층 콘도가 급증하는 프놈펜 도심의 교통체증, 그리고 메콩강 도서·지방 농촌의 의료 접근성 한계는 공공 드론의 가장 확실한 수요처다. 고층 외벽 화재에 소화탄·소화액을 즉각 투하하는 고중량 소방 드론과 혈액·제세동기(AED)·응급 의약품을 10분 내 수송하는 구급 드론망을 구축하면 골든타임을 지키면서 세계가 주목할 실전 운용 데이터를 쌓을 수 있다.",
+        "3. 드론택시(eVTOL): 도심 항공 모빌리티의 꽃인 드론택시는 선진국에서도 아직 상용화 초기다. 칸달스퉁 테초 국제공항(KTI) ↔ 프놈펜 코픽·강변 버티포트를 10분 만에 잇는 비즈니스 셔틀과 시엠립·시아누크빌~코롱섬 프리미엄 관광 에어택시 시범 노선을 먼저 띄우면 캄보디아는 동남아 최초급 미래형 스마트 모빌리티 테스트베드로 도약할 수 있다.",
+        "4. 정부가 실행할 4대 지원 전략: ① 민간항공청(SSCA) 합동 드론·eVTOL 규제 샌드박스 및 비가시권(BVLOS) 실증 특구 지정, ② SEZ 내 '드론·로보틱스 클러스터' 조성 및 부품 무관세·CDC QIP 최장 9년 법인세 면제 부여, ③ 소방·구급·국경경비 공공조달을 초기 앵커 수요로 보장, ④ 한국·일본·글로벌 드론 선도기업과의 합작(JV) 및 현지 대학 드론 정비·자율비행 SW 인력 양성."
+      ]
+    },
+    "km": {
+      "title": "[Ray's Column #01] កម្ពុជាអាចឈានមុខទីផ្សារដ្រូន និងសេដ្ឋកិច្ចកម្ពស់ទាបនៅអាស៊ីអាគ្នេយ៍",
+      "summary": "ពីដ្រូនសន្តិសុខ និងការពារជាតិ រហូតដល់ដ្រូនពន្លត់អគ្គិភ័យ សង្គ្រោះបន្ទាន់ និងដ្រូនតាក់ស៊ី (eVTOL) — ទស្សនៈផ្ទាល់ខ្លួនអំពីការគាំទ្ររបស់រដ្ឋាភិបាលដើម្បីបង្កើតទីផ្សារថ្មី។",
+      "tags": [
+        "ទស្សនៈអ្នកនិពន្ធ",
+        "ឧស្សាហកម្មដ្រូន",
+        "eVTOL"
+      ],
+      "body": [
+        "ខណៈឧស្សាហកម្មធុនធ្ងន់ត្រូវបានគ្របដណ្តប់ដោយប្រទេសធំៗ ទីផ្សារដ្រូនឯកទេស និងសេដ្ឋកិច្ចកម្ពស់ទាបផ្តល់ឱកាសដល់ប្រទេសដែលមានភាពបត់បែនខ្ពស់។ ជាមួយតំបន់សេដ្ឋកិច្ចពិសេស (SEZ) ៣៩ និងអាកាសយានដ្ឋានតេជោ (KTI) កម្ពុជាអាចក្លាយជាមជ្ឈមណ្ឌលសាកល្បង និងផលិតដ្រូនប្រចាំតំបន់។",
+        "១. ដ្រូនសន្តិសុខ និងការពារជាតិ៖ ដ្រូនល្បាតព្រំដែន ការពារហេដ្ឋារចនាសម្ព័ន្ធសំខាន់ៗ និងប្រព័ន្ធប្រឆាំងដ្រូន (Counter-UAS) ជួយពង្រឹងសន្តិសុខដោយចំណាយទាប និងបើកឱកាសនាំចេញក្នុងតំបន់។",
+        "២. ដ្រូនពន្លត់អគ្គិភ័យ និងសង្គ្រោះបន្ទាន់៖ ដ្រូនដឹកទម្ងន់ធ្ងន់សម្រាប់ពន្លត់ភ្លើងអគារខ្ពស់នៅភ្នំពេញ និងដ្រូនដឹកជញ្ជូនឈាម ឬថ្នាំសង្គ្រោះបន្ទាន់ទៅតំបន់ដាច់ស្រយាលក្នុងរយៈពេល ១០នាទី។",
+        "៣. ដ្រូនតាក់ស៊ី (eVTOL)៖ ការតភ្ជាប់អាកាសយានដ្ឋានតេជោ (KTI) ទៅកោះពេជ្រ ឬព្រះសីហនុទៅកោះរ៉ុង នឹងលើកកម្ពស់មុខមាត់កម្ពុជាជាគោលដៅទេសចរណ៍ឆ្លាតវៃ។",
+        "៤. យុទ្ធសាស្ត្រគាំទ្រ ៤ចំណុច៖ បង្កើតតំបន់សាកល្បងបទប្បញ្ញត្តិ (Sandbox) ផ្តល់ការលើកលែងពន្ធ QIP ក្នុង SEZ ប្រើលទ្ធកម្មសាធារណៈជាតម្រូវការដំបូង និងទាក់ទាញការវិនិយោគរួមគ្នាជាមួយក្រុមហ៊ុនបច្ចេកវិទ្យាកូរ៉េ និងជប៉ុន។"
+      ]
+    }
+  },
+  {
     "id": "asean-growth-5-1-cambodia-trade-2026",
     "category": "business",
     "featured": true,

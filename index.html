@@ -112,6 +112,7 @@
           <button type="button" data-nav="living" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="business" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="travel" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
+          <button type="button" data-nav="column" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="dining" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="tools" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition flex items-center gap-1.5"></button>
         </nav>
@@ -136,6 +137,7 @@
         <button type="button" data-nav="living" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="business" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="travel" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
+        <button type="button" data-nav="column" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="dining" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="tools" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
       </div>
@@ -185,6 +187,7 @@
           <button type="button" data-cat="living" class="cat-pill px-2.5 py-1 text-xs font-semibold rounded-full transition"></button>
           <button type="button" data-cat="business" class="cat-pill px-2.5 py-1 text-xs font-semibold rounded-full transition"></button>
           <button type="button" data-cat="travel" class="cat-pill px-2.5 py-1 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cat="column" class="cat-pill px-2.5 py-1 text-xs font-semibold rounded-full transition"></button>
         </div>
       </div>
 
@@ -584,7 +587,7 @@
         route: "/ko/",
         adStatus: "캄보디아 · 동남아 리서치 웹진",
         adActive: true,
-        nav: { all: "전체기사", news: "이슈 뉴스", visa: "비자·입국", living: "리빙·정착", business: "비즈니스", travel: "여행", dining: "시티 가이드", tools: "무료 계산기" },
+        nav: { all: "전체기사", news: "이슈 뉴스", visa: "비자·입국", living: "리빙·정착", business: "비즈니스", travel: "여행", column: "작성자 칼럼", dining: "시티 가이드", tools: "무료 계산기" },
         dining: {
           badge: "프놈펜 검증 맛집 디렉토리",
           title: "프놈펜 레스토랑 가이드",
@@ -669,7 +672,7 @@
         route: "/en/",
         adStatus: "Cambodia & Southeast Asia Research Desk",
         adActive: true,
-        nav: { all: "All Stories", news: "Issue News", visa: "Visa & Entry", living: "Living", business: "Business", travel: "Travel", dining: "City Guide", tools: "Free Tools" },
+        nav: { all: "All Stories", news: "Issue News", visa: "Visa & Entry", living: "Living", business: "Business", travel: "Travel", column: "Ray's Column", dining: "City Guide", tools: "Free Tools" },
         dining: {
           badge: "Verified Phnom Penh Dining Directory",
           title: "Phnom Penh Restaurant Guide",
@@ -754,7 +757,7 @@
         route: "/km/",
         adStatus: "ទស្សនាវដ្តីស្រាវជ្រាវ កម្ពុជា និងអាស៊ីអាគ្នេយ៍",
         adActive: false,
-        nav: { all: "អត្ថបទទាំងអស់", news: "ព័ត៌មានថ្មីៗ", visa: "ទិដ្ឋាការ", living: "ការរស់នៅ", business: "ធុរកិច្ច", travel: "ទេសចរណ៍", dining: "មគ្គុទ្ទេសក៍", tools: "ឧបករណ៍ឥតគិតថ្លៃ" },
+        nav: { all: "អត្ថបទទាំងអស់", news: "ព័ត៌មានថ្មីៗ", visa: "ទិដ្ឋាការ", living: "ការរស់នៅ", business: "ធុរកិច្ច", travel: "ទេសចរណ៍", column: "ទស្សនៈអ្នកនិពន្ធ", dining: "មគ្គុទ្ទេសក៍", tools: "ឧបករណ៍ឥតគិតថ្លៃ" },
         dining: {
           badge: "បញ្ជីភោជនីយដ្ឋានភ្នំពេញ",
           title: "មគ្គុទ្ទេសក៍ភោជនីយដ្ឋានភ្នំពេញ",
@@ -1420,7 +1423,31 @@
 
       document.getElementById("modal-category-badge").textContent = t.nav[art.category];
       document.getElementById("modal-copy-btn").textContent = t.copyLink;
+      const colDisclaimer = art.category === "column"
+        ? (state.lang === "ko"
+            ? "※ 본 칼럼(Ray's Column)은 작성자 개인의 생각과 제언을 담은 글이며, 특정 기관이나 정부의 공식 입장이 아닙니다."
+            : state.lang === "km"
+              ? "សម្គាល់៖ អត្ថបទ Ray's Column នេះជាទស្សនៈ និងគំនិតផ្ទាល់ខ្លួនរបស់អ្នកនិពន្ធ មិនមែនជាជំហរផ្លូវការរបស់ស្ថាប័ន ឬរដ្ឋាភិបាលណាមួយឡើយ។"
+              : "Editor's Note: Ray's Column reflects the personal opinions and perspectives of the author and does not represent the official position of any government or institution.")
+        : "";
+      const disclaimerBanner = colDisclaimer
+        ? `<div class="rounded-lg bg-amber-50 border border-amber-200 px-4 py-3 text-xs font-semibold text-amber-900 leading-relaxed">${colDisclaimer}</div>`
+        : "";
+      const gallery = Array.isArray(art.gallery) ? art.gallery : [];
+      const bodyWithGallery = d.body.map((p, idx) => {
+        let block = `<p>${p}</p>`;
+        if (idx === 2 && gallery[0]) {
+          const cap = (gallery[0].caption && (gallery[0].caption[state.lang] || gallery[0].caption.en)) || "";
+          block += `<figure class="my-4"><img src="${gallery[0].src}" alt="${cap}" class="w-full max-h-80 object-cover rounded-lg border border-slate-200" />${cap ? `<figcaption class="text-[11px] text-slate-500 mt-1.5 text-center">${cap}</figcaption>` : ""}</figure>`;
+        }
+        if (idx === 3 && gallery[1]) {
+          const cap = (gallery[1].caption && (gallery[1].caption[state.lang] || gallery[1].caption.en)) || "";
+          block += `<figure class="my-4"><img src="${gallery[1].src}" alt="${cap}" class="w-full max-h-80 object-cover rounded-lg border border-slate-200" />${cap ? `<figcaption class="text-[11px] text-slate-500 mt-1.5 text-center">${cap}</figcaption>` : ""}</figure>`;
+        }
+        return block;
+      }).join("");
       document.getElementById("article-modal-body").innerHTML = `
+        ${disclaimerBanner}
         <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 leading-snug">${d.title}</h2>
         <div class="flex flex-wrap items-center gap-3 text-xs text-slate-500">
           <span>${art.date}</span>
@@ -1431,8 +1458,9 @@
         </div>
         <img src="${art.image}" alt="${d.title}" class="w-full max-h-72 object-cover rounded-lg border border-slate-200" />
         <div class="space-y-4 text-sm sm:text-[15px] text-slate-800 leading-relaxed">
-          ${d.body.map(p => `<p>${p}</p>`).join("")}
+          ${bodyWithGallery}
         </div>
+        ${disclaimerBanner}
         <div class="pt-2"><a href="${art.url || ('articles/' + art.id + '.html')}" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0f4c5c] hover:underline">Open standalone SEO page ↗</a></div>
         <div class="pt-3">${renderAdSlot("inline")}</div>
         <div class="pt-4 border-t border-slate-200">
