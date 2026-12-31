@@ -9,7 +9,7 @@
     "hours": "Mon-Sun: 10AM - 10PM",
     "phone": "096 380 3775",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3109516811f5ab29:0xb0298cd0774822fa?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-stew.jpg",
     "en": "Highly rated casual Korean kitchen along Street 278 in BKK1, popular for comforting Korean staples and banchan.",
     "ko": "BKK1 278번가에 위치한 평점 4.9 인기 한식당. 깔끔한 한식 메뉴와 반찬으로 현지 교민·외국인 모두에게 호평.",
     "km": "ភោជនីយដ្ឋានអាហារកូរ៉េដ៏ពេញនិយមនៅផ្លូវ 278 តំបន់ BKK1 ដែលល្បីល្បាញដោយសាររសជាតិដើម និងសេវាកម្មល្អ។",
@@ -41,7 +41,7 @@
     "hours": "Mon-Sun: 10AM - 2AM",
     "phone": "010 850 807",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3109513c1043190f:0xf21d078e11837caf?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-stew.jpg",
     "en": "Late-night Korean restaurant on Street 306 open until 2 AM daily, convenient for after-hours dining in BKK1.",
     "ko": "새벽 2시까지 영업하는 BKK1 306번가 심야 한식당. 늦은 저녁 식사나 야식으로 편리.",
     "km": "ភោជនីយដ្ឋានកូរ៉េបើកដល់ម៉ោង ២ទៀបភ្លឺនៅផ្លូវ 306 ស័ក្តិសមសម្រាប់អាហារពេលយប់។",
@@ -57,7 +57,7 @@
     "hours": "Mon-Sun: 10AM - 10PM",
     "phone": "015 797 090",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3109510074dafdc3:0xf275ff180bfeec5a?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-jjajang.jpg",
     "en": "Modern Korean fusion restaurant in BKK praised by reviewers for attentive service and stylish cafe-like ambiance.",
     "ko": "모던하고 깔끔한 분위기와 친절한 서비스로 인기 있는 BKK 360번가 퓨전 한식·브런치 식당.",
     "km": "ភោជនីយដ្ឋានអាហារកូរ៉េបែបទំនើបនៅផ្លូវ 360 ដែលមានបរិយាកាសស្អាត និងសេវាកម្មរួសរាយ។",
@@ -73,7 +73,7 @@
     "hours": "Mon-Sun: 11AM - 10:30PM",
     "phone": "010 465 823",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x310951005c899e17:0xb60b6a8efbe55adb?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-jjajang.jpg",
     "en": "Well-reviewed Korean-Chinese noodle specialist with over 460 Google reviews for jjajangmyeon and casual comfort dishes.",
     "ko": "리뷰 465개 이상의 인기 한국식 중화요리·짜장면 전문점. 매일 밤 10시 30분까지 운영.",
     "km": "ហាងមីខ្មៅកូរ៉េ (Jjajangmyeon) ដ៏ល្បីឈ្មោះនៅភ្នំពេញ ដែលមានការវាយតម្លៃខ្ពស់ពីភ្ញៀវ។",
@@ -89,7 +89,7 @@
     "hours": "Mon-Sun: 11:30AM - 9:30PM",
     "phone": "078 228 853",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3109515c2ac7221f:0x8a3ffb77b5e5e002?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-chinese.jpg",
+    "image": "assets/food-cn-noodle.jpg",
     "en": "Phnom Penh favorite for home-style Chinese dishes in Toul Tompoung (Russian Market area) with 1,300+ reviews.",
     "ko": "뚤뚬뿡(러시안마켓) 지역의 리뷰 1,300개 이상 인기 중식당. 부담 없는 가격의 가정식 중화요리 전문.",
     "km": "ភោជនីយដ្ឋានអាហារចិនដ៏ល្បីនៅទួលទំពូង ដែលមានភ្ញៀវចូលចិត្តច្រើនសម្រាប់ម្ហូបចិនបែបគ្រួសារ។",
@@ -105,7 +105,7 @@
     "hours": "Mon-Sun: 9:30AM - 9:30PM",
     "phone": "078 228 837",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x310951617f61adf3:0xff2c5fd04fed7354?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-chinese.jpg",
+    "image": "assets/food-cn-noodle.jpg",
     "en": "Convenient Aeon Mall 1 branch of Kungfu Kitchen, open from 9:30 AM daily for family and shopping-day meals.",
     "ko": "이온몰 1 2층에 위치한 쿵푸키친 지점. 오전 9시 30분부터 영업해 쇼핑·가족 외식에 편리.",
     "km": "សាខា Kungfu Kitchen នៅជាន់ទី២ ផ្សារទំនើបអ៊ីអន ១ ងាយស្រួលសម្រាប់ការញ៉ាំអាហារជាលក្ខណៈគ្រួសារ។",
@@ -169,7 +169,7 @@
     "hours": "Mon-Sun: 11AM - 12AM",
     "phone": "089 975 588",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x310951c54fe93365:0xe2c32d22d3132b7b?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Stylish Japanese handroll sushi and sake bar on Street 360, open daily until midnight.",
     "ko": "360번가의 세련된 일본식 핸드롤 스시 & 사케 바. 매일 자정까지 운영해 저녁 모임에 인기.",
     "km": "ហាងស៊ូស៊ី Handroll និងសាកេបែបជប៉ុននៅផ្លូវ 360 បើករហូតដល់ម៉ោង ១២យប់។",
@@ -201,7 +201,7 @@
     "hours": "Mon-Sun: 11AM - 2PM, 5 - 9:30PM",
     "phone": "085 614 456",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x310951f12ac1db67:0x66937444df3a2846?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-katsu.jpg",
     "en": "Dedicated Japanese beef katsu (gyukatsu) specialist near Street 19 serving lunch and dinner.",
     "ko": "19번가 인근의 평점 4.8 일본식 규카츠 전문점. 점심(11~14시) 및 저녁(17~21:30) 영업.",
     "km": "ហាងគីវកាតស៊ូ (Gyukatsu) ជប៉ុននៅផ្លូវ 19 មានបម្រើអាហារថ្ងៃត្រង់ និងពេលល្ងាច។",
@@ -217,7 +217,7 @@
     "hours": "Mon-Sun: 10AM - 10PM",
     "phone": "098 371 818",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x310951bb9002d1f7:0x14660296c2438f2c?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Japanese omakase dining option in Tuol Kork for special occasions and chef-curated courses.",
     "ko": "뚜올콕 지역의 일본식 오마카세 전문 레스토랑. 특별한 날 코스 요리에 추천.",
     "km": "ភោជនីយដ្ឋានអូម៉ាកាសេជប៉ុននៅតំបន់ទួលគោក សម្រាប់អាហារពិសេស។",
@@ -249,7 +249,7 @@
     "hours": "Mon-Sun: 11:30AM - 1AM",
     "phone": "092 663 389",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3109512fcec13b39:0xe0ab8387945c330a?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Lively Western dining and lounge venue in the Bassac Lane / Street 308 district, open daily until 1 AM.",
     "ko": "바삭레인(308번가) 일대의 리뷰 1,000개 이상 인기 양식·라운지 레스토랑. 새벽 1시까지 운영.",
     "km": "ភោជនីយដ្ឋាន និងឡោនជ៍បែបអឺរ៉ុបនៅផ្លូវ 308 បើកបម្រើជារៀងរាល់ថ្ងៃដល់ម៉ោង ១ទៀបភ្លឺ។",
@@ -265,7 +265,7 @@
     "hours": "Mon-Sat: 11AM - 2:30PM, 5:30 - 10PM (Sun Closed)",
     "phone": "070 556 654",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x310951f14dcb06d1:0x1950826239249b6e?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Highly rated European-style bistro on leafy Street 240, closed Sundays.",
     "ko": "프놈펜 240번가 감성 거리에 자리한 평점 4.8 유러피언 비스트로. (일요일 휴무)",
     "km": "ភោជនីយដ្ឋានប៊ីស្ត្រូបែបអឺរ៉ុបនៅផ្លូវ 240 ដែលមានការវាយតម្លៃ 4.8 ផ្កាយ (ឈប់ថ្ងៃអាទិត្យ)។",
@@ -329,7 +329,7 @@
     "hours": "Sun-Fri: 10AM - 10PM, Sat: 10AM - 10:30PM",
     "phone": "010 947 609",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3109512fcd77eac7:0xd1da0f9f8f035223?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Authentic local Khmer cooking on Street 21 praised across 640+ reviews for traditional flavors.",
     "ko": "21번가 위치 평점 4.8 로컬 크메르 음식 전문점. 정통 캄보디아 가정식 메뉴로 인기.",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែររសជាតិដើមនៅផ្លូវ 21 ទទួលបានការគាំទ្រខ្ពស់ពីភ្ញៀវជាតិ និងអន្តរជាតិ។",
@@ -361,7 +361,7 @@
     "hours": "Mon-Sun: 11AM - 2:30PM, 5:30 - 9PM",
     "phone": "012 539 977",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x31095133d9de8323:0xaff6b48fceddcb06?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Long-standing Khmer restaurant on Street 174 with 800+ reviews, ideal for introducing visitors to Cambodian cuisine.",
     "ko": "174번가의 전통 깊은 크메르 레스토랑(리뷰 800개 이상). 캄보디아 음식 입문자에게 무난하고 깔끔.",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរប្រពៃណីនៅផ្លូវ 174 ស័ក្តិសមសម្រាប់ភ្ញៀវទេសចរ និងគ្រួសារ។",
@@ -409,7 +409,7 @@
     "hours": "Mon-Sun: 10AM - 10PM",
     "phone": "069 620 109",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x31095164c6051d7d:0xd56c0b7a34490f5?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-vietnamese.jpg",
+    "image": "assets/food-vn-banhmi.jpg",
     "en": "Toul Tompoung (Street 123) branch of BÚN Vietnamese Kitchen, open daily 10 AM to 10 PM.",
     "ko": "뚤뚬뿡 123번가 BÚN 베트남 키친 지점. 깔끔한 실내에서 즐기는 정통 베트남 면·롤 요리.",
     "km": "សាខា BÚN Vietnamese Kitchen នៅទួលទំពូង ផ្លូវ 123 បើកជារៀងរាល់ថ្ងៃ។",
@@ -441,7 +441,7 @@
     "hours": "Check mall hours",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x310951bc6810f137:0xc57e2c384fa2a4dc?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-vietnamese.jpg",
+    "image": "assets/food-vn-banhmi.jpg",
     "en": "Polished Vietnamese restaurant inside Chip Mong Noro Mall along Norodom Boulevard.",
     "ko": "노로돔 대로 칩몽 노로 몰 내부에 위치한 깔끔한 베트남 레스토랑.",
     "km": "ភោជនីយដ្ឋានអាហារវៀតណាមនៅក្នុងផ្សារទំនើប Chip Mong Noro Mall មហាវិថីនរោត្តម។",
@@ -457,7 +457,7 @@
     "hours": "Mon-Sun: 10:30AM - 10:30PM",
     "phone": "095 346 196",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3109513abe0836d9:0x18a380f1ec93c3c1?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-indian.jpg",
+    "image": "assets/food-in-tandoori.jpg",
     "en": "Top-rated BKK1 Indian favorite on Street 288 with 840+ reviews for curries, tandoori, and freshly baked naan.",
     "ko": "BKK1 288번가의 리뷰 840개 이상 평점 4.8 인기 인도 레스토랑. 커리·탄두리·난으로 호평.",
     "km": "ភោជនីយដ្ឋានឥណ្ឌាដ៏ល្បីនៅផ្លូវ 288 តំបន់ BKK1 ដែលមានការវាយតម្លៃ 4.8 ផ្កាយ។",
@@ -473,7 +473,7 @@
     "hours": "Mon-Sun: 10:30AM - 12:30AM",
     "phone": "081 318 763",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3109519d9187a2ad:0xa10edfc00d407d2c?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-indian.jpg",
+    "image": "assets/food-in-tandoori.jpg",
     "en": "Popular Indian and Nepalese kitchen on Street 308 open late until 12:30 AM daily.",
     "ko": "308번가에 위치한 인도·네팔 요리 전문점(리뷰 840개 이상). 새벽 12시 30분까지 영업.",
     "km": "ភោជនីយដ្ឋានឥណ្ឌា និងនេប៉ាល់នៅផ្លូវ 308 បើករហូតដល់ម៉ោង ១២:៣០យប់។",
@@ -505,7 +505,7 @@
     "hours": "Mon-Sun: 12PM - 4AM",
     "phone": "061 288 292",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x3109519b03c2d6f5:0x53037d513a1009f9?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-indian.jpg",
+    "image": "assets/food-in-tandoori.jpg",
     "en": "Highly rated Indian restaurant on Street 242 open until 4 AM for late-night curry cravings.",
     "ko": "242번가의 평점 4.9 인도 커리 전문점. 새벽 4시까지 영업해 심야 식사 가능.",
     "km": "ភោជនីយដ្ឋានឥណ្ឌានៅផ្លូវ 242 បើករហូតដល់ម៉ោង ៤ទៀបភ្លឺ។",
@@ -521,7 +521,7 @@
     "hours": "Mon-Sun: 9AM - 10:30PM",
     "phone": "011 998 102",
     "mapUrl": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x31095100493c01ab:0x63cf6bd574670ce4?entry=gemini&utm_source=gemini&utm_campaign=gem-default",
-    "image": "assets/food-indian.jpg",
+    "image": "assets/food-in-tandoori.jpg",
     "en": "Intimate Himalayan & Indian dining spot on Street 278 rated 4.9 stars.",
     "ko": "278번가의 평점 4.9 히말라야·인도 요리 레스토랑. 아침 9시부터 밤 10시 30분까지 운영.",
     "km": "ភោជនីយដ្ឋានអាហារឥណ្ឌា និងហិម៉ាឡៃយ៉ានៅផ្លូវ 278 ទទួលបានពិន្ទុ 4.9 ផ្កាយ។",
@@ -554,7 +554,7 @@
     "hours": "07:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5669479,104.9184449",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-thai-asian.jpg",
     "en": "Curated Asian specialty restaurant located in Prampi Makara, Phnom Penh. Open 07:00-21:00.",
     "ko": "Prampi Makara 지역 아시안 전문 식당 · 타이완음식점, 동파육 맛집",
     "km": "ភោជនីយដ្ឋានអាស៊ី នៅតំបន់ Prampi Makara រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-21:00"
@@ -602,7 +602,7 @@
     "hours": "09:30-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.555622,104.923306",
-    "image": "assets/food-indian.jpg",
+    "image": "assets/food-in-tandoori.jpg",
     "en": "Curated Indian & South Asian restaurant located in BKK, Phnom Penh. Open 09:30-23:00.",
     "ko": "BKK 지역 인도·네팔 식당 · 가성비 좋은 인도(네팔?)음식 전문점",
     "km": "ភោជនីយដ្ឋានឥណ្ឌា នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 09:30-23:00"
@@ -650,7 +650,7 @@
     "hours": "11:00-03:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5543954,104.9231338",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-thai-asian.jpg",
     "en": "Curated Asian specialty restaurant located in BKK, Phnom Penh. Open 11:00-03:00.",
     "ko": "BKK 지역 아시안 전문 식당 · 싱가폴 개구리요리 캄보디아지점(TK도 있음), 그냥 정보로만...",
     "km": "ភោជនីយដ្ឋានអាស៊ី នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-03:00"
@@ -666,7 +666,7 @@
     "hours": "10:30-11:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5530147,104.929521",
-    "image": "assets/food-indian.jpg",
+    "image": "assets/food-in-tandoori.jpg",
     "en": "Curated Indian & South Asian restaurant located in BKK, Phnom Penh. Open 10:30-11:30.",
     "ko": "BKK 지역 인도·네팔 식당 · Bassac Lane 거리에 생긴 작은 인도&네팔음식점, 아직 평이 좋음",
     "km": "ភោជនីយដ្ឋានឥណ្ឌា នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:30-11:30"
@@ -682,7 +682,7 @@
     "hours": "07:30-17:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.540576,104.9155715",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Asian specialty restaurant located in Phnom Penh, Phnom Penh. Open 07:30-17:00.",
     "ko": "Phnom Penh 지역 아시안 전문 식당 · 월요일휴무, 지중해음식점",
     "km": "ភោជនីយដ្ឋានអាស៊ី នៅតំបន់ Phnom Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:30-17:00"
@@ -698,7 +698,7 @@
     "hours": "11:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5558986,104.9348068",
-    "image": "assets/food-chinese.jpg",
+    "image": "assets/food-cn-hotpot.jpg",
     "en": "Curated Chinese restaurant located in Chamkar Mon, Phnom Penh. Open 11:00-23:00.",
     "ko": "Chamkar Mon 지역 중식당 · 나가월드2에 있는 중식당",
     "km": "ភោជនីយដ្ឋានចិន នៅតំបន់ Chamkar Mon រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-23:00"
@@ -714,7 +714,7 @@
     "hours": "11:00-02:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5501798,104.9373688",
-    "image": "assets/food-chinese.jpg",
+    "image": "assets/food-cn-hotpot.jpg",
     "en": "Curated Chinese restaurant located in Chamkar Mon, Phnom Penh. Open 11:00-02:00.",
     "ko": "Chamkar Mon 지역 중식당 · 훠거전문점, Chamkar Mon점",
     "km": "ភោជនីយដ្ឋានចិន នៅតំបន់ Chamkar Mon រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-02:00"
@@ -730,7 +730,7 @@
     "hours": "10:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5553613,104.9253172",
-    "image": "assets/food-indian.jpg",
+    "image": "assets/food-in-tandoori.jpg",
     "en": "Curated Indian & South Asian restaurant located in BKK, Phnom Penh. Open 10:00-23:00.",
     "ko": "BKK 지역 인도·네팔 식당 · 인도음식점 (정보차원이며, 큰 매력은...)",
     "km": "ភោជនីយដ្ឋានឥណ្ឌា នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-23:00"
@@ -762,7 +762,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.554318,104.9231921",
-    "image": "assets/food-chinese.jpg",
+    "image": "assets/food-cn-noodle.jpg",
     "en": "Curated Chinese restaurant located in BKK, Phnom Penh. Open 10:00-22:00.",
     "ko": "BKK 지역 중식당 · 홍콩음식점, 백종원식당 아님(주의!)",
     "km": "ភោជនីយដ្ឋានចិន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -778,7 +778,7 @@
     "hours": "11:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5750102,104.9271659",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Asian specialty restaurant located in Riverside, Phnom Penh. Open 11:00-22:00.",
     "ko": "Riverside 지역 아시안 전문 식당 · 레바논 음식점, 프놈펜의 보기드문 레바논음식점",
     "km": "ភោជនីយដ្ឋានអាស៊ី នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-22:00"
@@ -794,7 +794,7 @@
     "hours": "08:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5522854,104.9223",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-thai-asian.jpg",
     "en": "Curated Asian specialty restaurant located in BKK, Phnom Penh. Open 08:00-23:00.",
     "ko": "BKK 지역 아시안 전문 식당 · 깨끗하고 합리적인 가격대의 태국음식점",
     "km": "ភោជនីយដ្ឋានអាស៊ី នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:00-23:00"
@@ -810,7 +810,7 @@
     "hours": "15:00-23:59",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5494857,104.9262806",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-stew.jpg",
     "en": "Curated Korean restaurant located in BKK, Phnom Penh. Open 15:00-23:59.",
     "ko": "BKK 지역 한식당 · 수제맥주가 맛있는 대만요리 전문점, 요리가 한국인에게 안 맞을 수도 있음",
     "km": "ភោជនីយដ្ឋានកូរ៉េ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 15:00-23:59"
@@ -826,7 +826,7 @@
     "hours": "09:30-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5597491,104.9337656",
-    "image": "assets/food-indian.jpg",
+    "image": "assets/food-in-tandoori.jpg",
     "en": "Curated Indian & South Asian restaurant located in Daun Penh, Phnom Penh. Open 09:30-23:00.",
     "ko": "Daun Penh 지역 인도·네팔 식당 · 왕궁 인근의 오래된 인도/네팔음식점",
     "km": "ភោជនីយដ្ឋានឥណ្ឌា នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 09:30-23:00"
@@ -842,7 +842,7 @@
     "hours": "11:30-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5518854,104.9250531",
-    "image": "assets/food-chinese.jpg",
+    "image": "assets/food-cn-hotpot.jpg",
     "en": "Curated Chinese restaurant located in BKK, Phnom Penh. Open 11:30-21:30.",
     "ko": "BKK 지역 중식당 · 훠거전문 체인, 가성비 좋음, 주요지역미다 있음",
     "km": "ភោជនីយដ្ឋានចិន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-21:30"
@@ -858,7 +858,7 @@
     "hours": "11:30-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.56037,104.9261984",
-    "image": "assets/food-chinese.jpg",
+    "image": "assets/food-cn-hotpot.jpg",
     "en": "Curated Chinese restaurant located in Daun Penh, Phnom Penh. Open 11:30-21:30.",
     "ko": "Daun Penh 지역 중식당 · 훠거전문 체인, 가성비 좋음, 주요지역미다 있음",
     "km": "ភោជនីយដ្ឋានចិន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-21:30"
@@ -890,7 +890,7 @@
     "hours": "10:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5497406,104.9264218",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-thai-asian.jpg",
     "en": "Curated Asian specialty restaurant located in BKK, Phnom Penh. Open 10:00-23:00.",
     "ko": "BKK 지역 아시안 전문 식당 · 태국음식 전문점, 가격대 높음",
     "km": "ភោជនីយដ្ឋានអាស៊ី នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-23:00"
@@ -906,7 +906,7 @@
     "hours": "11:00-05:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5529482,104.9301061",
-    "image": "assets/food-chinese.jpg",
+    "image": "assets/food-cn-noodle.jpg",
     "en": "Curated Chinese restaurant located in BKK, Phnom Penh. Open 11:00-05:30.",
     "ko": "BKK 지역 중식당 · 월요일 23:00, 심야까지 하는 식당으로 호불호가 있음",
     "km": "ភោជនីយដ្ឋានចិន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-05:30"
@@ -922,7 +922,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5485719,104.9262512",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-jjajang.jpg",
     "en": "Curated Korean restaurant located in BKK, Phnom Penh. Open 10:00-22:00.",
     "ko": "BKK 지역 한식당 · 재오픈한 한국식 퓨전 레스토랑, 예쁜 레스토랑",
     "km": "ភោជនីយដ្ឋានកូរ៉េ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -938,7 +938,7 @@
     "hours": "10:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5533146,104.9233279",
-    "image": "assets/food-indian.jpg",
+    "image": "assets/food-in-tandoori.jpg",
     "en": "Curated Indian & South Asian restaurant located in BKK, Phnom Penh. Open 10:00-23:00.",
     "ko": "BKK 지역 인도·네팔 식당 · 인도음식점, 트립어드바이저 평점 최상위 식당",
     "km": "ភោជនីយដ្ឋានឥណ្ឌា នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-23:00"
@@ -954,7 +954,7 @@
     "hours": "10:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5531441,104.9293335",
-    "image": "assets/food-indian.jpg",
+    "image": "assets/food-in-tandoori.jpg",
     "en": "Curated Indian & South Asian restaurant located in BKK, Phnom Penh. Open 10:00-23:00.",
     "ko": "BKK 지역 인도·네팔 식당 · Bassac Lane 거리의 인도음식점(체인분점)",
     "km": "ភោជនីយដ្ឋានឥណ្ឌា នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-23:00"
@@ -970,7 +970,7 @@
     "hours": "08:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5406026,104.9159292",
-    "image": "assets/food-vietnamese.jpg",
+    "image": "assets/food-vn-banhmi.jpg",
     "en": "Curated Vietnamese restaurant located in BKK, Phnom Penh. Open 08:00-21:00.",
     "ko": "BKK 지역 베트남 식당 · 반미전문점",
     "km": "ភោជនីយដ្ឋានវៀតណាម នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:00-21:00"
@@ -1002,7 +1002,7 @@
     "hours": "08:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5559453,104.9294178",
-    "image": "assets/food-vietnamese.jpg",
+    "image": "assets/food-vn-banhmi.jpg",
     "en": "Curated Vietnamese restaurant located in BKK, Phnom Penh. Open 08:00-22:00.",
     "ko": "BKK 지역 베트남 식당 · 베트남음식 전문점(프랜차이즈), 분위기 좋음",
     "km": "ភោជនីយដ្ឋានវៀតណាម នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:00-22:00"
@@ -1034,7 +1034,7 @@
     "hours": "07:00-20:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5584064,104.9255641",
-    "image": "assets/food-vietnamese.jpg",
+    "image": "assets/food-vn-banhmi.jpg",
     "en": "Curated Vietnamese restaurant located in Daun Penh, Phnom Penh. Open 07:00-20:00.",
     "ko": "Daun Penh 지역 베트남 식당 · 현지인에게 아주 유명한 베트남쌀국수 전문점",
     "km": "ភោជនីយដ្ឋានវៀតណាម នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-20:00"
@@ -1066,7 +1066,7 @@
     "hours": "06:00-10:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.561005,104.924435",
-    "image": "assets/food-vietnamese.jpg",
+    "image": "assets/food-vn-banhmi.jpg",
     "en": "Curated Vietnamese restaurant located in Daun Penh, Phnom Penh. Open 06:00-10:00.",
     "ko": "Daun Penh 지역 베트남 식당 · 깨끗하고, 비싼(?) 쌀국수 전문점",
     "km": "ភោជនីយដ្ឋានវៀតណាម នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:00-10:00"
@@ -1098,7 +1098,7 @@
     "hours": "08:00-20:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5527247,104.9264858",
-    "image": "assets/food-vietnamese.jpg",
+    "image": "assets/food-vn-banhmi.jpg",
     "en": "Curated Vietnamese restaurant located in BKK, Phnom Penh. Open 08:00-20:30.",
     "ko": "BKK 지역 베트남 식당 · 깨끗하고, 모던한 베트남 음식점",
     "km": "ភោជនីយដ្ឋានវៀតណាម នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:00-20:30"
@@ -1130,7 +1130,7 @@
     "hours": "11:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5371952,104.9173743",
-    "image": "assets/food-indian.jpg",
+    "image": "assets/food-in-tandoori.jpg",
     "en": "Curated Indian & South Asian restaurant located in TTP, Phnom Penh. Open 11:00-21:00.",
     "ko": "TTP 지역 인도·네팔 식당 · 일요일 휴무, 저렴한 인도네시아 음식점",
     "km": "ភោជនីយដ្ឋានឥណ្ឌា នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-21:00"
@@ -1146,7 +1146,7 @@
     "hours": "09:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5605983,104.9334106",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-thai-asian.jpg",
     "en": "Curated Asian specialty restaurant located in Daun Penh, Phnom Penh. Open 09:00-21:00.",
     "ko": "Daun Penh 지역 아시안 전문 식당 · 정보 확인 중",
     "km": "ភោជនីយដ្ឋានអាស៊ី នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 09:00-21:00"
@@ -1162,7 +1162,7 @@
     "hours": "",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5776632,104.9104163",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-thai-asian.jpg",
     "en": "Curated Asian specialty restaurant located in Daun Penh, Phnom Penh.",
     "ko": "Daun Penh 지역 아시안 전문 식당 · 10:00:-22:00, 저렴하고, 분위기 좋은 태국음식점, 팟타이 추천",
     "km": "ភោជនីយដ្ឋានអាស៊ី នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។"
@@ -1194,7 +1194,7 @@
     "hours": "11:00-03:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5497247,104.9346421",
-    "image": "assets/food-chinese.jpg",
+    "image": "assets/food-cn-hotpot.jpg",
     "en": "Curated Chinese restaurant located in Chamkar Mon, Phnom Penh. Open 11:00-03:00.",
     "ko": "Chamkar Mon 지역 중식당 · 프렌차이즈 훠거 전문점",
     "km": "ភោជនីយដ្ឋានចិន នៅតំបន់ Chamkar Mon រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-03:00"
@@ -1210,7 +1210,7 @@
     "hours": "06:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5512094,104.9318695",
-    "image": "assets/food-chinese.jpg",
+    "image": "assets/food-cn-hotpot.jpg",
     "en": "Curated Chinese restaurant located in Chamkar Mon, Phnom Penh. Open 06:00-22:00.",
     "ko": "Chamkar Mon 지역 중식당 · 아몬드호텔에서 운영하는 중식당, Seven Seas 도 운영 중. All you can eat : $12(주중), $15.5(주말)",
     "km": "ភោជនីយដ្ឋានចិន នៅតំបន់ Chamkar Mon រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:00-22:00"
@@ -1226,7 +1226,7 @@
     "hours": "08:30-20:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5546553,104.9191045",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-thai-asian.jpg",
     "en": "Curated Asian specialty restaurant located in BKK, Phnom Penh. Open 08:30-20:00.",
     "ko": "BKK 지역 아시안 전문 식당 · 저렴한 로컬 태국 프랜차이즈 BKK점",
     "km": "ភោជនីយដ្ឋានអាស៊ី នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:30-20:00"
@@ -1242,7 +1242,7 @@
     "hours": "08:30-20:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5414615,104.916527",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-thai-asian.jpg",
     "en": "Curated Asian specialty restaurant located in TTP, Phnom Penh. Open 08:30-20:00.",
     "ko": "TTP 지역 아시안 전문 식당 · 저렴한 로컬 태국 프랜차이즈 TTP점",
     "km": "ភោជនីយដ្ឋានអាស៊ី នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:30-20:00"
@@ -1258,7 +1258,7 @@
     "hours": "11:30-14:30, 17:30-22:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.553953,104.9272579",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 11:30-14:30, 17:30-22:30.",
     "ko": "Daun Penh 지역 일식당 · 호불호가 많이 갈리는 일식집",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:30, 17:30-22:30"
@@ -1274,7 +1274,7 @@
     "hours": "08:30-20:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5663716,104.8915555",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-ramen.jpg",
     "en": "Curated Japanese restaurant located in Tuol Kork, Phnom Penh. Open 08:30-20:30.",
     "ko": "Tuol Kork 지역 일식당 · 일본라면 체인점",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:30-20:30"
@@ -1290,7 +1290,7 @@
     "hours": "09:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5523132,104.9252376",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-ramen.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 09:00-22:00.",
     "ko": "BKK 지역 일식당 · 나베, 샤부샤부 전문점, 지점 여럿 있음",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 09:00-22:00"
@@ -1306,7 +1306,7 @@
     "hours": "11:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5588405,104.9210818",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-izakaya.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 11:00-22:00.",
     "ko": "Daun Penh 지역 일식당 · 주말은 10:00 오픈, 가성비 높은 일식",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-22:00"
@@ -1322,7 +1322,7 @@
     "hours": "11:30-14:00, 17:00-22:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5488374,104.92398",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-katsu.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 11:30-14:00, 17:00-22:30.",
     "ko": "BKK 지역 일식당 · 토일브레이크 없음, 가성비 좋은 일식당",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:00, 17:00-22:30"
@@ -1338,7 +1338,7 @@
     "hours": "11:00-14:00, 18:00-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5537504,104.9221396",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 11:00-14:00, 18:00-21:30.",
     "ko": "BKK 지역 일식당 · 프놈펜 최초의 오마카세, $180, $250(Dinner)",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:00, 18:00-21:30"
@@ -1370,7 +1370,7 @@
     "hours": "11:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.551566,104.9258216",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 11:00-21:00.",
     "ko": "BKK 지역 일식당 · 회전초밥, 가격저렴",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-21:00"
@@ -1386,7 +1386,7 @@
     "hours": "11:30-14:30, 18:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5466379,104.9337796",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in Chamkar Mon, Phnom Penh. Open 11:30-14:30, 18:00-22:00.",
     "ko": "Chamkar Mon 지역 일식당 · 점심스시뷔페가 가성비 있음 Sushi Lunch $35++",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Chamkar Mon រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:30, 18:00-22:00"
@@ -1402,7 +1402,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5483407,104.9281951",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 10:00-22:00.",
     "ko": "BKK 지역 일식당 · 철판요리집, 가격은 $59, $120이며, 좀 더 높은 가격대도 있음, 유로파크에도 지점 있음",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -1418,7 +1418,7 @@
     "hours": "12:00~22:30, 12:00~14:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5735704,104.919423",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-ramen.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 12:00~22:30, 12:00~14:30.",
     "ko": "Daun Penh 지역 일식당 · 금토일 월화수목 로즈우드호텔의 일식 레스토랑, 비쌈, 점심세트가 그나마 저렴",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 12:00~22:30, 12:00~14:30"
@@ -1434,7 +1434,7 @@
     "hours": "11:00-14:00, 17:00-24:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5553008,104.9242182",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-izakaya.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 11:00-14:00, 17:00-24:00.",
     "ko": "BKK 지역 일식당 · 時代屋, 일본식 꼬치구이 전문점",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:00, 17:00-24:00"
@@ -1450,7 +1450,7 @@
     "hours": "17:00-00:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5539281,104.9241568",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-izakaya.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 17:00-00:00.",
     "ko": "BKK 지역 일식당 · Jidaiya Yakitori 2호점",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 17:00-00:00"
@@ -1466,7 +1466,7 @@
     "hours": "11:00-00:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5727045,104.9288653",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-izakaya.jpg",
     "en": "Curated Japanese restaurant located in Riverside, Phnom Penh. Open 11:00-00:00.",
     "ko": "Riverside 지역 일식당 · 강변에 위치한 청결한 일본식 레스토랑",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-00:00"
@@ -1482,7 +1482,7 @@
     "hours": "16:30-23:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5543347,104.9268505",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-katsu.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 16:30-23:30.",
     "ko": "BKK 지역 일식당 · 일본식 퓨전 바",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 16:30-23:30"
@@ -1514,7 +1514,7 @@
     "hours": "11:00-14:30, 16:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5652,104.9243549",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 11:00-14:30, 16:30-22:00.",
     "ko": "Daun Penh 지역 일식당 · 프놈펜에서 가격대가 제일 높은 오마카세",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:30, 16:30-22:00"
@@ -1530,7 +1530,7 @@
     "hours": "11:00-02:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5530727,104.9297063",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 11:00-02:00.",
     "ko": "BKK 지역 일식당 · 小東京, Bassac Lane 거리의 외부 데스크가 있는 일본식 꼬지 전문점",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-02:00"
@@ -1546,7 +1546,7 @@
     "hours": "08:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5524371,104.9233972",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-ramen.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 08:00-22:00.",
     "ko": "BKK 지역 일식당 · Weekday 프놈펜에서 처음 생긴 마루가메제면의 우동체인점",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:00-22:00"
@@ -1562,7 +1562,7 @@
     "hours": "11:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5622724,104.9239906",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-ramen.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 11:00-21:00.",
     "ko": "Daun Penh 지역 일식당 · 저렴한 일본음식점인데, 이름이 계속 바뀜(직전이름은 JapanGarden)",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-21:00"
@@ -1578,7 +1578,7 @@
     "hours": "08:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5678769,104.9307235",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-ramen.jpg",
     "en": "Curated Japanese restaurant located in Riverside, Phnom Penh. Open 08:00-22:00.",
     "ko": "Riverside 지역 일식당 · 강변에 새로 생긴 마루가메제면 분점",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:00-22:00"
@@ -1594,7 +1594,7 @@
     "hours": "11:00-14:30, 17:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5483709,104.9121839",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-ramen.jpg",
     "en": "Curated Japanese restaurant located in Tuol Kork, Phnom Penh. Open 11:00-14:30, 17:00-22:00.",
     "ko": "Tuol Kork 지역 일식당 · 스키아키뷔페",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:30, 17:00-22:00"
@@ -1610,7 +1610,7 @@
     "hours": "07:00-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5549072,104.9225925",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-izakaya.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 07:00-21:30.",
     "ko": "BKK 지역 일식당 · 일본식 카페(대만인 오너인데...)",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-21:30"
@@ -1626,7 +1626,7 @@
     "hours": "11:30-14:30, 17:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5385956,104.9175568",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in TTP, Phnom Penh. Open 11:30-14:30, 17:30-22:00.",
     "ko": "TTP 지역 일식당 · 푸드랩그룹의 오마카세 전문점",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:30, 17:30-22:00"
@@ -1642,7 +1642,7 @@
     "hours": "11:00-14:30, 17:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5457273,104.9244916",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 11:00-14:30, 17:00-22:00.",
     "ko": "Daun Penh 지역 일식당 · 일본요리레스토랑, 스시부터 야키도리까지 다 있음",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:30, 17:00-22:00"
@@ -1658,7 +1658,7 @@
     "hours": "17:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5456285,104.9261982",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-izakaya.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 17:00-23:00.",
     "ko": "BKK 지역 일식당 · 일요일휴무, 일본인이 운영하는 일본요리집",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 17:00-23:00"
@@ -1674,7 +1674,7 @@
     "hours": "17:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5816552,104.8974674",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in Tuol Kork, Phnom Penh. Open 17:00-23:00.",
     "ko": "Tuol Kork 지역 일식당 · 스시랩 그룹에서 운영하는 이자카야",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 17:00-23:00"
@@ -1690,7 +1690,7 @@
     "hours": "11:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5607514,104.9222197",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-katsu.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 11:00-22:00.",
     "ko": "Daun Penh 지역 일식당 · 월요일 휴무, 저렴한 일식집",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-22:00"
@@ -1722,7 +1722,7 @@
     "hours": "17:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5545704,104.9272118",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 17:00-23:00.",
     "ko": "BKK 지역 일식당 · 스시랩, 야키도리랩과 같은 푸드랩 그룹의 식당",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 17:00-23:00"
@@ -1738,7 +1738,7 @@
     "hours": "11:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5780893,104.8963854",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in Tuol Kork, Phnom Penh. Open 11:00-22:00.",
     "ko": "Tuol Kork 지역 일식당 · 가성비 스시가게",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-22:00"
@@ -1754,7 +1754,7 @@
     "hours": "18:00-24:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5625875,104.9250433",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 18:00-24:00.",
     "ko": "Daun Penh 지역 일식당 · 일요일 휴무, 일본대사관저 요리사 출신 오너쉐프, 오마카세 전문점, 입구 찾기 어려움, 오마카세 가격은 $65, $100, $150",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 18:00-24:00"
@@ -1770,7 +1770,7 @@
     "hours": "11:00-05:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5509368,104.9263945",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 11:00-05:00.",
     "ko": "Daun Penh 지역 일식당 · 태국에서 만들어진 일본음식점 체인",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-05:00"
@@ -1786,7 +1786,7 @@
     "hours": "11:30-15:00, 17:30-01:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5590764,104.9344798",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-ramen.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 11:30-15:00, 17:30-01:00.",
     "ko": "Daun Penh 지역 일식당 · 가성비 좋은 라멘집, 프놈펜에서 가장 늦게 까지 하는 라멘집",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-15:00, 17:30-01:00"
@@ -1802,7 +1802,7 @@
     "hours": "11:00-14:00, 17:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.556517,104.921495",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-ramen.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 11:00-14:00, 17:00-22:00.",
     "ko": "Daun Penh 지역 일식당 · 空夢, 일본식 가정요리, 입구가 정말 작음",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:00, 17:00-22:00"
@@ -1818,7 +1818,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5474074,104.9332394",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-izakaya.jpg",
     "en": "Curated Japanese restaurant located in Chamkar Mon, Phnom Penh. Open 10:00-22:00.",
     "ko": "Chamkar Mon 지역 일식당 · 샤부사부 . 일본식 고기뷔페, 쇼핑몰 내에 위치, 이온몰2에도 있음",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Chamkar Mon រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -1834,7 +1834,7 @@
     "hours": "11:30-15:00, 18:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5548361,104.9261079",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-ramen.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 11:30-15:00, 18:00-23:00.",
     "ko": "BKK 지역 일식당 · Doun Penh의 Shangri-La Japanese Noodle Bar의 분점, (주의! 다운펜은 01:00인데, 여기는 23:00까지 영업)",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-15:00, 18:00-23:00"
@@ -1850,7 +1850,7 @@
     "hours": "11:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5491504,104.9234161",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 11:00-22:00.",
     "ko": "BKK 지역 일식당 · 가성비 좋은 스시 전문점, TK점도 있음",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-22:00"
@@ -1866,7 +1866,7 @@
     "hours": "12:00-14:00, 17:30-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5586007,104.9261884",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 12:00-14:00, 17:30-21:00.",
     "ko": "프놈펜 Daun Penh 지역의 인기 일식당.",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 12:00-14:00, 17:30-21:00"
@@ -1882,7 +1882,7 @@
     "hours": "11:30-14:30, 17:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5545246,104.9268368",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 11:30-14:30, 17:30-22:00.",
     "ko": "BKK 지역 일식당 · 프놈펜의 대표적인 스시전문점(오마카세), 사카나랩, 야키도리랩과 주인 같음(푸드랩그룹), 오마카세 런치 강추",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:30, 17:30-22:00"
@@ -1898,7 +1898,7 @@
     "hours": "11:00-14:00, 17:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5516068,104.9244017",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 11:00-14:00, 17:00-22:00.",
     "ko": "BKK 지역 일식당 · 예약필수, 현재 프놈펜에서 제일 비싼 오마카세 전문점 중 하나(가격은 $138++, $188++, $278++, 주류/음료 별도), 최소 예산 $3...",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:00, 17:00-22:00"
@@ -1914,7 +1914,7 @@
     "hours": "11:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5495024,104.9269051",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 11:00-23:00.",
     "ko": "BKK 지역 일식당 · 스시전문점 같은 일식(BBQ도 제공)",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-23:00"
@@ -1930,7 +1930,7 @@
     "hours": "18:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5480783,104.9275267",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 18:00-21:00.",
     "ko": "BKK 지역 일식당 · 일요일 휴무, 匠寿司屋, 프놈펜 3대 오마카세 중 하나라고 하는데, 한번은 가볼만 하지만, 두번은 글쎄..., 가격은 $95, $125 에 VAT 10%",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 18:00-21:00"
@@ -1946,7 +1946,7 @@
     "hours": "11:00-22:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5479469,104.9279068",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-katsu.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 11:00-22:30.",
     "ko": "BKK 지역 일식당 · 天一日料, 일식 All You Can Eat 방식, 점심($15.99+), 저녁은 Classic, Royal($88.98+), 가성비는 낮으나, 점...",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-22:30"
@@ -1978,7 +1978,7 @@
     "hours": "11:00-15:00, 17:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5679852,104.9305104",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in Riverside, Phnom Penh. Open 11:00-15:00, 17:00-23:00.",
     "ko": "Riverside 지역 일식당 · 맛집건물에 위치한 일본식뷔페",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-15:00, 17:00-23:00"
@@ -1994,7 +1994,7 @@
     "hours": "17:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5520813,104.924025",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 17:00-23:00.",
     "ko": "BKK 지역 일식당 · 야키도리를 파는 일식전문점, 스시랩, 사카나랩과 같은 푸드랩 그룹 술집",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 17:00-23:00"
@@ -2010,7 +2010,7 @@
     "hours": "06:30-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5395645,104.9175426",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in TTP, Phnom Penh. Open 06:30-21:30.",
     "ko": "TTP 지역 크메르 전통 식당 · 로컬 음식점, 정보 확인 중",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:30-21:30"
@@ -2026,7 +2026,7 @@
     "hours": "05:00-17:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.570881,104.9278654",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 05:00-17:00.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · 조식전문, 외국인 대상의 조식 전문점이었으나, 내국인도 많이 옴. 줄 서서 먹는 맛집 중 하나",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 05:00-17:00"
@@ -2058,7 +2058,7 @@
     "hours": "",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5547056,104.9242207",
-    "image": "assets/food-vietnamese.jpg",
+    "image": "assets/food-vn-banhmi.jpg",
     "en": "Curated Vietnamese restaurant located in BKK, Phnom Penh.",
     "ko": "BKK 지역 베트남 식당 · 07-00-21:00, 베트남 식당, 음식마다 호불호 있음. 주문 시 주의",
     "km": "ភោជនីយដ្ឋានវៀតណាម នៅតំបន់ BKK រាជធានីភ្នំពេញ។"
@@ -2074,7 +2074,7 @@
     "hours": "07:00-20:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5539888,104.9235242",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in BKK, Phnom Penh. Open 07:00-20:00.",
     "ko": "BKK 지역 크메르 전통 식당 · 프놈펜 보트누들이라고 불리는 레스토랑의 원조격, 사실은 태국이 원조지만... TK에도 지점 있음",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-20:00"
@@ -2090,7 +2090,7 @@
     "hours": "06:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.4793996,104.9505494",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Ta Khmau, Phnom Penh. Open 06:00-21:00.",
     "ko": "Ta Khmau 지역 크메르 전통 식당 · 정보 확인 중",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Ta Khmau រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:00-21:00"
@@ -2106,7 +2106,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5668253,104.9292153",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 10:00-22:00.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · 일요일 휴무 현지 수타면 맛집",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -2138,7 +2138,7 @@
     "hours": "09:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.566824,104.9275399",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 09:00-21:00.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · (목요일휴무), 실패가 적은 외국인 대상 크메르 음식점",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 09:00-21:00"
@@ -2170,7 +2170,7 @@
     "hours": "14:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5616166,104.9222972",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 14:00-22:00.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · Khmer/꼬치구이, 한잔하기 좋은 꼬치구이 전문점, 그런데 영업시간이 짧아 2차로 가기는 힘듦",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 14:00-22:00"
@@ -2202,7 +2202,7 @@
     "hours": "11:00-14:00, 17:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.572302,104.918009",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 11:00-14:00, 17:00-22:00.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · . 고급 크메르 레스토랑",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:00, 17:00-22:00"
@@ -2234,7 +2234,7 @@
     "hours": "",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5531567,104.9291082",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in BKK, Phnom Penh.",
     "ko": "BKK 지역 크메르 전통 식당 · 06:30-2230, 프놈펜에서 가장 유명한 크메르 음식점",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ BKK រាជធានីភ្នំពេញ។"
@@ -2250,7 +2250,7 @@
     "hours": "06:00-22:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5623472,104.9334623",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 06:00-22:30.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · Khmer, 팰리스게이트호텔&리조트(5성급)에서 운영하는 레스토랑, 분위기 좋고, 조식 좋음(가격은 비쌈 $18)",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:00-22:30"
@@ -2282,7 +2282,7 @@
     "hours": "06:00-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5736294,104.9268666",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 06:00-21:30.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · 야시장이나, 왓프놈 방문 시 가면 좋을 국수집, 장소이전(주의!)",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:00-21:30"
@@ -2298,7 +2298,7 @@
     "hours": "",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5584476,104.9320373",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · 로컬음식점, 이름은 복러홍(쏨탐), 팟타이, 바이차카피(캄보디아볶음밥)라는 뜻",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។"
@@ -2330,7 +2330,7 @@
     "hours": "",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5983931,104.8757784",
-    "image": "assets/food-vietnamese.jpg",
+    "image": "assets/food-vn-banhmi.jpg",
     "en": "Curated Vietnamese restaurant located in The Green Community , Phnom Penh.",
     "ko": "The Green Community  지역 베트남 식당 · 프랜차이즈 Pho 식당, 정보 확인",
     "km": "ភោជនីយដ្ឋានវៀតណាម នៅតំបន់ The Green Community  រាជធានីភ្នំពេញ។"
@@ -2346,7 +2346,7 @@
     "hours": "07:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5877683,104.9040264",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Tuol Kork, Phnom Penh. Open 07:00-21:00.",
     "ko": "Tuol Kork 지역 크메르 전통 식당 · 토요일 20:00, 돌솥국수전문",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-21:00"
@@ -2362,7 +2362,7 @@
     "hours": "06:30-11:30, 16:00-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5663469,104.9163857",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 06:30-11:30, 16:00-21:30.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · 로컬 국수가게, (위장에 자신있으면...)",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:30-11:30, 16:00-21:30"
@@ -2394,7 +2394,7 @@
     "hours": "07:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5588168,104.9237824",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 07:00-21:00.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · 크메르전통음식, 외국인 전용, NGO식당, 거미,불개미요리 등 이색요리 가능",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-21:00"
@@ -2426,7 +2426,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.559676,104.9262309",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 10:00-22:00.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · 신상 크메르 음식점",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -2458,7 +2458,7 @@
     "hours": "11:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5859763,104.882303",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Sen Sok, Phnom Penh. Open 11:00-23:00.",
     "ko": "Sen Sok 지역 크메르 전통 식당 · 센속에 위치한 깨끗한 크메르 음식점",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Sen Sok រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-23:00"
@@ -2490,7 +2490,7 @@
     "hours": "06:00-17:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5688083,104.9176462",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Phnom Penh, Phnom Penh. Open 06:00-17:00.",
     "ko": "Phnom Penh 지역 크메르 전통 식당 · 캄보디아 로컬 음식점, 깨끗하고, 맛이 있으나, 가격대 높음(로컬기준), 놈빵(바게트) 맛있음",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Phnom Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:00-17:00"
@@ -2538,7 +2538,7 @@
     "hours": "06:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5662853,104.894115",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Tuol Kork, Phnom Penh. Open 06:00-21:00.",
     "ko": "Tuol Kork 지역 크메르 전통 식당 · 깨끗한 크메르 음식점으로 BKK와 이온몰에도 지점 있음",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:00-21:00"
@@ -2570,7 +2570,7 @@
     "hours": "11:30-14:30, 18:30-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5593684,104.9234863",
-    "image": "assets/food-khmer.jpg",
+    "image": "assets/food-kh-noodle.jpg",
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 11:30-14:30, 18:30-23:00.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · 캄보디아 코스요리, 시엠립에도 분점 있음",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:30, 18:30-23:00"
@@ -2602,7 +2602,7 @@
     "hours": "11:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5491454,104.9239564",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-stew.jpg",
     "en": "Curated Korean restaurant located in BKK, Phnom Penh. Open 11:00-22:00.",
     "ko": "BKK 지역 한식당 · 프놈펜의 대표적인 한국음식점",
     "km": "ភោជនីយដ្ឋានកូរ៉េ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-22:00"
@@ -2618,7 +2618,7 @@
     "hours": "10:30-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5546217,104.9240535",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-stew.jpg",
     "en": "Curated Korean restaurant located in BKK, Phnom Penh. Open 10:30-21:00.",
     "ko": "BKK 지역 한식당 · 1997년부터 영업한 프놈펜의 대표적인 한국음식점",
     "km": "ភោជនីយដ្ឋានកូរ៉េ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:30-21:00"
@@ -2634,7 +2634,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5496473,104.922469",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-stew.jpg",
     "en": "Curated Korean restaurant located in BKK, Phnom Penh. Open 10:00-22:00.",
     "ko": "BKK 지역 한식당 · 프놈펜의 대표적인 한국음식점",
     "km": "ភោជនីយដ្ឋានកូរ៉េ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -2650,7 +2650,7 @@
     "hours": "11:00-14:30, 17:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5479743,104.9249789",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-stew.jpg",
     "en": "Curated Korean restaurant located in BKK, Phnom Penh. Open 11:00-14:30, 17:00-22:00.",
     "ko": "BKK 지역 한식당 · Korean 국밥 맛집",
     "km": "ភោជនីយដ្ឋានកូរ៉េ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:30, 17:00-22:00"
@@ -2666,7 +2666,7 @@
     "hours": "11:00-22:30, 17:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5480722,104.9273662",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-jjajang.jpg",
     "en": "Curated Korean restaurant located in BKK, Phnom Penh. Open 11:00-22:30, 17:00-22:00.",
     "ko": "BKK 지역 한식당 · 백종원... 중국집",
     "km": "ភោជនីយដ្ឋានកូរ៉េ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-22:30, 17:00-22:00"
@@ -2682,7 +2682,7 @@
     "hours": "",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5534144,104.9238816",
-    "image": "assets/food-korean.jpg",
+    "image": "assets/food-kr-jjajang.jpg",
     "en": "Curated Korean restaurant located in BKK, Phnom Penh.",
     "ko": "BKK 지역 한식당 · 정보 요청 중",
     "km": "ភោជនីយដ្ឋានកូរ៉េ នៅតំបន់ BKK រាជធានីភ្នំពេញ។"
@@ -2826,7 +2826,7 @@
     "hours": "11:30-14:00, 17:30-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5392749,104.9131942",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-ramen.jpg",
     "en": "Curated Japanese restaurant located in TTP, Phnom Penh. Open 11:30-14:00, 17:30-21:30.",
     "ko": "TTP 지역 일식당 · 일본식 스테이크 하우스",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:00, 17:30-21:30"
@@ -2938,7 +2938,7 @@
     "hours": "09:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5476356,104.9333771",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-izakaya.jpg",
     "en": "Curated Japanese restaurant located in Chamkar Mon, Phnom Penh. Open 09:00-21:00.",
     "ko": "Chamkar Mon 지역 일식당 · 일본식 스테이크, 쇼핑몰에 있어 접근이 용이",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Chamkar Mon រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 09:00-21:00"
@@ -2986,7 +2986,7 @@
     "hours": "11:30-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.580118,104.9103289",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-katsu.jpg",
     "en": "Curated Japanese restaurant located in Daun Penh, Phnom Penh. Open 11:30-23:00.",
     "ko": "Daun Penh 지역 일식당 · 돌판에 구워주는 스테이크(일본식?), 강변에 있던 식당이 이전, 지점도 있음",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-23:00"
@@ -3018,7 +3018,7 @@
     "hours": "17:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5502666,104.9273975",
-    "image": "assets/food-japanese.jpg",
+    "image": "assets/food-jp-sushi.jpg",
     "en": "Curated Japanese restaurant located in BKK, Phnom Penh. Open 17:30-22:00.",
     "ko": "BKK 지역 일식당 · Yukiguni Wagyu Omakase에서 이름바뀜, 야끼니꾸 전문",
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 17:30-22:00"
@@ -3034,7 +3034,7 @@
     "hours": "17:00-22:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5559544,104.9344612",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in Chamkar Mon, Phnom Penh. Open 17:00-22:30.",
     "ko": "Chamkar Mon 지역 양식·인터내셔널 레스토랑 · 나가월드2 2층의 씨푸드 뷔페, 주중 $29, 주말 $35",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Chamkar Mon រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 17:00-22:30"
@@ -3050,7 +3050,7 @@
     "hours": "07:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5555787,104.9320327",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 07:00-23:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 로컬시푸드, 저렴한 로컬씨푸드",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-23:00"
@@ -3066,7 +3066,7 @@
     "hours": "11:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.554421,104.9269647",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in BK, Phnom Penh. Open 11:00-22:00.",
     "ko": "BK 지역 양식·인터내셔널 레스토랑 · 지중해식 씨푸드, 여기도 Le Langka 사장님이 하신다는데...(확인은 안됨)",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-22:00"
@@ -3082,7 +3082,7 @@
     "hours": "11:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5395409,104.9171781",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pasta.jpg",
     "en": "Curated Western & international restaurant located in TTP, Phnom Penh. Open 11:00-23:00.",
     "ko": "TTP 지역 양식·인터내셔널 레스토랑 · 목요일 10:30, 게요리 전문점",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-23:00"
@@ -3098,7 +3098,7 @@
     "hours": "24 Hours",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.552683,104.9233776",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 24 Hours.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 24H, 쌀국수가 맛있는 해산물식당",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 24 Hours"
@@ -3114,7 +3114,7 @@
     "hours": "11:00-14:15, 17:15-21:15",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5233706,104.9236809",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in Phnom Penh, Phnom Penh. Open 11:00-14:15, 17:15-21:15.",
     "ko": "Phnom Penh 지역 양식·인터내셔널 레스토랑 · 관광객용 싱가폴 체인 시푸드(있다는 것만...)",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Phnom Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:15, 17:15-21:15"
@@ -3130,7 +3130,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.548393,104.9248154",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 10:00-22:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 六哥火焰蒸锅 중국식 스팀요리",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -3146,7 +3146,7 @@
     "hours": "11:00-16:00, 17:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5403904,104.9158532",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in TTP, Phnom Penh. Open 11:00-16:00, 17:00-23:00.",
     "ko": "TTP 지역 양식·인터내셔널 레스토랑 · 일요일 휴무, TTP의 분위기 있는 씨푸드 음식점",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-16:00, 17:00-23:00"
@@ -3162,7 +3162,7 @@
     "hours": "",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5400412,104.9147957",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in TTP, Phnom Penh.",
     "ko": "TTP 지역 양식·인터내셔널 레스토랑 · 로컬 씨푸드",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។"
@@ -3178,7 +3178,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.557084,104.917981",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 10:00-22:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 중국식 스팀푸드",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -3194,7 +3194,7 @@
     "hours": "16:00-24:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5565956,104.9436271",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in Koh Pich, Phnom Penh. Open 16:00-24:00.",
     "ko": "Koh Pich 지역 양식·인터내셔널 레스토랑 · 앙코르비어에서 운영하는 꺼픽에 위치한 가성비 높은 씨푸드 음식점, 호불호있음",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Koh Pich រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 16:00-24:00"
@@ -3210,7 +3210,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5516787,104.9266444",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-burger.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 10:00-22:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 미국버거체인, TK, TTP에도 지점 있음, 양많음",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -3226,7 +3226,7 @@
     "hours": "17:00-00:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5545578,104.9271654",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-burger.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 17:00-00:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 버거가 맛있는 칵테일바",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 17:00-00:00"
@@ -3242,7 +3242,7 @@
     "hours": "08:00-23:55",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5602397,104.9303156",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-burger.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 08:00-23:55.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 조용하고 인테리어가 깨끗한 수제버거, 벽화거리 입구",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:00-23:55"
@@ -3258,7 +3258,7 @@
     "hours": "11:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5384144,104.916529",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-burger.jpg",
     "en": "Curated Western & international restaurant located in TTP, Phnom Penh. Open 11:00-23:00.",
     "ko": "TTP 지역 양식·인터내셔널 레스토랑 · 저렴한 버거점",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-23:00"
@@ -3274,7 +3274,7 @@
     "hours": "11:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5897698,104.8964915",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in Tuol Kork, Phnom Penh. Open 11:30-22:00.",
     "ko": "Tuol Kork 지역 양식·인터내셔널 레스토랑 · STABLE 오너가 같이 운영하는 신상 피자전문 음식점",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-22:00"
@@ -3290,7 +3290,7 @@
     "hours": "11:00-01:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5530911,104.9299997",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-burger.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 11:00-01:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · Bassac Lane의 술집 겸 레스토랑(세트메뉴 있음)",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-01:00"
@@ -3306,7 +3306,7 @@
     "hours": "11:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5552577,104.9241285",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 11:00-21:00.",
     "ko": "프놈펜 BKK 지역의 인기 양식·인터내셔널 레스토랑.",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-21:00"
@@ -3322,7 +3322,7 @@
     "hours": "18:00-00:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5733602,104.9253377",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 18:00-00:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 월요일 휴무",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 18:00-00:00"
@@ -3338,7 +3338,7 @@
     "hours": "07:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5788371,104.8899887",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in Tuol Kork, Phnom Penh. Open 07:00-21:00.",
     "ko": "Tuol Kork 지역 양식·인터내셔널 레스토랑 · Indra Hotel의 레스토랑",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-21:00"
@@ -3354,7 +3354,7 @@
     "hours": "11:30-14:40, 18:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5727714,104.9247323",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-mexican.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 11:30-14:40, 18:00-22:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 분위기 있는 루프탑 레스토랑, 입구 찾기 힘듦",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:40, 18:00-22:00"
@@ -3370,7 +3370,7 @@
     "hours": "11:00-14:30, 17:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5596591,104.927721",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 11:00-14:30, 17:30-22:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 정보 확인 중",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:30, 17:30-22:00"
@@ -3386,7 +3386,7 @@
     "hours": "11:00-14:30, 18:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.566471,104.9291839",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 11:00-14:30, 18:00-21:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 프랑스인 쉐프가 운영하는 퓨전 레스토랑",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:30, 18:00-21:00"
@@ -3402,7 +3402,7 @@
     "hours": "11:00-14:00, 17:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5399827,104.9175643",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-mexican.jpg",
     "en": "Curated Western & international restaurant located in TTP, Phnom Penh. Open 11:00-14:00, 17:00-22:00.",
     "ko": "TTP 지역 양식·인터내셔널 레스토랑 · 일요일휴무, 타코/퀘사디아전문",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:00, 17:00-22:00"
@@ -3418,7 +3418,7 @@
     "hours": "10:30-22:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5523581,104.9254354",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pasta.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 10:30-22:30.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 금토 11:00, 월요일 휴무, 야외식당",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:30-22:30"
@@ -3434,7 +3434,7 @@
     "hours": "11:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5559464,104.9370926",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pasta.jpg",
     "en": "Curated Western & international restaurant located in Chamkar Mon, Phnom Penh. Open 11:00-23:00.",
     "ko": "Chamkar Mon 지역 양식·인터내셔널 레스토랑 · 나가월드에 위치한 이탈리안 음식점",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Chamkar Mon រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-23:00"
@@ -3450,7 +3450,7 @@
     "hours": "11:45-22:15",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5749142,104.9264377",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 11:45-22:15.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 맛있는 프렌치 식당, 브레이크타임 있음",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:45-22:15"
@@ -3466,7 +3466,7 @@
     "hours": "11:30-14:30, 18:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5544385,104.9269811",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 11:30-14:30, 18:00-22:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · Greece(레바논?), Le Lanka 사장이 오너인 지중해식 식당",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:30, 18:00-22:00"
@@ -3482,7 +3482,7 @@
     "hours": "6:30-10:30, 12:00-14:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5735056,104.9193766",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 6:30-10:30, 12:00-14:30.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · (금토일), 로즈우드호텔의 메인레스토랑",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 6:30-10:30, 12:00-14:30"
@@ -3498,7 +3498,7 @@
     "hours": "11:00-11:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5754895,104.9259663",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 11:00-11:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 예쁘고 고풍스런 맛집",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-11:00"
@@ -3514,7 +3514,7 @@
     "hours": "06:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5797954,104.8898529",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Tuol Kork, Phnom Penh. Open 06:00-22:00.",
     "ko": "Tuol Kork 지역 양식·인터내셔널 레스토랑 · 정보 확인 중",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:00-22:00"
@@ -3562,7 +3562,7 @@
     "hours": "11:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5529719,104.9304144",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 11:00-23:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · Bassac Lane에 위치한 그리스 음식점, TTP에도 동일 음식점이 있음",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-23:00"
@@ -3578,7 +3578,7 @@
     "hours": "09:30-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5399725,104.9174936",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pasta.jpg",
     "en": "Curated Western & international restaurant located in TTP, Phnom Penh. Open 09:30-23:00.",
     "ko": "TTP 지역 양식·인터내셔널 레스토랑 · TTP의 대표적인 그리스 음식점, Bassac Lane에도 지점이 있음",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 09:30-23:00"
@@ -3594,7 +3594,7 @@
     "hours": "08:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5485424,104.9265839",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 08:00-21:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 주의, 닭 조심!, 제로웨이스트식당, 너무 유명해서 빼 먹으면 섭섭한 레스토랑. 애들이 같이 가면 좋음",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:00-21:00"
@@ -3610,7 +3610,7 @@
     "hours": "17:00-21:30, 11:30-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5482802,104.9275733",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-burger.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 17:00-21:30, 11:30-21:30.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 화수목 토일 월요일 휴무(시간확인 후 방문 요)",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 17:00-21:30, 11:30-21:30"
@@ -3626,7 +3626,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5393722,104.914631",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in TTP, Phnom Penh. Open 10:00-22:00.",
     "ko": "TTP 지역 양식·인터내셔널 레스토랑 · 그리스 음식점으로 센속에도 지점 있음, Souvlaki가 그리스식 꼬지 요리이므로, 이 음식이 메인(?)으로 보이지만, 타음식도 맛있음",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -3642,7 +3642,7 @@
     "hours": "07:30-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.576597,104.9254423",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-mexican.jpg",
     "en": "Curated Western & international restaurant located in Riverside, Phnom Penh. Open 07:30-23:00.",
     "ko": "Riverside 지역 양식·인터내셔널 레스토랑 · 2022 아코르계열 신상호텔에 자리잡은 루프탑 레스토랑",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:30-23:00"
@@ -3674,7 +3674,7 @@
     "hours": "10:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5392367,104.9175119",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in TTP, Phnom Penh. Open 10:00-22:00.",
     "ko": "TTP 지역 양식·인터내셔널 레스토랑 · 터키레스토랑",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
@@ -3690,7 +3690,7 @@
     "hours": "11:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5530645,104.9278738",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pasta.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 11:30-22:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · /11:00(목금토), 프놈펜의 뜬금없는 멕시코요리, 가격은 높은 편이지만 맛집",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-22:00"
@@ -3706,7 +3706,7 @@
     "hours": "07:00-22:00, 06:30-11:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.572487,104.9081696",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 07:00-22:00, 06:30-11:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · Citadines 호텔이 위치한 Flatiron 빌딩에 위치한 Khema Restaurant BREAKFAST $13.9++ LUNCH $17.9+...",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-22:00, 06:30-11:00"
@@ -3722,7 +3722,7 @@
     "hours": "06:30-22:30, 06:30-11:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5594679,104.9249142",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-burger.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 06:30-22:30, 06:30-11:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 프놈펜의 유명한 조식/브런치 레스토랑 조식, 브런치, 애프터눈티 강추, 예약필수 BREAKFAST $13.9++ LUNCH $17.9++ WINE...",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:30-22:30, 06:30-11:00"
@@ -3738,7 +3738,7 @@
     "hours": "06:30-22:30, 06:30-11:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.575812,104.9257901",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in Riverside, Phnom Penh. Open 06:30-22:30, 06:30-11:00.",
     "ko": "Riverside 지역 양식·인터내셔널 레스토랑 · 프놈펜의 유명한 조식/브런치 레스토랑 조식, 브런치, 애프터눈티 강추, 파스퇴르점보다는 덜 붐비지만, 예약은 필수 BREAKFAST $13.9++...",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:30-22:30, 06:30-11:00"
@@ -3754,7 +3754,7 @@
     "hours": "08:00-24:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5704954,104.9298412",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-mexican.jpg",
     "en": "Curated Western & international restaurant located in Riverside, Phnom Penh. Open 08:00-24:00.",
     "ko": "Riverside 지역 양식·인터내셔널 레스토랑 · 뷰가 이쁘지만 약간 비싼 강변 레스토랑, 2층이 야외",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 08:00-24:00"
@@ -3770,7 +3770,7 @@
     "hours": "07:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5649052,104.9250243",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 07:00-22:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 일요일휴무, 프랑스 가정식",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-22:00"
@@ -3802,7 +3802,7 @@
     "hours": "09:00-18:30, 09:00-17:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5622707,104.9208268",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 09:00-18:30, 09:00-17:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · (mon-fri), (sat), 일요일휴무, 프랑스문화원에 있는 프렌치 레스토랑으로 프랑스요리를 저렴한 가격에 맞볼 수 있음",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 09:00-18:30, 09:00-17:00"
@@ -3818,7 +3818,7 @@
     "hours": "17:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5544166,104.9270675",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 17:30-22:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · BKK의 대표적인 프렌치 음식점 중 하나",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 17:30-22:00"
@@ -3834,7 +3834,7 @@
     "hours": "11:00-00:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5756166,104.9259138",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 11:00-00:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 프랑스식 퓨전 레스토랑, 와인룸, 시가 판매",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-00:00"
@@ -3850,7 +3850,7 @@
     "hours": "",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5874842,104.8963696",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Tuol Kork, Phnom Penh.",
     "ko": "Tuol Kork 지역 양식·인터내셔널 레스토랑 · 09:00--22:30, 월요일 휴무, The Commun에 위치한, 프랑스요리 & 와인바",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។"
@@ -3866,7 +3866,7 @@
     "hours": "06:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5758442,104.9179696",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 06:00-22:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · Weekend 22:30, 프놈펜 최고의 호텔에 위치한 레스토랑",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:00-22:00"
@@ -3898,7 +3898,7 @@
     "hours": "11:30-14:00, 17:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.558466,104.9306996",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 11:30-14:00, 17:30-22:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 맛있는 이태리 음식점",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:00, 17:30-22:00"
@@ -3914,7 +3914,7 @@
     "hours": "17:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5601252,104.9299941",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pasta.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 17:00-22:00.",
     "ko": "프놈펜 Daun Penh 지역의 인기 양식·인터내셔널 레스토랑.",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 17:00-22:00"
@@ -3930,7 +3930,7 @@
     "hours": "11:30-14:30, 17:30-22:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.540265,104.9119746",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pasta.jpg",
     "en": "Curated Western & international restaurant located in TTP, Phnom Penh. Open 11:30-14:30, 17:30-22:30.",
     "ko": "TTP 지역 양식·인터내셔널 레스토랑 · 분위기 좋고, 맛있는 레스토랑",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:30, 17:30-22:30"
@@ -3946,7 +3946,7 @@
     "hours": "06:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5661673,104.9281542",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 06:30-22:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 하얏트호텔의 메인 레스토랑, 런치코스 추천",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:30-22:00"
@@ -3962,7 +3962,7 @@
     "hours": "09:30-23:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5699192,104.9299459",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-burger.jpg",
     "en": "Curated Western & international restaurant located in Riverside, Phnom Penh. Open 09:30-23:30.",
     "ko": "Riverside 지역 양식·인터내셔널 레스토랑 · 강변에서 유명한 식당, 칵테일바",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 09:30-23:30"
@@ -3978,7 +3978,7 @@
     "hours": "11:30-15:00, 17:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5385115,104.9169685",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-mexican.jpg",
     "en": "Curated Western & international restaurant located in TTP, Phnom Penh. Open 11:30-15:00, 17:30-22:00.",
     "ko": "TTP 지역 양식·인터내셔널 레스토랑 · TTP에 위치한 멕시코 음식점, 호불호가 있음 Mexican",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-15:00, 17:30-22:00"
@@ -3994,7 +3994,7 @@
     "hours": "11:30-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5695018,104.9301356",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-mexican.jpg",
     "en": "Curated Western & international restaurant located in Riverside, Phnom Penh. Open 11:30-22:00.",
     "ko": "Riverside 지역 양식·인터내셔널 레스토랑 · TTP Maxicano와 같은 브랜드, 정보 확인 중",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-22:00"
@@ -4010,7 +4010,7 @@
     "hours": "10:30-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5759559,104.9104377",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pasta.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 10:30-21:30.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · Khalandale Mall에 있는 수제 파스타 전문점",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:30-21:30"
@@ -4026,7 +4026,7 @@
     "hours": "10:00-23:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5551203,104.9238395",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-seafood.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 10:00-23:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 월요일휴무, BKK1의 무난한 레스토랑",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-23:00"
@@ -4042,7 +4042,7 @@
     "hours": "11:30-14:00, 18:00-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5664323,104.9291996",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 11:30-14:00, 18:00-21:30.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 일요일휴무, 프랑스대사관저 요리사가 요리하는 프랑스식 식당, 칠판에 쓰여진 오늘의 메뉴판이 명물",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:00, 18:00-21:30"
@@ -4058,7 +4058,7 @@
     "hours": "11:00-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5678619,104.9306758",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in Riverside, Phnom Penh. Open 11:00-21:30.",
     "ko": "Riverside 지역 양식·인터내셔널 레스토랑 · 일본인이 베트남에서 만든 유기농 피자의 캄보디아 체인, 예약필수, 부라타치즈피자 강추",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-21:30"
@@ -4074,7 +4074,7 @@
     "hours": "11:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5488755,104.927415",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 11:00-22:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 일본인이 베트남에서 만든 유기농 피자 체인 BKK지점",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-22:00"
@@ -4090,7 +4090,7 @@
     "hours": "",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5380886,104.9245707",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in Chamkar Mon, Phnom Penh.",
     "ko": "Chamkar Mon 지역 양식·인터내셔널 레스토랑 · 11:00-03-00, 런치메뉴 강추, 가성비 좋음",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Chamkar Mon រាជធានីភ្នំពេញ។"
@@ -4106,7 +4106,7 @@
     "hours": "",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5731351,104.9285481",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Riverside, Phnom Penh.",
     "ko": "Riverside 지역 양식·인터내셔널 레스토랑 · 24h, 강변에서 유명한 음식점&바",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Riverside រាជធានីភ្នំពេញ។"
@@ -4122,7 +4122,7 @@
     "hours": "06:00-22:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5690234,104.9302779",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-mexican.jpg",
     "en": "Curated Western & international restaurant located in Riverside, Phnom Penh. Open 06:00-22:00.",
     "ko": "Riverside 지역 양식·인터내셔널 레스토랑 · 호텔 조식당 겸 레스토랑, 합리적 가격",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 06:00-22:00"
@@ -4154,7 +4154,7 @@
     "hours": "11:00-14:00, 17:30-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5486844,104.9286094",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 11:00-14:00, 17:30-21:30.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 가성비 높았던(이제는 비싸져서...) 프렌치 레스토랑 French, Lunch Set $25++ main course, dessert, wine,...",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:00, 17:30-21:30"
@@ -4170,7 +4170,7 @@
     "hours": "11:00-14:00, 17:30-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5876364,104.8964585",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-french.jpg",
     "en": "Curated Western & international restaurant located in Tuol Kork, Phnom Penh. Open 11:00-14:00, 17:30-21:30.",
     "ko": "Tuol Kork 지역 양식·인터내셔널 레스토랑 · The Commune에 자리잡은 Topaz의 분점",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-14:00, 17:30-21:30"
@@ -4186,7 +4186,7 @@
     "hours": "10:00-21:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.54826,104.9179832",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pasta.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 10:00-21:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 다양한 음식을 파는 퓨전음식점",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-21:00"
@@ -4202,7 +4202,7 @@
     "hours": "12:00-14:00, 17:30-21:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5385179,104.9181894",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pasta.jpg",
     "en": "Curated Western & international restaurant located in TTP, Phnom Penh. Open 12:00-14:00, 17:30-21:30.",
     "ko": "TTP 지역 양식·인터내셔널 레스토랑 · TTP의 이태리음식 맛집, 합리적인 가격",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 12:00-14:00, 17:30-21:30"
@@ -4218,7 +4218,7 @@
     "hours": "11:00-24:00",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5512257,104.9296642",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pizza.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 11:00-24:00.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 예쁜 스프링롤 가게, 시엠립에도 지점 있음",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-24:00"
@@ -4234,7 +4234,7 @@
     "hours": "11:30-14:30, 17:30-22:30",
     "phone": "",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5536963,104.9216599",
-    "image": "assets/food-western.jpg",
+    "image": "assets/food-west-pasta.jpg",
     "en": "Curated Western & international restaurant located in BKK, Phnom Penh. Open 11:30-14:30, 17:30-22:30.",
     "ko": "BKK 지역 양식·인터내셔널 레스토랑 · 월요일 휴무, 한국사장님이 하는 이탈리안 와인바",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:30, 17:30-22:30"
