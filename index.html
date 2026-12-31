@@ -1189,8 +1189,22 @@
     let CITY_GUIDE = [];
     let NEWS_ITEMS = [];
 
+    function getInitialLang() {
+      const valid = ["en", "ko", "zh", "km"];
+      try {
+        const qp = new URLSearchParams(window.location.search).get("lang");
+        if (qp && valid.includes(qp)) {
+          localStorage.setItem("rmr_lang", qp);
+          return qp;
+        }
+        const saved = localStorage.getItem("rmr_lang");
+        if (saved && valid.includes(saved)) return saved;
+      } catch (e) {}
+      return "en";
+    }
+
     const state = {
-      lang: "en",
+      lang: getInitialLang(),
       view: "magazine",
       category: "all",
       cityMode: "restaurants",
@@ -2114,6 +2128,12 @@
     document.querySelectorAll(".lang-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         state.lang = btn.dataset.lang;
+        try {
+          localStorage.setItem("rmr_lang", state.lang);
+          const u = new URL(window.location.href);
+          u.searchParams.set("lang", state.lang);
+          history.replaceState(null, "", u.pathname + u.search + u.hash);
+        } catch (e) {}
         renderAll();
         if (state.activeArticleId && !document.getElementById("article-modal").classList.contains("hidden")) {
           openArticle(state.activeArticleId);

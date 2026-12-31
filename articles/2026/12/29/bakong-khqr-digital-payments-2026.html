@@ -104,12 +104,33 @@
   </footer>
   <script>
     function setLang(l){
-      ['en','ko','zh','km'].forEach(k=>{
-        document.getElementById('sec-'+k).classList.toggle('hidden', k!==l);
-        document.getElementById('btn-'+k).className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
+      const valid = ['en','ko','zh','km'];
+      if (!valid.includes(l)) l = 'en';
+      valid.forEach(k=>{
+        const sec = document.getElementById('sec-'+k);
+        const btn = document.getElementById('btn-'+k);
+        if (sec) sec.classList.toggle('hidden', k!==l);
+        if (btn) btn.className = k===l ? 'px-2.5 py-1 text-xs font-bold rounded bg-[#0f4c5c] text-white' : 'px-2.5 py-1 text-xs font-semibold rounded bg-slate-100 text-slate-700';
       });
       document.documentElement.lang = l;
+      try {
+        localStorage.setItem('rmr_lang', l);
+        const u = new URL(window.location.href);
+        u.searchParams.set('lang', l);
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
+      } catch(e) {}
     }
+    (function(){
+      const valid = ['en','ko','zh','km'];
+      let init = 'en';
+      try {
+        const qp = new URLSearchParams(window.location.search).get('lang');
+        const saved = localStorage.getItem('rmr_lang');
+        if (qp && valid.includes(qp)) init = qp;
+        else if (saved && valid.includes(saved)) init = saved;
+      } catch(e) {}
+      if (init !== 'en') setLang(init);
+    })();
   </script>
 </body>
 </html>
