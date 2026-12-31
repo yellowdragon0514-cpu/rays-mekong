@@ -14,8 +14,8 @@
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <style>
     :root {
       --ink: #111827;
@@ -329,7 +329,7 @@
           </div>
           <span id="map-pin-count" class="text-[11px] text-slate-300"></span>
         </div>
-        <div id="city-guide-map" class="w-full h-72 sm:h-80 z-10"></div>
+        <div id="city-guide-map" style="width:100%;height:360px;min-height:360px;background:#e2e8f0;position:relative;z-index:10;"></div>
       </div>
 
       <div id="dining-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
@@ -1594,51 +1594,67 @@
 
     function updateCityMap(list) {
       const el = document.getElementById("city-guide-map");
-      if (!el || typeof L === "undefined") return;
-      if (state.view !== "dining") return;
-      if (!__ppMap) {
-        __ppMap = L.map("city-guide-map", { scrollWheelZoom: false }).setView([11.558, 104.922], 13);
-        L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-          attribution: "&copy; OpenStreetMap &copy; CARTO",
-          maxZoom: 19
-        }).addTo(__ppMap);
-        __ppMarkersLayer = L.layerGroup().addTo(__ppMap);
+      if (!el || state.view !== "dining") return;
+      if (typeof L === "undefined") {
+        el.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:#475569;font-size:13px;font-weight:600;">Loading Phnom Penh map...</div>';
+        return;
       }
-      setTimeout(() => { if (__ppMap) __ppMap.invalidateSize(); }, 80);
 
-      __ppMarkersLayer.clearLayers();
-      __ppMarkerMap = {};
-      const bounds = [];
-      list.slice(0, 180).forEach(r => {
-        if (!r.lat || !r.lng) return;
-        const marker = L.circleMarker([r.lat, r.lng], {
-          radius: 7,
-          fillColor: r.realPhoto ? "#d97706" : "#0f4c5c",
-          color: "#ffffff",
-          weight: 2,
-          opacity: 1,
-          fillOpacity: 0.9
+      const renderPins = () => {
+        if (!__ppMap) {
+          __ppMap = L.map("city-guide-map", { scrollWheelZoom: false }).setView([11.558, 104.922], 13);
+          const osmLayer = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            attribution: "&copy; OpenStreetMap contributors",
+            maxZoom: 19
+          });
+          osmLayer.addTo(__ppMap);
+          __ppMarkersLayer = L.layerGroup().addTo(__ppMap);
+        }
+
+        __ppMap.invalidateSize(true);
+        __ppMarkersLayer.clearLayers();
+        __ppMarkerMap = {};
+        const bounds = [];
+
+        list.slice(0, 220).forEach(r => {
+          const lat = Number(r.lat);
+          const lng = Number(r.lng);
+          if (!lat || !lng || lat < 10.0 || lat > 15.0 || lng < 102.0 || lng > 108.0) return;
+          const marker = L.circleMarker([lat, lng], {
+            radius: 7,
+            fillColor: r.realPhoto ? "#d97706" : "#0f4c5c",
+            color: "#ffffff",
+            weight: 2,
+            opacity: 1,
+            fillOpacity: 0.92
+          });
+          const popupHtml = `
+            <div style="min-width:170px;font-family:Inter,sans-serif;">
+              <div style="font-weight:800;font-size:13px;color:#0f172a;margin-bottom:2px;">${r.name}</div>
+              <div style="font-size:11px;color:#475569;margin-bottom:6px;">${r.area || "Phnom Penh"}${r.rating ? " · ★ " + r.rating : ""}${r.price ? " · " + r.price : ""}</div>
+              <a href="${r.mapUrl}" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:4px 8px;background:#0f4c5c;color:#fff;border-radius:6px;font-size:11px;font-weight:700;text-decoration:none;">Google Maps →</a>
+            </div>
+          `;
+          marker.bindPopup(popupHtml);
+          marker.addTo(__ppMarkersLayer);
+          __ppMarkerMap[r.id] = marker;
+          bounds.push([lat, lng]);
         });
-        const popupHtml = `
-          <div style="min-width:170px;font-family:Inter,sans-serif;">
-            <div style="font-weight:800;font-size:13px;color:#0f172a;margin-bottom:2px;">${r.name}</div>
-            <div style="font-size:11px;color:#475569;margin-bottom:6px;">${r.area || "Phnom Penh"}${r.rating ? " · ★ " + r.rating : ""}${r.price ? " · " + r.price : ""}</div>
-            <a href="${r.mapUrl}" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:4px 8px;background:#0f4c5c;color:#fff;border-radius:6px;font-size:11px;font-weight:700;text-decoration:none;">Google Maps →</a>
-          </div>
-        `;
-        marker.bindPopup(popupHtml);
-        marker.addTo(__ppMarkersLayer);
-        __ppMarkerMap[r.id] = marker;
-        bounds.push([r.lat, r.lng]);
-      });
 
-      const titleEl = document.getElementById("map-header-title");
-      const countEl = document.getElementById("map-pin-count");
-      if (titleEl) titleEl.textContent = state.lang === "ko" ? "프놈펜 실시간 인터랙티브 지도" : state.lang === "km" ? "ផែនទីភ្នំពេញផ្ទាល់" : "Phnom Penh Live Interactive Map";
-      if (countEl) countEl.textContent = `${bounds.length} pins`;
-      if (bounds.length > 0) {
-        try { __ppMap.fitBounds(bounds, { padding: [24, 24], maxZoom: 15 }); } catch (e) {}
-      }
+        const titleEl = document.getElementById("map-header-title");
+        const countEl = document.getElementById("map-pin-count");
+        if (titleEl) titleEl.textContent = state.lang === "ko" ? "프놈펜 실시간 인터랙티브 지도" : state.lang === "km" ? "ផែនទីភ្នំពេញផ្ទាល់" : "Phnom Penh Live Interactive Map";
+        if (countEl) countEl.textContent = `${bounds.length} pins`;
+
+        if (bounds.length > 0) {
+          try { __ppMap.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 }); } catch (e) {}
+        } else {
+          __ppMap.setView([11.558, 104.922], 13);
+        }
+        setTimeout(() => { if (__ppMap) __ppMap.invalidateSize(true); }, 300);
+      };
+
+      requestAnimationFrame(() => setTimeout(renderPins, 60));
     }
 
     function focusMapPin(id) {
