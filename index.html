@@ -105,6 +105,7 @@
         <!-- Primary Nav (Desktop) -->
         <nav class="hidden md:flex items-center gap-1" aria-label="Main Navigation">
           <button type="button" data-nav="all" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
+          <button type="button" data-nav="news" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="visa" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="living" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="business" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
@@ -128,6 +129,7 @@
       <!-- Mobile Nav Drawer -->
       <div id="mobile-nav" class="hidden md:hidden pb-3 pt-1 border-t border-slate-100 flex flex-wrap gap-1.5">
         <button type="button" data-nav="all" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
+        <button type="button" data-nav="news" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="visa" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="living" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="business" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
@@ -154,6 +156,18 @@
 
     <!-- MAGAZINE VIEW -->
     <section id="view-magazine">
+      <!-- Today's Issue Briefing Strip -->
+      <div id="home-briefing-bar" class="mb-6 rounded-xl border border-slate-200 bg-slate-50 p-3.5 sm:p-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+          <div class="flex items-center gap-2">
+            <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-rose-600 text-white text-[10px] font-extrabold uppercase tracking-wider">LIVE BRIEFING</span>
+            <span id="briefing-bar-title" class="text-xs font-extrabold text-slate-900"></span>
+          </div>
+          <button type="button" id="briefing-view-all-btn" class="text-xs font-bold text-[#0f4c5c] hover:underline"></button>
+        </div>
+        <div id="briefing-bar-list" class="grid grid-cols-1 md:grid-cols-3 gap-2.5"></div>
+      </div>
+
       <!-- Hero Editorial Feature -->
       <div id="hero-container" class="mb-8"></div>
 
@@ -184,6 +198,36 @@
 
         <!-- Editorial Sidebar -->
         <aside class="lg:col-span-4 space-y-6">
+          <!-- Phnom Penh Live Briefing Widget -->
+          <div class="rounded-lg border border-slate-200 bg-slate-900 text-white p-5">
+            <div class="flex items-center justify-between mb-3 pb-2.5 border-b border-slate-800">
+              <h3 id="live-widget-title" class="text-xs font-extrabold uppercase tracking-wider text-teal-300"></h3>
+              <span class="text-[11px] text-slate-400">Phnom Penh</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5 mb-3">
+              <div class="rounded-md bg-slate-800/80 p-2.5">
+                <div id="live-weather-lbl" class="text-[10px] text-slate-400 uppercase"></div>
+                <div id="live-weather-val" class="text-sm font-extrabold text-white mt-0.5">24–32°C</div>
+                <div id="live-weather-sub" class="text-[10px] text-teal-300"></div>
+              </div>
+              <div class="rounded-md bg-slate-800/80 p-2.5">
+                <div id="live-fx-lbl" class="text-[10px] text-slate-400 uppercase"></div>
+                <div class="text-sm font-extrabold text-amber-300 mt-0.5">4,050 KHR</div>
+                <div class="text-[10px] text-slate-400">per $1 USD</div>
+              </div>
+            </div>
+            <div class="rounded-md bg-slate-800/80 p-2.5">
+              <div id="live-holiday-lbl" class="text-[10px] text-slate-400 uppercase mb-1"></div>
+              <div id="live-holiday-list" class="space-y-1 text-xs"></div>
+            </div>
+          </div>
+
+          <!-- Top 5 Popular Reports -->
+          <div class="rounded-lg border border-slate-200 bg-white p-5">
+            <h3 id="top5-title" class="text-sm font-extrabold text-slate-900 pb-2.5 mb-3 border-b border-slate-200"></h3>
+            <ol id="top5-list" class="space-y-2.5 text-xs"></ol>
+          </div>
+
           <!-- Mini Tool Teaser Card -->
           <div class="rounded-lg border border-teal-200 bg-teal-50/60 p-5">
             <span id="sidebar-tool-tag" class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#0f4c5c] bg-white px-2 py-0.5 rounded border border-teal-200 mb-2.5"></span>
@@ -204,6 +248,25 @@
       </div>
     </section>
 
+    <!-- ISSUE NEWS VIEW -->
+    <section id="view-news" class="hidden">
+      <div class="mb-6 flex flex-wrap items-center justify-between gap-3 pb-4 border-b-2 border-slate-900">
+        <div>
+          <span id="news-badge" class="inline-block text-[11px] font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-200 px-2.5 py-0.5 rounded mb-2"></span>
+          <h1 id="news-title" class="text-2xl font-extrabold text-slate-900"></h1>
+          <p id="news-sub" class="text-sm text-slate-600 mt-1"></p>
+        </div>
+        <button type="button" id="news-back-btn" class="px-3.5 py-2 text-xs font-semibold border border-slate-300 rounded-md hover:bg-slate-50 text-slate-700"></button>
+      </div>
+      <div class="flex flex-wrap items-center gap-1.5 mb-6">
+        <button type="button" data-newscat="all" class="news-cat-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+        <button type="button" data-newscat="cambodia" class="news-cat-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+        <button type="button" data-newscat="economy" class="news-cat-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+        <button type="button" data-newscat="travel" class="news-cat-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+      </div>
+      <div id="news-feed" class="space-y-4"></div>
+    </section>
+
     <!-- DINING / RESTAURANTS DIRECTORY VIEW -->
     <section id="view-dining" class="hidden">
       <div class="mb-6 flex flex-wrap items-center justify-between gap-3 pb-4 border-b-2 border-slate-900">
@@ -216,6 +279,15 @@
           <span id="dining-count-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700"></span>
           <button type="button" id="dining-back-btn" class="px-3.5 py-2 text-xs font-semibold border border-slate-300 rounded-md hover:bg-slate-50 text-slate-700"></button>
         </div>
+      </div>
+
+      <!-- City Guide Mode Tabs -->
+      <div class="flex flex-wrap items-center gap-2 mb-5 pb-3 border-b border-slate-200">
+        <button type="button" data-cg="restaurants" class="cg-tab px-3.5 py-2 rounded-lg text-xs font-bold transition"></button>
+        <button type="button" data-cg="cafe" class="cg-tab px-3.5 py-2 rounded-lg text-xs font-bold transition"></button>
+        <button type="button" data-cg="spa" class="cg-tab px-3.5 py-2 rounded-lg text-xs font-bold transition"></button>
+        <button type="button" data-cg="hotel" class="cg-tab px-3.5 py-2 rounded-lg text-xs font-bold transition"></button>
+        <button type="button" data-cg="bar" class="cg-tab px-3.5 py-2 rounded-lg text-xs font-bold transition"></button>
       </div>
 
       <!-- Cuisine Filter Pills + Search -->
@@ -262,7 +334,14 @@
         <button type="button" id="back-to-magazine-btn" class="px-3.5 py-2 text-xs font-semibold border border-slate-300 rounded-md hover:bg-slate-50 text-slate-700"></button>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <!-- Free Tools Sub-Tabs -->
+      <div class="flex flex-wrap items-center gap-2 mb-6">
+        <button type="button" data-tooltab="visa" class="tool-subtab px-4 py-2 rounded-lg text-xs font-bold transition"></button>
+        <button type="button" data-tooltab="fx" class="tool-subtab px-4 py-2 rounded-lg text-xs font-bold transition"></button>
+        <button type="button" data-tooltab="budget" class="tool-subtab px-4 py-2 rounded-lg text-xs font-bold transition"></button>
+      </div>
+
+      <div id="tool-panel-visa" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <!-- Calculator Inputs -->
         <div class="lg:col-span-7 space-y-5">
           <div class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm space-y-5">
@@ -327,6 +406,92 @@
           </div>
 
           <div id="tool-ad-container"></div>
+        </div>
+      </div>
+      <!-- TOOL 2: USD / KHR / KRW Currency & Street Change Calculator -->
+      <div id="tool-panel-fx" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 rounded-xl border border-slate-200 bg-white p-6 shadow-sm space-y-5">
+          <h2 id="fx-title" class="text-lg font-extrabold text-slate-900"></h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div>
+              <label for="fx-usd" class="block text-xs font-bold text-slate-600 mb-1.5">USD ($)</label>
+              <input id="fx-usd" type="number" step="0.5" value="20" class="w-full px-3.5 py-2.5 text-sm font-bold border border-slate-300 rounded-lg focus:ring-2 focus:ring-[#0f4c5c] focus:outline-none" />
+            </div>
+            <div>
+              <label for="fx-khr-rate" class="block text-xs font-bold text-slate-600 mb-1.5">KHR per $1</label>
+              <input id="fx-khr-rate" type="number" step="50" value="4050" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:ring-2 focus:ring-[#0f4c5c] focus:outline-none" />
+            </div>
+            <div>
+              <label for="fx-krw-rate" class="block text-xs font-bold text-slate-600 mb-1.5">KRW per $1</label>
+              <input id="fx-krw-rate" type="number" step="10" value="1450" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:ring-2 focus:ring-[#0f4c5c] focus:outline-none" />
+            </div>
+          </div>
+          <div class="pt-4 border-t border-slate-200 space-y-3">
+            <h3 id="fx-change-title" class="text-sm font-extrabold text-slate-900"></h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="fx-bill" id="fx-bill-lbl" class="block text-xs font-bold text-slate-600 mb-1.5"></label>
+                <input id="fx-bill" type="number" step="0.25" value="4.50" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg" />
+              </div>
+              <div>
+                <label for="fx-paid" id="fx-paid-lbl" class="block text-xs font-bold text-slate-600 mb-1.5"></label>
+                <input id="fx-paid" type="number" step="1" value="20" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-5 rounded-xl border-2 border-[#0f4c5c] bg-white p-6 shadow-sm space-y-4">
+          <div id="fx-out-label" class="text-xs font-bold uppercase tracking-wider text-[#0f4c5c]"></div>
+          <div class="grid grid-cols-2 gap-3 pb-4 border-b border-slate-200">
+            <div class="rounded-lg bg-slate-50 p-3">
+              <div class="text-[11px] text-slate-500">Cambodian Riel</div>
+              <div id="fx-out-khr" class="text-xl font-extrabold text-slate-900 mt-0.5">81,000 KHR</div>
+            </div>
+            <div class="rounded-lg bg-slate-50 p-3">
+              <div class="text-[11px] text-slate-500">Korean Won</div>
+              <div id="fx-out-krw" class="text-xl font-extrabold text-slate-900 mt-0.5">₩29,000</div>
+            </div>
+          </div>
+          <div class="rounded-lg bg-teal-50 border border-teal-200 p-4">
+            <div id="fx-change-out-lbl" class="text-xs font-bold text-[#0f4c5c] mb-1"></div>
+            <div id="fx-change-out" class="text-lg font-extrabold text-slate-900"></div>
+            <div id="fx-change-sub" class="text-xs text-slate-600 mt-1"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOOL 3: Phnom Penh / Siem Reap Trip & Monthly Living Budget Calculator -->
+      <div id="tool-panel-budget" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 rounded-xl border border-slate-200 bg-white p-6 shadow-sm space-y-4">
+          <h2 id="bud-title" class="text-lg font-extrabold text-slate-900"></h2>
+          <div>
+            <div class="flex justify-between text-xs font-bold text-slate-700 mb-1"><span id="bud-days-lbl"></span><span id="bud-days-val" class="text-[#0f4c5c]">7</span></div>
+            <input id="bud-days" type="range" min="2" max="30" value="7" class="w-full accent-[#0f4c5c]" />
+          </div>
+          <div>
+            <div class="flex justify-between text-xs font-bold text-slate-700 mb-1"><span id="bud-hotel-lbl"></span><span id="bud-hotel-val" class="text-[#0f4c5c]">$45/night</span></div>
+            <input id="bud-hotel" type="range" min="15" max="250" step="5" value="45" class="w-full accent-[#0f4c5c]" />
+          </div>
+          <div>
+            <div class="flex justify-between text-xs font-bold text-slate-700 mb-1"><span id="bud-food-lbl"></span><span id="bud-food-val" class="text-[#0f4c5c]">$25/day</span></div>
+            <input id="bud-food" type="range" min="8" max="120" step="2" value="25" class="w-full accent-[#0f4c5c]" />
+          </div>
+          <div>
+            <div class="flex justify-between text-xs font-bold text-slate-700 mb-1"><span id="bud-trans-lbl"></span><span id="bud-trans-val" class="text-[#0f4c5c]">$10/day</span></div>
+            <input id="bud-trans" type="range" min="3" max="60" step="1" value="10" class="w-full accent-[#0f4c5c]" />
+          </div>
+          <div>
+            <div class="flex justify-between text-xs font-bold text-slate-700 mb-1"><span id="bud-act-lbl"></span><span id="bud-act-val" class="text-[#0f4c5c]">$15/day</span></div>
+            <input id="bud-act" type="range" min="0" max="100" step="5" value="15" class="w-full accent-[#0f4c5c]" />
+          </div>
+        </div>
+        <div class="lg:col-span-5 rounded-xl border-2 border-[#0f4c5c] bg-white p-6 shadow-sm space-y-4">
+          <div id="bud-res-lbl" class="text-xs font-bold uppercase tracking-wider text-[#0f4c5c]"></div>
+          <div class="pb-4 border-b border-slate-200">
+            <div id="bud-total-usd" class="text-4xl font-extrabold text-slate-900">$665</div>
+            <div id="bud-total-sub" class="text-xs text-slate-500 mt-1"></div>
+          </div>
+          <dl id="bud-breakdown" class="space-y-2 text-sm"></dl>
         </div>
       </div>
     </section>
@@ -405,7 +570,7 @@
         route: "/ko/",
         adStatus: "캄보디아 · 동남아 리서치 웹진",
         adActive: true,
-        nav: { all: "전체기사", visa: "비자·입국", living: "리빙·정착", business: "비즈니스", travel: "여행", dining: "레스토랑", tools: "무료 계산기" },
+        nav: { all: "전체기사", news: "이슈 뉴스", visa: "비자·입국", living: "리빙·정착", business: "비즈니스", travel: "여행", dining: "시티 가이드", tools: "무료 계산기" },
         dining: {
           badge: "프놈펜 검증 맛집 디렉토리",
           title: "프놈펜 레스토랑 가이드",
@@ -490,7 +655,7 @@
         route: "/en/",
         adStatus: "Cambodia & Southeast Asia Research Desk",
         adActive: true,
-        nav: { all: "All Stories", visa: "Visa & Entry", living: "Living", business: "Business", travel: "Travel", dining: "Dining", tools: "Free Tools" },
+        nav: { all: "All Stories", news: "Issue News", visa: "Visa & Entry", living: "Living", business: "Business", travel: "Travel", dining: "City Guide", tools: "Free Tools" },
         dining: {
           badge: "Verified Phnom Penh Dining Directory",
           title: "Phnom Penh Restaurant Guide",
@@ -575,7 +740,7 @@
         route: "/km/",
         adStatus: "ទស្សនាវដ្តីស្រាវជ្រាវ កម្ពុជា និងអាស៊ីអាគ្នេយ៍",
         adActive: false,
-        nav: { all: "អត្ថបទទាំងអស់", visa: "ទិដ្ឋាការ", living: "ការរស់នៅ", business: "ធុរកិច្ច", travel: "ទេសចរណ៍", dining: "ភោជនីយដ្ឋាន", tools: "ឧបករណ៍ឥតគិតថ្លៃ" },
+        nav: { all: "អត្ថបទទាំងអស់", news: "ព័ត៌មានថ្មីៗ", visa: "ទិដ្ឋាការ", living: "ការរស់នៅ", business: "ធុរកិច្ច", travel: "ទេសចរណ៍", dining: "មគ្គុទ្ទេសក៍", tools: "ឧបករណ៍ឥតគិតថ្លៃ" },
         dining: {
           badge: "បញ្ជីភោជនីយដ្ឋានភ្នំពេញ",
           title: "មគ្គុទ្ទេសក៍ភោជនីយដ្ឋានភ្នំពេញ",
@@ -886,13 +1051,18 @@
     };
 
     let RESTAURANTS = [];
+    let CITY_GUIDE = [];
+    let NEWS_ITEMS = [];
 
     const state = {
       lang: "en",
       view: "magazine",
       category: "all",
+      cityMode: "restaurants",
       cuisine: "all",
       diningArea: "all",
+      newsCat: "all",
+      toolTab: "visa",
       diningLimit: 24,
       search: "",
       diningSearch: "",
@@ -1249,9 +1419,22 @@
         <div class="space-y-4 text-sm sm:text-[15px] text-slate-800 leading-relaxed">
           ${d.body.map(p => `<p>${p}</p>`).join("")}
         </div>
+        <div class="pt-2"><a href="articles/${art.id}.html" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0f4c5c] hover:underline">Open standalone SEO page ↗</a></div>
         <div class="pt-3">${renderAdSlot("inline")}</div>
+        <div class="pt-4 border-t border-slate-200">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">${state.lang === "ko" ? "관련 리포트" : state.lang === "km" ? "អត្ថបទពាក់ព័ន្ធ" : "Related Reports"}</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            ${ARTICLES.filter(x => x.id !== art.id).slice(0, 3).map(rel => `
+              <button type="button" data-rel-id="${rel.id}" class="text-left p-2.5 rounded-lg border border-slate-200 hover:border-[#0f4c5c] transition">
+                <div class="text-[10px] font-bold uppercase text-[#0f4c5c] mb-1">${t.nav[rel.category] || rel.category}</div>
+                <div class="text-xs font-bold text-slate-900 line-clamp-2">${(rel[state.lang] || rel.en).title}</div>
+              </button>
+            `).join("")}
+          </div>
+        </div>
       `;
       document.getElementById("article-modal").classList.remove("hidden");
+      document.querySelectorAll("[data-rel-id]").forEach(b => b.addEventListener("click", () => openArticle(b.dataset.relId)));
       bindSponsorContactButtons();
     }
 
@@ -1273,29 +1456,56 @@
       });
     }
 
+    const CG_LABELS = {
+      en: { restaurants: "Restaurants", cafe: "Cafes", spa: "Spa & Massage", hotel: "Hotels", bar: "Bars & Lounges", title: "Phnom Penh City Guide", sub: "Explore verified Phnom Penh restaurants, cafes, spas, hotels, and bars with direct Google Maps links." },
+      ko: { restaurants: "레스토랑", cafe: "카페", spa: "스파·마사지", hotel: "호텔", bar: "바·라운지", title: "프놈펜 시티 가이드", sub: "검증된 프놈펜 레스토랑·카페·스파·호텔·바 정보를 지역별 필터와 구글 지도로 한눈에 확인하세요." },
+      km: { restaurants: "ភោជនីយដ្ឋាន", cafe: "ហាងកាហ្វេ", spa: "ស្ប៉ា និងម៉ាស្សា", hotel: "សណ្ឋាគារ", bar: "បារ និងឡោនជ៍", title: "មគ្គុទ្ទេសក៍ទីក្រុងភ្នំពេញ", sub: "ស្វែងរកភោជនីយដ្ឋាន ហាងកាហ្វេ ស្ប៉ា សណ្ឋាគារ និងបារនៅភ្នំពេញ។" }
+    };
+
     function renderDining() {
       const t = UI[state.lang];
       const dt = t.dining;
+      const cg = CG_LABELS[state.lang];
       document.getElementById("dining-badge").textContent = dt.badge;
-      document.getElementById("dining-title").textContent = dt.title;
-      document.getElementById("dining-sub").textContent = dt.sub;
+      document.getElementById("dining-title").textContent = cg.title;
+      document.getElementById("dining-sub").textContent = cg.sub;
       document.getElementById("dining-back-btn").textContent = t.backToMag;
       document.getElementById("dining-search-input").placeholder = dt.searchPlaceholder;
       document.getElementById("dining-empty").textContent = dt.empty;
 
-      document.querySelectorAll(".cuisine-pill").forEach(btn => {
-        const c = btn.dataset.cuisine;
-        const count = c === "all" ? RESTAURANTS.length : RESTAURANTS.filter(r => r.cuisine === c).length;
-        btn.textContent = `${dt.cuisines[c]} (${count})`;
-        const active = state.cuisine === c;
-        btn.className = active
-          ? "cuisine-pill px-3 py-1.5 text-xs font-bold rounded-full bg-[#0f4c5c] text-white transition"
-          : "cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+      const modeCounts = {
+        restaurants: RESTAURANTS.length,
+        cafe: CITY_GUIDE.filter(x => x.type === "cafe").length,
+        spa: CITY_GUIDE.filter(x => x.type === "spa").length,
+        hotel: CITY_GUIDE.filter(x => x.type === "hotel").length,
+        bar: CITY_GUIDE.filter(x => x.type === "bar").length
+      };
+      document.querySelectorAll(".cg-tab").forEach(btn => {
+        const m = btn.dataset.cg;
+        btn.textContent = `${cg[m]} (${modeCounts[m]})`;
+        btn.className = state.cityMode === m
+          ? "cg-tab px-3.5 py-2 rounded-lg text-xs font-bold bg-[#0f4c5c] text-white transition"
+          : "cg-tab px-3.5 py-2 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
       });
 
+      const isRest = state.cityMode === "restaurants";
+      document.getElementById("cuisine-pills").classList.toggle("hidden", !isRest);
+
+      if (isRest) {
+        document.querySelectorAll(".cuisine-pill").forEach(btn => {
+          const c = btn.dataset.cuisine;
+          const count = c === "all" ? RESTAURANTS.length : RESTAURANTS.filter(r => r.cuisine === c).length;
+          btn.textContent = `${dt.cuisines[c]} (${count})`;
+          btn.className = state.cuisine === c
+            ? "cuisine-pill px-3 py-1.5 text-xs font-bold rounded-full bg-slate-900 text-white transition"
+            : "cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+        });
+      }
+
+      const sourceList = isRest ? RESTAURANTS : CITY_GUIDE.filter(x => x.type === state.cityMode);
       const q = state.diningSearch.trim().toLowerCase();
-      const list = RESTAURANTS.filter(r => {
-        if (state.cuisine !== "all" && r.cuisine !== state.cuisine) return false;
+      const list = sourceList.filter(r => {
+        if (isRest && state.cuisine !== "all" && r.cuisine !== state.cuisine) return false;
         if (state.diningArea !== "all" && (r.area || "") !== state.diningArea) return false;
         if (!q) return true;
         return r.name.toLowerCase().includes(q) || (r.address || "").toLowerCase().includes(q) || (r.area || "").toLowerCase().includes(q) || (r[state.lang] || "").toLowerCase().includes(q);
@@ -1321,12 +1531,19 @@
         } else {
           moreWrap.classList.add("hidden");
         }
-        grid.innerHTML = visible.map(r => `
+        grid.innerHTML = visible.map(r => {
+          const leftBadge = isRest ? (dt.cuisines[r.cuisine] || r.cuisine) : cg[r.type];
+          const rightBadge = r.rating
+            ? `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[11px] font-extrabold">★ ${r.rating} (${r.reviews})</span>`
+            : r.price
+              ? `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-emerald-400 text-slate-950 text-[11px] font-extrabold">${r.price}</span>`
+              : `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-white/90 text-slate-800 text-[11px] font-bold">${r.area || "Phnom Penh"}</span>`;
+          return `
           <article class="editorial-card rounded-xl overflow-hidden border border-slate-200 bg-white flex flex-col">
             <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden">
               <img src="${r.image}" alt="${r.name}" loading="lazy" class="w-full h-full object-cover" />
-              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-slate-900/85 text-white text-[11px] font-bold">${dt.cuisines[r.cuisine] || r.cuisine}</span>
-              ${r.rating ? `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[11px] font-extrabold">★ ${r.rating} (${r.reviews})</span>` : `<span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-white/90 text-slate-800 text-[11px] font-bold">${r.area || "Phnom Penh"}</span>`}
+              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-slate-900/85 text-white text-[11px] font-bold">${leftBadge}</span>
+              ${rightBadge}
             </div>
             <div class="p-4 flex-1 flex flex-col justify-between">
               <div>
@@ -1342,9 +1559,171 @@
                 <a href="${r.mapUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full py-2 px-3 rounded-lg bg-slate-900 hover:bg-[#0f4c5c] text-white text-xs font-bold transition">${dt.mapBtn}</a>
               </div>
             </div>
-          </article>
-        `).join("");
+          </article>`;
+        }).join("");
       }
+    }
+
+    function renderNews() {
+      const l = state.lang;
+      const labels = {
+        en: { badge: "Daily Hot Issue Briefing", title: "Cambodia & ASEAN Issue News", sub: "Curated 3-line summaries and practical impact analysis for residents, travelers, and investors.", all: "All Issues", cambodia: "Cambodia", economy: "ASEAN & Economy", travel: "Travel & Infra", barTitle: "Today's Top Issues", viewAll: "View all news →" },
+        ko: { badge: "매일 업데이트 이슈 브리핑", title: "캄보디아 · 동남아 핫이슈 뉴스", sub: "핵심 3줄 요약과 프놈펜 거주자·여행자·투자자 관점의 실전 영향 분석을 정리합니다.", all: "전체 이슈", cambodia: "캄보디아", economy: "경제·ASEAN", travel: "여행·인프라", barTitle: "오늘의 핵심 이슈 브리핑", viewAll: "이슈 뉴스 전체 보기 →" },
+        km: { badge: "សង្ខេបព័ត៌មានប្រចាំថ្ងៃ", title: "ព័ត៌មានសំខាន់ៗ កម្ពុជា និងអាស៊ាន", sub: "សង្ខេបខ្លីៗ ៣ចំណុច និងការវិភាគផលប៉ះពាល់ជាក់ស្តែងសម្រាប់អ្នករស់នៅ និងអ្នកដំណើរ។", all: "ទាំងអស់", cambodia: "កម្ពុជា", economy: "សេដ្ឋកិច្ច និងអាស៊ាន", travel: "ទេសចរណ៍", barTitle: "ព័ត៌មានសំខាន់ថ្ងៃនេះ", viewAll: "មើលព័ត៌មានទាំងអស់ →" }
+      }[l];
+
+      document.getElementById("briefing-bar-title").textContent = labels.barTitle;
+      document.getElementById("briefing-view-all-btn").textContent = labels.viewAll;
+      document.getElementById("briefing-bar-list").innerHTML = NEWS_ITEMS.slice(0, 3).map(n => `
+        <button type="button" data-open-news="${n.id}" class="text-left p-2.5 rounded-lg bg-white border border-slate-200 hover:border-[#0f4c5c] transition">
+          <div class="text-[10px] font-bold uppercase text-[#0f4c5c] mb-0.5">${n.date} · ${labels[n.category] || n.category}</div>
+          <div class="text-xs font-bold text-slate-900 line-clamp-2">${(n[l] || n.en).title}</div>
+        </button>
+      `).join("");
+      document.querySelectorAll("[data-open-news]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.view = "news";
+          state.newsCat = "all";
+          renderAll();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+
+      document.getElementById("news-badge").textContent = labels.badge;
+      document.getElementById("news-title").textContent = labels.title;
+      document.getElementById("news-sub").textContent = labels.sub;
+      document.getElementById("news-back-btn").textContent = UI[l].backToMag;
+
+      document.querySelectorAll(".news-cat-pill").forEach(btn => {
+        const c = btn.dataset.newscat;
+        btn.textContent = labels[c];
+        btn.className = state.newsCat === c
+          ? "news-cat-pill px-3 py-1.5 text-xs font-bold rounded-full bg-slate-900 text-white transition"
+          : "news-cat-pill px-3 py-1.5 text-xs font-semibold rounded-full bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+      });
+
+      const list = NEWS_ITEMS.filter(n => state.newsCat === "all" || n.category === state.newsCat);
+      document.getElementById("news-feed").innerHTML = list.map(n => {
+        const d = n[l] || n.en;
+        return `
+          <article class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm">
+            <div class="flex flex-wrap items-center gap-2 text-xs mb-2">
+              <span class="px-2 py-0.5 rounded bg-[#0f4c5c] text-white font-bold uppercase text-[10px]">${labels[n.category] || n.category}</span>
+              <span class="text-slate-500 font-medium">${n.date}</span>
+              <span class="text-slate-300">·</span>
+              <span class="text-slate-500">${n.source}</span>
+            </div>
+            <h2 class="text-lg font-extrabold text-slate-900 mb-3">${d.title}</h2>
+            <ul class="space-y-1.5 text-sm text-slate-700 mb-4">
+              ${d.bullets.map(b => `<li class="flex items-start gap-2"><span class="text-[#0f4c5c] font-bold">•</span><span>${b}</span></li>`).join("")}
+            </ul>
+            <div class="rounded-lg bg-teal-50/80 border border-teal-200 px-4 py-3 text-xs font-semibold text-[#0a3642]">${d.impact}</div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderLiveWidgetAndTop5() {
+      const l = state.lang;
+      document.getElementById("live-widget-title").textContent = l === "ko" ? "프놈펜 라이브 브리핑" : l === "km" ? "ព័ត៌មានភ្នំពេញផ្ទាល់" : "Phnom Penh Live Briefing";
+      document.getElementById("live-weather-lbl").textContent = l === "ko" ? "현재 시즌" : l === "km" ? "រដូវកាល" : "Season";
+      document.getElementById("live-weather-sub").textContent = l === "ko" ? "건기 · 맑음 (최적기)" : l === "km" ? "រដូវប្រាំង · មេឃស្រឡះ" : "Dry Season · Clear";
+      document.getElementById("live-fx-lbl").textContent = l === "ko" ? "기준 환율" : l === "km" ? "អត្រាប្តូរប្រាក់" : "Ref. Rate";
+      document.getElementById("live-holiday-lbl").textContent = l === "ko" ? "다가오는 캄보디아 공휴일" : l === "km" ? "ថ្ងៃឈប់សម្រាកខាងមុខ" : "Upcoming Cambodia Holidays";
+
+      const holidays = [
+        { date: "2027-01-01", en: "New Year's Day", ko: "신정 (New Year)", km: "ទិវាចូលឆ្នាំសកល" },
+        { date: "2027-01-07", en: "Victory Day", ko: "승전기념일 (Jan 7)", km: "ទិវាជ័យជម្នះ ៧ មករា" },
+        { date: "2027-04-14", en: "Khmer New Year", ko: "크메르 신년 (쫄츠남)", km: "ពិធីបុណ្យចូលឆ្នាំខ្មែរ" }
+      ];
+      const now = new Date();
+      document.getElementById("live-holiday-list").innerHTML = holidays.map(h => {
+        const diff = Math.max(0, Math.ceil((new Date(h.date) - now) / 86400000));
+        return `<div class="flex items-center justify-between"><span class="text-slate-200">${h[l]}</span><span class="font-mono font-bold text-amber-300">D-${diff}</span></div>`;
+      }).join("");
+
+      document.getElementById("top5-title").textContent = l === "ko" ? "인기 리포트 TOP 5" : l === "km" ? "អត្ថបទពេញនិយម TOP 5" : "Top 5 Popular Reports";
+      document.getElementById("top5-list").innerHTML = ARTICLES.slice(0, 5).map((a, i) => `
+        <li data-top5-id="${a.id}" class="cursor-pointer group flex items-start gap-2.5">
+          <span class="font-extrabold text-[#0f4c5c] text-sm leading-none mt-0.5">${i + 1}</span>
+          <span class="text-slate-700 group-hover:text-[#0f4c5c] font-semibold leading-snug line-clamp-2">${(a[l] || a.en).title}</span>
+        </li>
+      `).join("");
+      document.querySelectorAll("[data-top5-id]").forEach(el => {
+        el.addEventListener("click", () => openArticle(el.dataset.top5Id));
+      });
+    }
+
+    function renderExtraTools() {
+      const l = state.lang;
+      const tabLabels = {
+        en: { visa: "Visa Calculator", fx: "USD / KHR / KRW Currency", budget: "Trip & Living Budget" },
+        ko: { visa: "비자 비용 계산기", fx: "달러·리엘·원화 환율", budget: "여행·한달살기 예산" },
+        km: { visa: "គណនាទិដ្ឋាការ", fx: "ប្តូរប្រាក់ USD/KHR", budget: "គណនាថវិកាធ្វើដំណើរ" }
+      }[l];
+      document.querySelectorAll(".tool-subtab").forEach(btn => {
+        const k = btn.dataset.tooltab;
+        btn.textContent = tabLabels[k];
+        btn.className = state.toolTab === k
+          ? "tool-subtab px-4 py-2 rounded-lg text-xs font-bold bg-[#0f4c5c] text-white transition"
+          : "tool-subtab px-4 py-2 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+      });
+      ["visa", "fx", "budget"].forEach(k => {
+        document.getElementById("tool-panel-" + k).classList.toggle("hidden", state.toolTab !== k);
+      });
+
+      // FX & Change
+      document.getElementById("fx-title").textContent = l === "ko" ? "USD ↔ KHR(리엘) ↔ KRW 환율 계산기" : l === "km" ? "ឧបករណ៍ប្តូរប្រាក់ USD / KHR / KRW" : "USD ↔ KHR (Riel) ↔ KRW Converter";
+      document.getElementById("fx-change-title").textContent = l === "ko" ? "프놈펜 달러 결제 · 리엘 거스름돈 계산" : l === "km" ? "គណនាប្រាក់អាប់ដុល្លារ និងរៀល" : "Phnom Penh Street Change Helper";
+      document.getElementById("fx-bill-lbl").textContent = l === "ko" ? "결제 금액 (USD)" : l === "km" ? "តម្លៃទំនិញ (USD)" : "Bill Amount (USD)";
+      document.getElementById("fx-paid-lbl").textContent = l === "ko" ? "낸 현금 (USD)" : l === "km" ? "ប្រាក់ដែលបានបង់ (USD)" : "Cash Paid (USD)";
+      document.getElementById("fx-out-label").textContent = l === "ko" ? "환산 결과" : l === "km" ? "លទ្ធផលប្តូរប្រាក់" : "Converted Amount";
+      document.getElementById("fx-change-out-lbl").textContent = l === "ko" ? "받을 거스름돈" : l === "km" ? "ប្រាក់អាប់ត្រូវទទួល" : "Change Due";
+
+      const usd = Number(document.getElementById("fx-usd").value) || 0;
+      const khrRate = Number(document.getElementById("fx-khr-rate").value) || 4050;
+      const krwRate = Number(document.getElementById("fx-krw-rate").value) || 1450;
+      document.getElementById("fx-out-khr").textContent = `${Math.round(usd * khrRate).toLocaleString()} KHR`;
+      document.getElementById("fx-out-krw").textContent = `₩${Math.round(usd * krwRate).toLocaleString()}`;
+
+      const bill = Number(document.getElementById("fx-bill").value) || 0;
+      const paid = Number(document.getElementById("fx-paid").value) || 0;
+      const diff = Math.max(0, paid - bill);
+      const wholeUsd = Math.floor(diff);
+      const remKhr = Math.round((diff - wholeUsd) * khrRate / 100) * 100;
+      document.getElementById("fx-change-out").textContent = `$${wholeUsd} + ${remKhr.toLocaleString()} KHR`;
+      document.getElementById("fx-change-sub").textContent = `= $${diff.toFixed(2)} USD (${Math.round(diff * khrRate).toLocaleString()} KHR)`;
+
+      // Budget
+      document.getElementById("bud-title").textContent = l === "ko" ? "캄보디아 여행 · 한 달 살기 예산 계산기" : l === "km" ? "ឧបករណ៍គណនាថវិកាធ្វើដំណើរ និងស្នាក់នៅ" : "Cambodia Trip & Monthly Living Budget";
+      document.getElementById("bud-days-lbl").textContent = l === "ko" ? "체류 일수 (박)" : l === "km" ? "ចំនួនថ្ងៃស្នាក់នៅ" : "Stay Length (Days)";
+      document.getElementById("bud-hotel-lbl").textContent = l === "ko" ? "숙소 (1박 기준)" : l === "km" ? "សណ្ឋាគារ (ក្នុង១យប់)" : "Accommodation (per night)";
+      document.getElementById("bud-food-lbl").textContent = l === "ko" ? "식비·카페 (1일)" : l === "km" ? "អាហារ និងកាហ្វេ (ក្នុង១ថ្ងៃ)" : "Food & Coffee (per day)";
+      document.getElementById("bud-trans-lbl").textContent = l === "ko" ? "이동·툭툭/그랩 (1일)" : l === "km" ? "ការធ្វើដំណើរ (ក្នុង១ថ្ងៃ)" : "Transport / Grab (per day)";
+      document.getElementById("bud-act-lbl").textContent = l === "ko" ? "투어·스파·기타 (1일)" : l === "km" ? "កម្សាន្ត និងស្ប៉ា (ក្នុង១ថ្ងៃ)" : "Activities & Spa (per day)";
+      document.getElementById("bud-res-lbl").textContent = l === "ko" ? "예상 총 예산" : l === "km" ? "ថវិកាសរុបប៉ាន់ស្មាន" : "Estimated Total Budget";
+
+      const days = Number(document.getElementById("bud-days").value) || 7;
+      const hotel = Number(document.getElementById("bud-hotel").value) || 45;
+      const food = Number(document.getElementById("bud-food").value) || 25;
+      const trans = Number(document.getElementById("bud-trans").value) || 10;
+      const act = Number(document.getElementById("bud-act").value) || 15;
+
+      document.getElementById("bud-days-val").textContent = `${days} ${l === "ko" ? "일" : l === "km" ? "ថ្ងៃ" : "days"}`;
+      document.getElementById("bud-hotel-val").textContent = `$${hotel}`;
+      document.getElementById("bud-food-val").textContent = `$${food}`;
+      document.getElementById("bud-trans-val").textContent = `$${trans}`;
+      document.getElementById("bud-act-val").textContent = `$${act}`;
+
+      const tot = days * (hotel + food + trans + act);
+      document.getElementById("bud-total-usd").textContent = `$${tot.toLocaleString()}`;
+      document.getElementById("bud-total-sub").textContent = `≈ ₩${Math.round(tot * krwRate).toLocaleString()} KRW · ${Math.round(tot * khrRate).toLocaleString()} KHR`;
+      document.getElementById("bud-breakdown").innerHTML = `
+        <div class="flex justify-between"><dt class="text-slate-600">Lodging</dt><dd class="font-bold">$${(days*hotel).toLocaleString()}</dd></div>
+        <div class="flex justify-between"><dt class="text-slate-600">Food & Cafes</dt><dd class="font-bold">$${(days*food).toLocaleString()}</dd></div>
+        <div class="flex justify-between"><dt class="text-slate-600">Transport</dt><dd class="font-bold">$${(days*trans).toLocaleString()}</dd></div>
+        <div class="flex justify-between"><dt class="text-slate-600">Activities & Spa</dt><dd class="font-bold">$${(days*act).toLocaleString()}</dd></div>
+      `;
     }
 
     function renderAll() {
@@ -1376,7 +1755,7 @@
       document.querySelectorAll(".nav-link, .nav-link-mobile").forEach(btn => {
         const key = btn.dataset.nav;
         btn.textContent = t.nav[key];
-        const isActive = (key === "tools" && state.view === "tools") || (key === "dining" && state.view === "dining") || (state.view === "magazine" && state.category === key);
+        const isActive = (key === "tools" && state.view === "tools") || (key === "dining" && state.view === "dining") || (key === "news" && state.view === "news") || (state.view === "magazine" && state.category === key);
         if (btn.classList.contains("nav-link")) {
           btn.className = isActive
             ? "nav-link px-3 py-2 text-sm font-bold rounded-md bg-teal-50 text-[#0f4c5c] transition"
@@ -1390,6 +1769,7 @@
 
       // Views
       document.getElementById("view-magazine").classList.toggle("hidden", state.view !== "magazine");
+      document.getElementById("view-news").classList.toggle("hidden", state.view !== "news");
       document.getElementById("view-dining").classList.toggle("hidden", state.view !== "dining");
       document.getElementById("view-tools").classList.toggle("hidden", state.view !== "tools");
 
@@ -1444,8 +1824,11 @@
       });
 
       renderArticles();
+      renderNews();
+      renderLiveWidgetAndTop5();
       renderDining();
       renderCalculator();
+      renderExtraTools();
       renderChecklist();
       bindSponsorContactButtons();
     }
@@ -1471,6 +1854,8 @@
           state.view = "tools";
         } else if (target === "dining") {
           state.view = "dining";
+        } else if (target === "news") {
+          state.view = "news";
         } else {
           state.view = "magazine";
           state.category = target;
@@ -1652,7 +2037,66 @@
     // Initial render
     renderAll();
     loadExternalArticles();
+    document.querySelectorAll(".cg-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.cityMode = btn.dataset.cg;
+        state.diningLimit = 24;
+        renderDining();
+      });
+    });
+
+    document.querySelectorAll(".news-cat-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.newsCat = btn.dataset.newscat;
+        renderNews();
+      });
+    });
+
+    document.getElementById("briefing-view-all-btn").addEventListener("click", () => {
+      state.view = "news";
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("news-back-btn").addEventListener("click", () => {
+      state.view = "magazine";
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.querySelectorAll(".tool-subtab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.toolTab = btn.dataset.tooltab;
+        renderExtraTools();
+      });
+    });
+
+    ["fx-usd","fx-khr-rate","fx-krw-rate","fx-bill","fx-paid","bud-days","bud-hotel","bud-food","bud-trans","bud-act"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener("input", renderExtraTools);
+    });
+
+    async function loadCityGuideAndNews() {
+      try {
+        const [r1, r2] = await Promise.all([
+          fetch("data/city_guide.json?v=" + Date.now()),
+          fetch("data/news.json?v=" + Date.now())
+        ]);
+        if (r1.ok) {
+          const d1 = await r1.json();
+          if (Array.isArray(d1)) CITY_GUIDE = d1;
+        }
+        if (r2.ok) {
+          const d2 = await r2.json();
+          if (Array.isArray(d2)) NEWS_ITEMS = d2;
+        }
+        renderDining();
+        renderNews();
+      } catch (e) {}
+    }
+
     loadExternalRestaurants();
+    loadCityGuideAndNews();
   </script>
 </body>
 </html>
