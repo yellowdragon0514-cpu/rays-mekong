@@ -848,22 +848,6 @@
     "km": "ភោជនីយដ្ឋានចិន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-21:30"
   },
   {
-    "id": "pp-kungfu-kitchen-20",
-    "cuisine": "chinese",
-    "area": "Daun Penh",
-    "name": "(휴업) Kungfu Kitchen",
-    "rating": "",
-    "reviews": "",
-    "address": "Daun Penh, Phnom Penh",
-    "hours": "11:30-21:30",
-    "phone": "",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.56037,104.9261984",
-    "image": "assets/food-cn-hotpot.jpg",
-    "en": "Curated Chinese restaurant located in Daun Penh, Phnom Penh. Open 11:30-21:30.",
-    "ko": "Daun Penh 지역 중식당 · 훠거전문 체인, 가성비 좋음, 주요지역미다 있음",
-    "km": "ភោជនីយដ្ឋានចិន នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-21:30"
-  },
-  {
     "id": "pp-magnolia-restaurant-21",
     "cuisine": "vietnamese",
     "area": "Daun Penh",
@@ -1134,22 +1118,6 @@
     "en": "Curated Indian & South Asian restaurant located in TTP, Phnom Penh. Open 11:00-21:00.",
     "ko": "TTP 지역 인도·네팔 식당 · 일요일 휴무, 저렴한 인도네시아 음식점",
     "km": "ភោជនីយដ្ឋានឥណ្ឌា នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-21:00"
-  },
-  {
-    "id": "pp-the-basil-38",
-    "cuisine": "other",
-    "area": "Daun Penh",
-    "name": "(휴업) The Basil",
-    "rating": "",
-    "reviews": "",
-    "address": "Daun Penh, Phnom Penh",
-    "hours": "09:00-21:00",
-    "phone": "",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5605983,104.9334106",
-    "image": "assets/food-thai-asian.jpg",
-    "en": "Curated Asian specialty restaurant located in Daun Penh, Phnom Penh. Open 09:00-21:00.",
-    "ko": "Daun Penh 지역 아시안 전문 식당 · 정보 확인 중",
-    "km": "ភោជនីយដ្ឋានអាស៊ី នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 09:00-21:00"
   },
   {
     "id": "pp-tumkratoei-eden-garden-39",
@@ -1968,22 +1936,6 @@
     "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ BKK រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:30-14:00, 17:00-21:00"
   },
   {
-    "id": "pp-wagyu-saito-japanese-restaurant-90",
-    "cuisine": "japanese",
-    "area": "Riverside",
-    "name": "(휴업) Wagyu Saito Japanese Restaurant",
-    "rating": "",
-    "reviews": "",
-    "address": "Riverside, Phnom Penh",
-    "hours": "11:00-15:00, 17:00-23:00",
-    "phone": "",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5679852,104.9305104",
-    "image": "assets/food-jp-sushi.jpg",
-    "en": "Curated Japanese restaurant located in Riverside, Phnom Penh. Open 11:00-15:00, 17:00-23:00.",
-    "ko": "Riverside 지역 일식당 · 맛집건물에 위치한 일본식뷔페",
-    "km": "ភោជនីយដ្ឋានជប៉ុន នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-15:00, 17:00-23:00"
-  },
-  {
     "id": "pp-yakitori-lab-91",
     "cuisine": "japanese",
     "area": "BKK",
@@ -2398,22 +2350,6 @@
     "en": "Curated Cambodian Khmer restaurant located in Daun Penh, Phnom Penh. Open 07:00-21:00.",
     "ko": "Daun Penh 지역 크메르 전통 식당 · 크메르전통음식, 외국인 전용, NGO식당, 거미,불개미요리 등 이색요리 가능",
     "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-21:00"
-  },
-  {
-    "id": "pp-s-cafe-117",
-    "cuisine": "khmer",
-    "area": "Tuol Kork",
-    "name": "(휴업) S-Cafe",
-    "rating": "",
-    "reviews": "",
-    "address": "Tuol Kork, Phnom Penh",
-    "hours": "07:00-22:00",
-    "phone": "",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5730491,104.8982825",
-    "image": "assets/food-khmer.jpg",
-    "en": "Curated Cambodian Khmer restaurant located in Tuol Kork, Phnom Penh. Open 07:00-22:00.",
-    "ko": "Tuol Kork 지역 크메르 전통 식당 · 깨끗한 현지 식당",
-    "km": "ភោជនីយដ្ឋានម្ហូបខ្មែរ នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:00-22:00"
   },
   {
     "id": "pp-sleuk-chhouk-restaurant-118",
@@ -3632,22 +3568,6 @@
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ TTP រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 10:00-22:00"
   },
   {
-    "id": "pp-hemisphere-rooftop-194",
-    "cuisine": "western",
-    "area": "Riverside",
-    "name": "(휴업) Hemisphere Rooftop",
-    "rating": "",
-    "reviews": "",
-    "address": "Riverside, Phnom Penh",
-    "hours": "07:30-23:00",
-    "phone": "",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.576597,104.9254423",
-    "image": "assets/food-west-mexican.jpg",
-    "en": "Curated Western & international restaurant located in Riverside, Phnom Penh. Open 07:30-23:00.",
-    "ko": "Riverside 지역 양식·인터내셔널 레스토랑 · 2022 아코르계열 신상호텔에 자리잡은 루프탑 레스토랑",
-    "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Riverside រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 07:30-23:00"
-  },
-  {
     "id": "pp-hybrid-kitchen-195",
     "cuisine": "western",
     "area": "Daun Penh",
@@ -3838,22 +3758,6 @@
     "en": "Curated Western & international restaurant located in Daun Penh, Phnom Penh. Open 11:00-00:00.",
     "ko": "Daun Penh 지역 양식·인터내셔널 레스토랑 · 프랑스식 퓨전 레스토랑, 와인룸, 시가 판매",
     "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Daun Penh រាជធានីភ្នំពេញ។ ម៉ោងបើក៖ 11:00-00:00"
-  },
-  {
-    "id": "pp-le-parisien-wine-bar-207",
-    "cuisine": "western",
-    "area": "Tuol Kork",
-    "name": "(휴업) Le Parisien - Wine Bar",
-    "rating": "",
-    "reviews": "",
-    "address": "Tuol Kork, Phnom Penh",
-    "hours": "",
-    "phone": "",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5874842,104.8963696",
-    "image": "assets/food-west-french.jpg",
-    "en": "Curated Western & international restaurant located in Tuol Kork, Phnom Penh.",
-    "ko": "Tuol Kork 지역 양식·인터내셔널 레스토랑 · 09:00--22:30, 월요일 휴무, The Commun에 위치한, 프랑스요리 & 와인바",
-    "km": "ភោជនីយដ្ឋានអឺរ៉ុប និងអន្តរជាតិ នៅតំបន់ Tuol Kork រាជធានីភ្នំពេញ។"
   },
   {
     "id": "pp-le-phnom-1929-208",
