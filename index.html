@@ -1433,7 +1433,7 @@
         <div class="space-y-4 text-sm sm:text-[15px] text-slate-800 leading-relaxed">
           ${d.body.map(p => `<p>${p}</p>`).join("")}
         </div>
-        <div class="pt-2"><a href="articles/${art.id}.html" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0f4c5c] hover:underline">Open standalone SEO page ↗</a></div>
+        <div class="pt-2"><a href="${art.url || ('articles/' + art.id + '.html')}" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0f4c5c] hover:underline">Open standalone SEO page ↗</a></div>
         <div class="pt-3">${renderAdSlot("inline")}</div>
         <div class="pt-4 border-t border-slate-200">
           <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">${state.lang === "ko" ? "관련 리포트" : state.lang === "km" ? "អត្ថបទពាក់ព័ន្ធ" : "Related Reports"}</div>
