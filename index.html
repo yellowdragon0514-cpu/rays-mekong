@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Mekong Brief — 캄보디아·동남아 비자, 정착, 비즈니스, 여행 실전 가이드와 2026 무료 비자 비용 계산기 (한국어·English·ខ្មែរ)" />
+  <link rel="canonical" href="https://mekong-brief.pages.dev/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mekong Brief — 캄보디아 리빙 · 비자 · 비즈니스 웹진" />
+  <meta property="og:description" content="2026 캄보디아 비자($30/$35), 무료 e-Arrival 신고, 장기체류(EB·ER) 가이드와 무료 계산기." />
+  <meta property="og:url" content="https://mekong-brief.pages.dev/" />
+  <meta property="og:image" content="https://mekong-brief.pages.dev/assets/phnom-penh-hero.jpg" />
+  <title>Mekong Brief — 캄보디아·동남아 리빙·비자·비즈니스 웹진</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap" />
+  <style>
+    :root {
+      --ink: #111827;
+      --muted: #4b5563;
+      --line: #e5e7eb;
+      --brand: #0f4c5c;
+      --brand-dark: #0a3642;
+      --gold: #b45309;
+      --paper: #f9fafb;
+    }
+    body {
+      font-family: 'Pretendard', 'Inter', 'Noto Sans KR', 'Noto Sans Khmer', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background-color: #ffffff;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+    }
+    .lang-km {
+      font-family: 'Noto Sans Khmer', 'Inter', sans-serif;
+      line-height: 1.75;
+    }
+    .editorial-card {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .editorial-card:hover {
+      transform: translateY(-2px);
+      border-color: #cbd5e1;
+      box-shadow: 0 10px 25px -10px rgba(15, 76, 92, 0.12);
+    }
+    .ad-slot-adsense {
+      background: repeating-linear-gradient(
+        -45deg,
+        #f8fafc,
+        #f8fafc 10px,
+        #f1f5f9 10px,
+        #f1f5f9 20px
+      );
+      border: 1px dashed #94a3b8;
+    }
+    .ad-slot-sponsor {
+      background: linear-gradient(135deg, #0f4c5c 0%, #164e63 60%, #1e3a5f 100%);
+    }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .line-clamp-3 {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-white text-slate-900">
+
+  <!-- Top Utility & AdSense Compliance Status Bar -->
+  <div class="bg-slate-900 text-slate-200 text-xs border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5">
+        <span id="route-badge" class="font-mono text-[11px] px-2 py-0.5 rounded bg-slate-800 text-teal-300 border border-slate-700">/ko/</span>
+        <span id="monetization-status" class="flex items-center gap-1.5 font-medium"></span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span id="edition-date" class="text-slate-400 hidden sm:inline">2026.12.31 · Phnom Penh Edition</span>
+        <div class="inline-flex rounded-md bg-slate-800 p-0.5 border border-slate-700" role="group" aria-label="Language Switcher">
+          <button type="button" data-lang="ko" class="lang-btn px-2.5 py-1 rounded text-[11px] font-semibold transition">한국어</button>
+          <button type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded text-[11px] font-semibold transition">EN</button>
+          <button type="button" data-lang="km" class="lang-btn px-2.5 py-1 rounded text-[11px] font-semibold transition">ខ្មែរ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Header (cambridge.re.kr inspired clean masthead) -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="h-16 flex items-center justify-between gap-4">
+        <button type="button" id="brand-home-btn" class="flex items-center gap-2.5 text-left group">
+          <span class="w-8 h-8 rounded-md bg-[#0f4c5c] text-white font-extrabold text-sm flex items-center justify-center tracking-tight">MB</span>
+          <div>
+            <div id="brand-title" class="text-lg font-extrabold tracking-tight text-slate-900 leading-none group-hover:text-[#0f4c5c] transition">메콩 브리프</div>
+            <div id="brand-sub" class="text-[11px] text-slate-500 mt-0.5">Cambodia Living · Visa · Business</div>
+          </div>
+        </button>
+
+        <!-- Primary Nav (Desktop) -->
+        <nav class="hidden md:flex items-center gap-1" aria-label="Main Navigation">
+          <button type="button" data-nav="all" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
+          <button type="button" data-nav="visa" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
+          <button type="button" data-nav="living" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
+          <button type="button" data-nav="business" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
+          <button type="button" data-nav="travel" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
+          <button type="button" data-nav="tools" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition flex items-center gap-1.5"></button>
+        </nav>
+
+        <!-- Right Controls -->
+        <div class="flex items-center gap-2">
+          <button type="button" id="toggle-search-btn" class="p-2 rounded-md text-slate-600 hover:bg-slate-100 hover:text-slate-900 transition" aria-label="Search">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </button>
+          <button type="button" id="open-tools-cta" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-[#0f4c5c] text-white text-xs font-semibold hover:bg-[#0a3642] transition"></button>
+          <button type="button" id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-slate-600 hover:bg-slate-100" aria-label="Menu">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav Drawer -->
+      <div id="mobile-nav" class="hidden md:hidden pb-3 pt-1 border-t border-slate-100 flex flex-wrap gap-1.5">
+        <button type="button" data-nav="all" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
+        <button type="button" data-nav="visa" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
+        <button type="button" data-nav="living" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
+        <button type="button" data-nav="business" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
+        <button type="button" data-nav="travel" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
+        <button type="button" data-nav="tools" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
+      </div>
+
+      <!-- Expandable Search Bar -->
+      <div id="search-panel" class="hidden pb-3 pt-1 border-t border-slate-100">
+        <div class="flex items-center gap-2">
+          <input id="search-input" type="text" class="w-full px-3.5 py-2 text-sm border border-slate-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#0f4c5c] focus:border-transparent" />
+          <button type="button" id="clear-search-btn" class="px-3 py-2 text-xs font-semibold text-slate-600 bg-slate-100 hover:bg-slate-200 rounded-md whitespace-nowrap"></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- Top Monetization Banner (Auto-switches AdSense vs Direct Local Sponsor by Language) -->
+    <div id="top-ad-container" class="mb-7"></div>
+
+    <!-- MAGAZINE VIEW -->
+    <section id="view-magazine">
+      <!-- Hero Editorial Feature -->
+      <div id="hero-container" class="mb-8"></div>
+
+      <!-- Section Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-3 mb-5 border-b-2 border-slate-900">
+        <div class="flex items-center gap-2.5">
+          <h2 id="section-heading" class="text-lg font-extrabold tracking-tight text-slate-900"></h2>
+          <span id="article-count-badge" class="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600"></span>
+        </div>
+        <div class="flex items-center gap-1.5 overflow-x-auto">
+          <button type="button" data-cat="all" class="cat-pill px-2.5 py-1 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cat="visa" class="cat-pill px-2.5 py-1 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cat="living" class="cat-pill px-2.5 py-1 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cat="business" class="cat-pill px-2.5 py-1 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cat="travel" class="cat-pill px-2.5 py-1 text-xs font-semibold rounded-full transition"></button>
+        </div>
+      </div>
+
+      <!-- Main Grid + Sidebar -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-7">
+        <div class="lg:col-span-8">
+          <div id="articles-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-5"></div>
+          <div id="empty-search-state" class="hidden py-12 text-center border border-slate-200 rounded-lg bg-slate-50">
+            <p id="empty-search-text" class="text-sm text-slate-600 mb-3"></p>
+            <button type="button" id="reset-filters-btn" class="px-4 py-2 text-xs font-semibold bg-[#0f4c5c] text-white rounded-md hover:bg-[#0a3642]"></button>
+          </div>
+        </div>
+
+        <!-- Editorial Sidebar -->
+        <aside class="lg:col-span-4 space-y-6">
+          <!-- Mini Tool Teaser Card -->
+          <div class="rounded-lg border border-teal-200 bg-teal-50/60 p-5">
+            <span id="sidebar-tool-tag" class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#0f4c5c] bg-white px-2 py-0.5 rounded border border-teal-200 mb-2.5"></span>
+            <h3 id="sidebar-tool-title" class="text-base font-extrabold text-slate-900 mb-1.5"></h3>
+            <p id="sidebar-tool-desc" class="text-xs text-slate-600 leading-relaxed mb-4"></p>
+            <button type="button" id="sidebar-open-tool-btn" class="w-full py-2.5 px-4 rounded-md bg-[#0f4c5c] text-white text-xs font-bold hover:bg-[#0a3642] transition"></button>
+          </div>
+
+          <!-- Sidebar Monetization Slot -->
+          <div id="sidebar-ad-container"></div>
+
+          <!-- Quick 2026 Cambodia Facts Box -->
+          <div class="rounded-lg border border-slate-200 bg-white p-5">
+            <h3 id="quick-facts-title" class="text-sm font-extrabold text-slate-900 pb-2.5 mb-3 border-b border-slate-200"></h3>
+            <ul id="quick-facts-list" class="space-y-2.5 text-xs text-slate-700"></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FREE TOOLS VIEW (Interactive Cambodia Visa & Entry Cost Calculator + Checklist) -->
+    <section id="view-tools" class="hidden">
+      <div class="mb-6 flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-200">
+        <div>
+          <span id="tool-view-badge" class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#0f4c5c] bg-teal-50 border border-teal-200 px-2.5 py-0.5 rounded mb-2"></span>
+          <h1 id="tool-view-title" class="text-2xl font-extrabold text-slate-900"></h1>
+          <p id="tool-view-sub" class="text-sm text-slate-600 mt-1"></p>
+        </div>
+        <button type="button" id="back-to-magazine-btn" class="px-3.5 py-2 text-xs font-semibold border border-slate-300 rounded-md hover:bg-slate-50 text-slate-700"></button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Calculator Inputs -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm space-y-5">
+            <div>
+              <label for="calc-visa-type" id="lbl-visa-type" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-2"></label>
+              <select id="calc-visa-type" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg bg-white focus:ring-2 focus:ring-[#0f4c5c] focus:outline-none"></select>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="calc-entry-method" id="lbl-entry-method" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-2"></label>
+                <select id="calc-entry-method" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg bg-white focus:ring-2 focus:ring-[#0f4c5c] focus:outline-none"></select>
+              </div>
+              <div>
+                <label for="calc-stay-option" id="lbl-stay-option" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-2"></label>
+                <select id="calc-stay-option" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg bg-white focus:ring-2 focus:ring-[#0f4c5c] focus:outline-none"></select>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <label for="calc-travelers" id="lbl-travelers" class="text-xs font-bold text-slate-700 uppercase tracking-wide"></label>
+                <span id="calc-travelers-val" class="text-sm font-extrabold text-[#0f4c5c]">1</span>
+              </div>
+              <input id="calc-travelers" type="range" min="1" max="10" value="1" class="w-full accent-[#0f4c5c]" />
+            </div>
+
+            <!-- Overstay Alert Box -->
+            <div class="rounded-lg bg-amber-50 border border-amber-200 p-4">
+              <div id="overstay-title" class="text-xs font-bold text-amber-900 mb-1"></div>
+              <p id="overstay-desc" class="text-xs text-amber-800 leading-relaxed"></p>
+            </div>
+          </div>
+
+          <!-- Interactive Pre-Flight Checklist -->
+          <div class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h2 id="checklist-title" class="text-base font-extrabold text-slate-900"></h2>
+              <span id="checklist-progress-label" class="text-xs font-bold text-[#0f4c5c]">0/5</span>
+            </div>
+            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden mb-4">
+              <div id="checklist-bar" class="h-full bg-[#0f4c5c] transition-all duration-300" style="width: 0%"></div>
+            </div>
+            <div id="checklist-items" class="space-y-2.5"></div>
+          </div>
+        </div>
+
+        <!-- Calculator Output Card -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="rounded-xl border-2 border-[#0f4c5c] bg-white p-5 sm:p-6 shadow-sm">
+            <div id="result-header" class="text-xs font-bold uppercase tracking-wider text-[#0f4c5c] mb-1"></div>
+            <div class="flex items-baseline gap-2 mb-4 pb-4 border-b border-slate-200">
+              <span id="result-total-usd" class="text-4xl font-extrabold text-slate-900">$30</span>
+              <span id="result-total-sub" class="text-xs text-slate-500"></span>
+            </div>
+
+            <dl id="result-breakdown" class="space-y-2.5 text-sm mb-5"></dl>
+
+            <div id="result-rule-note" class="rounded-lg bg-slate-50 border border-slate-200 p-3.5 text-xs text-slate-700 leading-relaxed mb-4"></div>
+
+            <button type="button" id="copy-calc-btn" class="w-full py-2.5 px-4 rounded-lg bg-[#0f4c5c] text-white text-xs font-bold hover:bg-[#0a3642] transition"></button>
+          </div>
+
+          <div id="tool-ad-container"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer with AdSense Mandatory Trust Pages -->
+  <footer class="bg-slate-950 text-slate-300 border-t border-slate-800 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-slate-800">
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="w-7 h-7 rounded bg-[#0f4c5c] text-white font-extrabold text-xs flex items-center justify-center">MB</span>
+            <span id="footer-brand" class="text-base font-extrabold text-white"></span>
+          </div>
+          <p id="footer-desc" class="text-xs text-slate-400 leading-relaxed max-w-sm"></p>
+        </div>
+        <div class="md:col-span-4">
+          <div id="footer-trust-heading" class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3"></div>
+          <div class="flex flex-wrap gap-x-4 gap-y-2 text-xs">
+            <button type="button" data-legal="about" class="legal-btn text-slate-300 hover:text-white underline-offset-4 hover:underline"></button>
+            <button type="button" data-legal="contact" class="legal-btn text-slate-300 hover:text-white underline-offset-4 hover:underline"></button>
+            <button type="button" data-legal="privacy" class="legal-btn text-slate-300 hover:text-white underline-offset-4 hover:underline"></button>
+          </div>
+        </div>
+        <div class="md:col-span-3">
+          <div id="footer-lang-heading" class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3"></div>
+          <div class="flex flex-col gap-1.5 text-xs text-slate-400">
+            <span>/en/ — English (AdSense)</span>
+            <span>/ko/ — 한국어 (AdSense)</span>
+            <span>/km/ — ភាសាខ្មែរ (Direct Sponsor)</span>
+          </div>
+        </div>
+      </div>
+      <div class="pt-5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
+        <span>© 2026 Mekong Brief. Built for Cloudflare Pages + Astro static deployment.</span>
+        <span id="footer-ads-note"></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Article Reader Modal -->
+  <div id="article-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
+    <div class="bg-white rounded-xl max-w-3xl w-full max-h-[90vh] flex flex-col overflow-hidden shadow-2xl border border-slate-200">
+      <div class="px-5 py-3.5 border-b border-slate-200 flex items-center justify-between gap-3 bg-slate-50">
+        <span id="modal-category-badge" class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded bg-[#0f4c5c] text-white"></span>
+        <div class="flex items-center gap-2">
+          <button type="button" id="modal-copy-btn" class="px-3 py-1.5 text-xs font-semibold border border-slate-300 rounded-md bg-white hover:bg-slate-100 text-slate-700"></button>
+          <button type="button" id="close-article-modal" class="p-1.5 rounded-md text-slate-500 hover:bg-slate-200 hover:text-slate-900" aria-label="Close">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="article-modal-body" class="p-5 sm:p-7 overflow-y-auto space-y-5"></div>
+    </div>
+  </div>
+
+  <!-- Legal / Trust Page Modal -->
+  <div id="legal-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
+    <div class="bg-white rounded-xl max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden shadow-2xl border border-slate-200">
+      <div class="px-5 py-3.5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+        <h3 id="legal-modal-title" class="text-sm font-extrabold text-slate-900"></h3>
+        <button type="button" id="close-legal-modal" class="p-1.5 rounded-md text-slate-500 hover:bg-slate-200 hover:text-slate-900" aria-label="Close">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="legal-modal-body" class="p-5 sm:p-6 overflow-y-auto text-sm text-slate-700 leading-relaxed space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-lg bg-slate-900 text-white text-xs font-semibold shadow-lg"></div>
+
+  <script>
+    const IMAGES = {
+      hero: "assets/phnom-penh-hero.jpg",
+      cafe: "assets/phnom-penh-cafe.jpg",
+      angkor: "assets/angkor-sunrise.jpg"
+    };
+
+    const UI = {
+      ko: {
+        brandTitle: "메콩 브리프",
+        brandSub: "캄보디아 리빙 · 비자 · 비즈니스 매거진",
+        route: "/ko/",
+        adStatus: "구글 애드센스 활성 (한국어 지원 언어)",
+        adActive: true,
+        nav: { all: "전체기사", visa: "비자·입국", living: "리빙·정착", business: "비즈니스", travel: "여행", tools: "무료 계산기" },
+        toolsCta: "비자 계산기",
+        searchPlaceholder: "비자, e-Arrival, 프놈펜, 앙코르와트 검색...",
+        clear: "초기화",
+        sectionHeading: "최신 실전 리포트",
+        countSuffix: "건",
+        emptySearch: "검색 조건에 맞는 기사가 없습니다.",
+        resetFilters: "전체 기사 보기",
+        readMore: "기사 전문 읽기",
+        copyLink: "링크 복사",
+        copied: "복사되었습니다!",
+        sidebarToolTag: "무료 인터랙티브 도구",
+        sidebarToolTitle: "2026 캄보디아 비자 · 입국 비용 계산기",
+        sidebarToolDesc: "관광(T)·비즈니스(E) 비자 공식 수수료, e-Arrival 무료 신고, 연장 및 초과체류 벌금을 한 번에 계산하세요.",
+        sidebarToolBtn: "계산기 바로 열기 →",
+        quickFactsTitle: "2026 캄보디아 입국 핵심 팩트",
+        quickFacts: [
+          "관광 e-Visa(T): 총 $30 / 비즈니스 e-Visa(E): 총 $35 (2025.01 인하 반영)",
+          "e-Arrival 카드(arrival.gov.kh): 입국 7일 이내 필수 제출 · 완전 무료($0)",
+          "2026년 10월 3일부터 여권 실물 스티커 중단 → 이메일 v-Pass 전자 발급",
+          "관광비자(T) 연장: 프놈펜 이민국 1회 30일 연장 가능(약 $45), 최대 60일"
+        ],
+        toolBadge: "2026 공식 규정 반영",
+        toolTitle: "캄보디아 비자 · 체류 비용 계산기",
+        toolSub: "입국 목적과 체류 기간을 선택하면 공식 수수료와 필수 준비물을 바로 계산합니다.",
+        backToMag: "← 매거진으로 돌아가기",
+        lblVisaType: "비자 유형 선택",
+        lblEntryMethod: "발급 방식",
+        lblStayOption: "예상 체류 기간",
+        lblTravelers: "여행자 / 신청 인원",
+        visaOptions: [
+          { value: "T", label: "관광 비자 (Type T — 여행·단기방문)" },
+          { value: "E_EB", label: "일반/비즈니스 비자 (Type E → EB 장기연장)" },
+          { value: "E_ER", label: "은퇴 비자 (Type E → ER, 만 55세 이상)" }
+        ],
+        entryOptions: [
+          { value: "evisa", label: "공식 e-Visa (evisa.gov.kh · 영업일 3일)" },
+          { value: "voa", label: "도착 비자 (공항·국경 현금 USD 결제)" }
+        ],
+        stayOptions: [
+          { value: "30", label: "30일 이내 (단수 입국 기본)" },
+          { value: "60", label: "31~60일 (관광 1회 30일 연장 포함)" },
+          { value: "long", label: "3개월~12개월 (E비자 현지 장기 연장)" }
+        ],
+        overstayTitle: "초과 체류(Overstay) 주의",
+        overstayDesc: "비자 만료 후 초과 체류 시 하루 $10의 벌금이 부과되며, 30일 초과 시 $30 출국 비자도 별도로 필요합니다. 45일 체류 기준 합법 연장(약 $45)이 15일 초과 벌금($150)보다 훨씬 저렴합니다.",
+        checklistTitle: "출국 전 필수 체크리스트",
+        checklistItems: [
+          { id: "passport", text: "여권 잔여 유효기간 6개월 이상 확인" },
+          { id: "earrival", text: "arrival.gov.kh에서 e-Arrival 무료 제출 (입국 7일 이내)" },
+          { id: "vpass", text: "e-Visa 승인서 또는 이메일 v-Pass 사본 저장" },
+          { id: "usd", text: "도착비자 이용 시 훼손·낙서 없는 깨끗한 미국 달러(USD) 현금 준비" },
+          { id: "return", text: "왕복/출국 항공권 및 첫 숙소 주소 저장" }
+        ],
+        resultHeader: "예상 공식 비용 합계",
+        resultSubSuffix: "명 기준 (USD)",
+        breakdownLabels: {
+          entry: "입국 비자 공식 수수료",
+          earrival: "e-Arrival 입국신고서 (arrival.gov.kh)",
+          ext: "관광비자 30일 연장 예상 (프놈펜 이민국)",
+          free: "$0 (무료)"
+        },
+        copyCalcBtn: "계산 결과 요약 복사하기",
+        footerDesc: "영어·한국어·캄보디아어 3개 국어로 발행하는 캄보디아 리빙·비자·비즈니스 실전 매거진. 언어별 수익화 정책(EN/KO 애드센스, KM 직접 스폰서)을 자동 분리 적용합니다.",
+        footerTrust: "신뢰 및 정책 페이지 (애드센스 필수)",
+        footerLang: "언어별 수익화 구조",
+        footerAdsNote: "현재 /ko/ 경로: Google AdSense 표시 모드",
+        legalLabels: { about: "매체 소개 (About)", contact: "문의하기 (Contact)", privacy: "개인정보처리방침 (Privacy Policy)" }
+      },
+      en: {
+        brandTitle: "Mekong Brief",
+        brandSub: "Cambodia Living · Visa · Business Desk",
+        route: "/en/",
+        adStatus: "Google AdSense Active (Supported Language)",
+        adActive: true,
+        nav: { all: "All Stories", visa: "Visa & Entry", living: "Living", business: "Business", travel: "Travel", tools: "Free Tools" },
+        toolsCta: "Visa Calculator",
+        searchPlaceholder: "Search visa, e-Arrival, Phnom Penh, Angkor Wat...",
+        clear: "Clear",
+        sectionHeading: "Latest Field Reports",
+        countSuffix: "articles",
+        emptySearch: "No articles match your search.",
+        resetFilters: "Show all articles",
+        readMore: "Read full report",
+        copyLink: "Copy link",
+        copied: "Copied to clipboard!",
+        sidebarToolTag: "Free Interactive Tool",
+        sidebarToolTitle: "2026 Cambodia Visa & Entry Cost Calculator",
+        sidebarToolDesc: "Estimate official Tourist (T) & Ordinary (E) visa fees, free e-Arrival filing, 30-day extensions, and overstay penalties.",
+        sidebarToolBtn: "Open Calculator →",
+        quickFactsTitle: "2026 Cambodia Entry Key Facts",
+        quickFacts: [
+          "Tourist e-Visa (T): $30 all-in / Business e-Visa (E): $35 all-in (cut Jan 1, 2025)",
+          "e-Arrival Card (arrival.gov.kh): Mandatory within 7 days before arrival — Free ($0)",
+          "Since Oct 3, 2026: No physical passport stickers — digital v-Pass issued by email",
+          "Tourist (T) Extension: One 30-day extension (~$45 at Phnom Penh Immigration), 60-day max"
+        ],
+        toolBadge: "Updated for 2026 Rules",
+        toolTitle: "Cambodia Visa & Stay Cost Calculator",
+        toolSub: "Select your visa category and stay length to calculate official fees and entry requirements.",
+        backToMag: "← Back to Magazine",
+        lblVisaType: "Visa Type",
+        lblEntryMethod: "Application Method",
+        lblStayOption: "Planned Stay Duration",
+        lblTravelers: "Number of Travelers",
+        visaOptions: [
+          { value: "T", label: "Tourist Visa (Type T — Leisure / Short Trip)" },
+          { value: "E_EB", label: "Ordinary / Business Visa (Type E → EB Extension)" },
+          { value: "E_ER", label: "Retirement Visa (Type E → ER, Age 55+)" }
+        ],
+        entryOptions: [
+          { value: "evisa", label: "Official e-Visa (evisa.gov.kh · 3 business days)" },
+          { value: "voa", label: "Visa on Arrival (Airport / Border USD cash)" }
+        ],
+        stayOptions: [
+          { value: "30", label: "Up to 30 days (Single entry)" },
+          { value: "60", label: "31–60 days (Includes 1x 30-day T extension)" },
+          { value: "long", label: "3–12 months (Long-term E-Visa extension)" }
+        ],
+        overstayTitle: "Overstay Penalty Warning",
+        overstayDesc: "Overstaying costs $10/day, and stays beyond 30 days overstay also require a $30 exit visa. Extending legally (~$45) for a 45-day stay saves $105 compared to 15 days of overstay fines ($150).",
+        checklistTitle: "Pre-Flight Entry Checklist",
+        checklistItems: [
+          { id: "passport", text: "Passport valid for at least 6 months from entry date" },
+          { id: "earrival", text: "Submit free Cambodia e-Arrival at arrival.gov.kh within 7 days" },
+          { id: "vpass", text: "Save e-Visa approval PDF or email v-Pass confirmation" },
+          { id: "usd", text: "Carry crisp, undamaged USD bills if using Visa on Arrival" },
+          { id: "return", text: "Keep onward/return ticket & first-night hotel address ready" }
+        ],
+        resultHeader: "Estimated Official Total",
+        resultSubSuffix: "traveler(s) · USD",
+        breakdownLabels: {
+          entry: "Official Entry Visa Fee",
+          earrival: "Cambodia e-Arrival (arrival.gov.kh)",
+          ext: "Tourist 30-Day Extension (Phnom Penh Immigration)",
+          free: "$0 (Free)"
+        },
+        copyCalcBtn: "Copy Calculation Summary",
+        footerDesc: "Trilingual Cambodia living, visa, business, and travel webzine publishing in English, Korean, and Khmer—with automated AdSense-compliant language monetization routing.",
+        footerTrust: "Trust & Policy Pages (AdSense Ready)",
+        footerLang: "Language Monetization",
+        footerAdsNote: "Current /en/ route: Google AdSense Active",
+        legalLabels: { about: "About Us", contact: "Contact", privacy: "Privacy Policy" }
+      },
+      km: {
+        brandTitle: "មេគង្គ ប្រ៊ីហ្វ",
+        brandSub: "ទស្សនាវដ្តី ជីវិត ទិដ្ឋាការ និងធុរកិច្ចកម្ពុជា",
+        route: "/km/",
+        adStatus: "បិទ AdSense ស្វ័យប្រវត្តិ · ប្រើផ្សាយពាណិជ្ជកម្មក្នុងស្រុកផ្ទាល់ (Direct Sponsor)",
+        adActive: false,
+        nav: { all: "អត្ថបទទាំងអស់", visa: "ទិដ្ឋាការ", living: "ការរស់នៅ", business: "ធុរកិច្ច", travel: "ទេសចរណ៍", tools: "ឧបករណ៍ឥតគិតថ្លៃ" },
+        toolsCta: "គណនាទិដ្ឋាការ",
+        searchPlaceholder: "ស្វែងរក ទិដ្ឋាការ, e-Arrival, ភ្នំពេញ, អង្គរវត្ត...",
+        clear: "សម្អាត",
+        sectionHeading: "របាយការណ៍ថ្មីៗ",
+        countSuffix: "អត្ថបទ",
+        emptySearch: "មិនមានអត្ថបទត្រូវនឹងការស្វែងរកទេ។",
+        resetFilters: "បង្ហាញអត្ថបទទាំងអស់",
+        readMore: "អានអត្ថបទពេញ",
+        copyLink: "ចម្លងតំណ",
+        copied: "បានចម្លងរួចរាល់!",
+        sidebarToolTag: "ឧបករណ៍ឥតគិតថ្លៃ",
+        sidebarToolTitle: "ឧបករណ៍គណនាថ្លៃទិដ្ឋាការកម្ពុជា ២០២៦",
+        sidebarToolDesc: "គណនាថ្លៃទិដ្ឋាការទេសចរណ៍ (T) និងធុរកិច្ច (E) កាត e-Arrival ឥតគិតថ្លៃ និងការបន្តទិដ្ឋាការ។",
+        sidebarToolBtn: "បើកឧបករណ៍គណនា →",
+        quickFactsTitle: "ព័ត៌មានសំខាន់ៗឆ្នាំ ២០២៦",
+        quickFacts: [
+          "ទិដ្ឋាការទេសចរណ៍ e-Visa (T): $30 / ធុរកិច្ច (E): $35 (តម្លៃថ្មីចាប់ពី ២០២៥)",
+          "កាត e-Arrival (arrival.gov.kh): ត្រូវបំពេញមុនមកដល់ ៧ថ្ងៃ · ឥតគិតថ្លៃ ($0)",
+          "ចាប់ពីថ្ងៃទី ៣ តុលា ២០២៦៖ ឈប់បិទស្ទីគ័រលើលិខិតឆ្លងដែន → ប្រើ v-Pass តាមអ៊ីមែល",
+          "បន្តទិដ្ឋាការទេសចរណ៍ (T): បន្តបាន ១ដង (៣០ថ្ងៃទៀត ប្រហែល $45)"
+        ],
+        toolBadge: "ធ្វើបច្ចុប្បន្នភាពឆ្នាំ ២០២៦",
+        toolTitle: "ឧបករណ៍គណនាថ្លៃទិដ្ឋាការ និងការស្នាក់នៅកម្ពុជា",
+        toolSub: "ជ្រើសរើសប្រភេទទិដ្ឋាការ និងរយៈពេលស្នាក់នៅ ដើម្បីមើលថ្លៃផ្លូវការ និងឯកសារចាំបាច់។",
+        backToMag: "← ត្រឡប់ទៅទស្សនាវដ្តី",
+        lblVisaType: "ប្រភេទទិដ្ឋាការ",
+        lblEntryMethod: "វិធីសាស្ត្រស្នើសុំ",
+        lblStayOption: "រយៈពេលស្នាក់នៅ",
+        lblTravelers: "ចំនួនអ្នកដំណើរ",
+        visaOptions: [
+          { value: "T", label: "ទិដ្ឋាការទេសចរណ៍ (Type T)" },
+          { value: "E_EB", label: "ទិដ្ឋាការធម្មតា / ធុរកិច្ច (Type E → EB)" },
+          { value: "E_ER", label: "ទិដ្ឋាការចូលនិវត្តន៍ (Type E → ER, អាយុ ៥៥+)" }
+        ],
+        entryOptions: [
+          { value: "evisa", label: "e-Visa ផ្លូវការ (evisa.gov.kh · ៣ថ្ងៃធ្វើការ)" },
+          { value: "voa", label: "ទិដ្ឋាការពេលមកដល់ (បង់ជាសាច់ប្រាក់ USD)" }
+        ],
+        stayOptions: [
+          { value: "30", label: "រហូតដល់ ៣០ថ្ងៃ (ចូលម្តង)" },
+          { value: "60", label: "៣១–៦០ថ្ងៃ (រួមទាំងការបន្ត ៣០ថ្ងៃ)" },
+          { value: "long", label: "៣–១២ខែ (បន្តទិដ្ឋាការប្រភេទ E)" }
+        ],
+        overstayTitle: "ការព្រមានអំពីការស្នាក់នៅហួសកំណត់",
+        overstayDesc: "ការស្នាក់នៅហួសកំណត់ត្រូវពិន័យ $10 ក្នុងមួយថ្ងៃ ហើយលើសពី ៣០ថ្ងៃត្រូវការទិដ្ឋាការចេញ $30 បន្ថែម។ ការបន្តទិដ្ឋាការស្របច្បាប់ (ប្រហែល $45) សន្សំសំចៃជាងការបង់ពិន័យច្រើន។",
+        checklistTitle: "បញ្ជីត្រួតពិនិត្យមុនពេលធ្វើដំណើរ",
+        checklistItems: [
+          { id: "passport", text: "លិខិតឆ្លងដែនមានសុពលភាពយ៉ាងតិច ៦ខែ" },
+          { id: "earrival", text: "បំពេញ e-Arrival ឥតគិតថ្លៃនៅ arrival.gov.kh មុន ៧ថ្ងៃ" },
+          { id: "vpass", text: "រក្សាទុកឯកសារ e-Visa ឬអ៊ីមែល v-Pass" },
+          { id: "usd", text: "ត្រៀមក្រដាសប្រាក់ USD ស្អាត (បើស្នើទិដ្ឋាការពេលមកដល់)" },
+          { id: "return", text: "ត្រៀមសំបុត្រយន្តហោះត្រឡប់ និងអាសយដ្ឋានសណ្ឋាគារ" }
+        ],
+        resultHeader: "តម្លៃផ្លូវការប៉ាន់ស្មានសរុប",
+        resultSubSuffix: "នាក់ · USD",
+        breakdownLabels: {
+          entry: "ថ្លៃទិដ្ឋាការចូលផ្លូវការ",
+          earrival: "កាត e-Arrival (arrival.gov.kh)",
+          ext: "ការបន្តទិដ្ឋាការទេសចរណ៍ ៣០ថ្ងៃ",
+          free: "$0 (ឥតគិតថ្លៃ)"
+        },
+        copyCalcBtn: "ចម្លងលទ្ធផលគណនា",
+        footerDesc: "ទស្សនាវដ្តីឌីជីថល ៣ភាសា (អង់គ្លេស កូរ៉េ ខ្មែរ) សម្រាប់ការរស់នៅ ទិដ្ឋាការ ធុរកិច្ច និងទេសចរណ៍នៅកម្ពុជា។ ទំព័រភាសាខ្មែរមិនដាក់កូដ AdSense ទេ ដើម្បីគោរពគោលការណ៍ Google។",
+        footerTrust: "ទំព័រព័ត៌មាន និងគោលការណ៍",
+        footerLang: "រចនាសម្ព័ន្ធរកចំណូលតាមភាសា",
+        footerAdsNote: "ផ្លូវ /km/ បច្ចុប្បន្ន៖ បិទ AdSense · ប្រើផ្សាយពាណិជ្ជកម្មក្នុងស្រុកផ្ទាល់",
+        legalLabels: { about: "អំពីយើង (About)", contact: "ទំនាក់ទំនង (Contact)", privacy: "គោលការណ៍ឯកជនភាព (Privacy)" }
+      }
+    };
+
+    let ARTICLES = [
+      {
+        id: "visa-2026-guide",
+        category: "visa",
+        featured: true,
+        date: "2026-12-28",
+        readTime: "5 min",
+        image: IMAGES.hero,
+        ko: {
+          title: "2026 캄보디아 비자·e-Arrival 완전 정리: $30 e-Visa와 실물 스티커 폐지 핵심",
+          summary: "2025년 수수료 인하(관광 $30·비즈니스 $35)와 2026년 10월 전자 v-Pass 전환 이후, 프놈펜·시엠립 입국 시 꼭 챙겨야 할 공식 절차를 정리했습니다.",
+          tags: ["비자", "e-Arrival", "v-Pass"],
+          body: [
+            "2025년 1월 1일부터 캄보디아 공식 e-Visa 수수료가 인하되어 관광 비자(Type T)는 총 $30, 일반·비즈니스 비자(Type E)는 총 $35로 통일되었습니다. 기존에 별도로 붙던 $6~$7 처리 수수료가 빠지면서 도착비자와 동일한 금액으로 온라인 사전 발급이 가능합니다.",
+            "또한 2026년 10월 3일부터는 여권에 실물 비자 스티커를 붙이지 않고 모든 승인 비자가 전자 방식(이메일 v-Pass)으로 발급됩니다. 입국 심사대에서는 여권과 함께 이메일로 받은 v-Pass와 e-Arrival QR 코드를 제시하면 됩니다.",
+            "가장 많이 놓치는 부분은 Cambodia e-Arrival 카드(arrival.gov.kh)입니다. 비자를 이미 발급받은 여행자라도 입국 7일 이내에 반드시 온라인으로 제출해야 하며, 공식 사이트는 100% 무료($0)이므로 대행 유료 사이트에 주의해야 합니다."
+          ]
+        },
+        en: {
+          title: "Cambodia Visa & e-Arrival 2026: $30 All-In e-Visa and the End of Passport Stickers",
+          summary: "Everything travelers and expats need to know after Cambodia cut e-Visa fees ($30 Tourist / $35 Ordinary) and transitioned fully to digital v-Pass issuance in October 2026.",
+          tags: ["Visa", "e-Arrival", "v-Pass"],
+          body: [
+            "Following Cambodia's January 1, 2025 fee reduction, the official Tourist e-Visa (Type T) costs $30 all-in and the Business/Ordinary e-Visa (Type E) costs $35 all-in via evisa.gov.kh—valid for 3 months from issue for a single 30-day stay, processed within 3 business days.",
+            "As of October 3, 2026, Cambodia stopped placing physical visa stickers inside passports. Approved visas are issued electronically, and arriving visitors receive a digital v-Pass via email instead of traditional ink stamps.",
+            "All incoming travelers—including existing visa holders—must also submit the free Cambodia e-Arrival card at arrival.gov.kh within 7 days before arrival. It replaces paper immigration, customs, and health forms at zero cost."
+          ]
+        },
+        km: {
+          title: "មគ្គុទ្ទេសក៍ទិដ្ឋាការកម្ពុជា និង e-Arrival ឆ្នាំ ២០២៦៖ តម្លៃថ្មី $30 និងប្រព័ន្ធ v-Pass",
+          summary: "សង្ខេបការផ្លាស់ប្តូរសំខាន់ៗសម្រាប់អ្នកដំណើរ និងជនបរទេស រួមមានតម្លៃ e-Visa ថ្មី ($30 / $35) កាត e-Arrival ឥតគិតថ្លៃ និងការឈប់ប្រើស្ទីគ័រលើលិខិតឆ្លងដែន។",
+          tags: ["ទិដ្ឋាការ", "e-Arrival", "v-Pass"],
+          body: [
+            "ចាប់ពីថ្ងៃទី ១ មករា ២០២៥ តម្លៃ e-Visa ផ្លូវការនៅ evisa.gov.kh ត្រូវបានបញ្ចុះមកត្រឹម $30 សម្រាប់ទិដ្ឋាការទេសចរណ៍ (Type T) និង $35 សម្រាប់ទិដ្ឋាការធម្មតា/ធុរកិច្ច (Type E) ដោយមានរយៈពេលដំណើរការប្រហែល ៣ថ្ងៃធ្វើការ។",
+            "ចាប់ពីថ្ងៃទី ៣ តុលា ២០២៦ កម្ពុជាបានបញ្ឈប់ការបិទស្ទីគ័រទិដ្ឋាការលើលិខិតឆ្លងដែន ហើយជំនួសដោយប្រព័ន្ធអេឡិចត្រូនិក v-Pass ដែលផ្ញើតាមអ៊ីមែល។",
+            "អ្នកដំណើរទាំងអស់ត្រូវបំពេញកាត Cambodia e-Arrival នៅលើគេហទំព័រផ្លូវការ arrival.gov.kh ក្នុងរយៈពេល ៧ថ្ងៃមុនមកដល់ ដោយឥតគិតថ្លៃ ($0)។"
+          ]
+        }
+      },
+      {
+        id: "eb-er-extension-guide",
+        category: "business",
+        featured: false,
+        date: "2026-12-22",
+        readTime: "6 min",
+        image: IMAGES.cafe,
+        ko: {
+          title: "프놈펜 장기 체류·비즈니스 비자(EB·ER·EG) 연장 구조와 워크퍼밋 주의점",
+          summary: "일반 비자(E)로 입국한 뒤 6개월·1년 복수 입국(EB) 또는 55세 이상 은퇴 비자(ER)로 전환할 때 반드시 구분해야 할 요건을 정리했습니다.",
+          tags: ["EB비자", "비즈니스", "장기체류"],
+          body: [
+            "캄보디아에서 30일 이상 거주하거나 비즈니스·프리랜서 활동을 계획한다면 입국 시 반드시 관광 비자(T)가 아닌 일반 비자(Type E, $35)로 입국해야 합니다. 관광 비자는 현지에서 장기 비자로 전환할 수 없고 30일 1회 연장(최대 60일)만 가능합니다.",
+            "Type E로 입국한 뒤에는 목적에 따라 EB(비즈니스/취업: 1·3·6·12개월, 6·12개월은 복수 입국 허용), ER(은퇴: 만 55세 이상·연금/자산 증빙 시 1년 단위 연장), EG(구직: 최대 6개월 1회 연장) 중 선택해 연장합니다.",
+            "특히 EB 비자는 현지 기업 고용계약서나 초청장이 필요하며, EB 비자 자체만으로는 합법적 근로 권리를 부여하지 않으므로 실제 취업·사업 시 별도 워크퍼밋 규정을 반드시 함께 확인해야 합니다."
+          ]
+        },
+        en: {
+          title: "Long-Term Stay in Phnom Penh: Navigating EB Business, ER Retirement & EG Extensions",
+          summary: "Why entering on an Ordinary (Type E) visa matters for expats, founders, and retirees—and how 6- and 12-month multiple-entry extensions work.",
+          tags: ["EB Visa", "Business", "Expats"],
+          body: [
+            "Anyone planning to live, work, or start a business in Cambodia should enter on an Ordinary Visa (Type E, $35) rather than a Tourist Visa (Type T). Tourist visas cannot be converted to long-term extensions in-country.",
+            "Inside Cambodia, Type E holders can extend into EB (Business/Work: 1, 3, 6, or 12 months—with 6- and 12-month visas granting multiple entry), ER (Retirement: age 55+ with pension or savings proof, up to 1 year per extension), or EG (Job-seeker: renewable once up to 6 months).",
+            "Note that an EB extension requires an employment contract or company invitation letter, and holding an EB visa alone does not replace separate Cambodian work permit obligations."
+          ]
+        },
+        km: {
+          title: "ការស្នាក់នៅរយៈពេលវែងនៅភ្នំពេញ៖ ភាពខុសគ្នារវាងទិដ្ឋាការ EB, ER និង EG",
+          summary: "ព័ត៌មានសំខាន់សម្រាប់អ្នកវិនិយោគ និងជនបរទេសដែលចង់បន្តទិដ្ឋាការប្រភេទ E ទៅជា ៦ខែ ឬ ១២ខែ ចេញចូលច្រើនដង។",
+          tags: ["ទិដ្ឋាការ EB", "ធុរកិច្ច", "ការស្នាក់នៅ"],
+          body: [
+            "សម្រាប់អ្នកដែលមានគម្រោងធ្វើការ ឬវិនិយោគនៅកម្ពុជាលើសពី ៣០ថ្ងៃ ត្រូវចូលមកដោយប្រើទិដ្ឋាការធម្មតា (Type E, $35) ព្រោះទិដ្ឋាការទេសចរណ៍ (T) មិនអាចប្តូរទៅជាទិដ្ឋាការរយៈពេលវែងបានទេ។",
+            "ទិដ្ឋាការ EB អាចបន្តបាន ១ខែ ៣ខែ ៦ខែ ឬ ១២ខែ (៦ខែ និង ១២ខែ អាចចេញចូលបានច្រើនដង) ដោយត្រូវការកិច្ចសន្យាការងារ ឬលិខិតអញ្ជើញពីក្រុមហ៊ុន។",
+            "សម្រាប់អ្នកចូលនិវត្តន៍អាយុចាប់ពី ៥៥ឆ្នាំឡើងទៅ អាចស្នើបន្តទិដ្ឋាការ ER រហូតដល់ ១ឆ្នាំម្តង ដោយបង្ហាញភស្តុតាងប្រាក់សោធន ឬប្រាក់សន្សំ។"
+          ]
+        }
+      },
+      {
+        id: "angkor-siem-reap-entry",
+        category: "travel",
+        featured: false,
+        date: "2026-12-18",
+        readTime: "4 min",
+        image: IMAGES.angkor,
+        ko: {
+          title: "시엠립·앙코르와트 여행 전 체크리스트: 단수 입국 주의와 주변국 연계 동선",
+          summary: "태국·베트남과 묶어 여행할 때 단수 e-Visa 규정 때문에 발생하는 재입국 실수를 막는 실전 동선 설계 팁.",
+          tags: ["시엠립", "앙코르와트", "여행팁"],
+          body: [
+            "캄보디아 관광 e-Visa(Type T)와 일반 e-Visa(Type E)는 모두 기본 단수 입국(Single Entry)입니다. 시엠립 앙코르와트 일정 중간에 태국이나 베트남으로 잠시 나갔다 돌아오면 기존 비자는 즉시 효력이 끝나 새 비자를 다시 발급받아야 합니다.",
+            "발급일로부터 3개월 이내에 입국해야 하며, 입국 후 체류 기간은 30일입니다. e-Visa 공식 심사 기간은 영업일 기준 3일이므로 주말과 공휴일을 고려해 출발 최소 1~2주 전 신청하는 것이 안전합니다.",
+            "여행 기간이 31~60일 사이로 늘어난다면 만료 전 프놈펜 이민국에서 1회 30일 연장(약 $45)을 진행하는 것이 일일 $10 초과체류 벌금을 피하는 가장 확실한 방법입니다."
+          ]
+        },
+        en: {
+          title: "Siem Reap & Angkor Wat Planning: Avoiding Single-Entry Visa Traps on Regional Trips",
+          summary: "How to sequence Cambodia with Thailand or Vietnam without paying twice for single-entry visas, plus pre-flight timing tips.",
+          tags: ["Siem Reap", "Angkor Wat", "Travel"],
+          body: [
+            "Both the Cambodia Tourist e-Visa (Type T) and Ordinary e-Visa (Type E) are strictly single-entry. If you cross into Thailand or Vietnam mid-trip and return to Cambodia, you will need a brand-new visa.",
+            "Each e-Visa is valid for 3 months from the date of issue and grants a 30-day stay. Although official processing takes 3 business days, applying 1–2 weeks before departure avoids weekend and public holiday delays.",
+            "If your itinerary extends past 30 days, file a single 30-day extension (~$45 at the Immigration Department in Phnom Penh) before expiry rather than risking $10/day overstay penalties."
+          ]
+        },
+        km: {
+          title: "ការរៀបចំដំណើរកម្សាន្តសៀមរាប-អង្គរវត្ត៖ ចំណុចគួរដឹងអំពីទិដ្ឋាការចូលម្តង",
+          summary: "វិធីរៀបចំផ្លូវដំណើរឆ្លងប្រទេសជិតខាង ដើម្បីកុំឱ្យខាតថ្លៃទិដ្ឋាការពីរដង និងការរៀបចំឯកសារមុនពេលហោះហើរ។",
+          tags: ["សៀមរាប", "អង្គរវត្ត", "ទេសចរណ៍"],
+          body: [
+            "ទិដ្ឋាការ e-Visa ទេសចរណ៍ (Type T) និងធម្មតា (Type E) អនុញ្ញាតឱ្យចូលបានតែម្តងគត់ (Single Entry)។ ប្រសិនបើអ្នកដំណើរចេញទៅប្រទេសជិតខាងហើយត្រឡប់មកវិញ ត្រូវស្នើទិដ្ឋាការថ្មី។",
+            "ទិដ្ឋាការមានសុពលភាព ៣ខែចាប់ពីថ្ងៃចេញ និងអាចស្នាក់នៅបាន ៣០ថ្ងៃ។ គួរស្នើសុំយ៉ាងតិច ១ ទៅ ២សប្តាហ៍មុនថ្ងៃធ្វើដំណើរ ដើម្បីជៀសវាងការយឺតយ៉ាវថ្ងៃឈប់សម្រាក។",
+            "កុំភ្លេចបំពេញកាត e-Arrival ឥតគិតថ្លៃនៅ arrival.gov.kh ក្នុងរយៈពេល ៧ថ្ងៃមុនពេលមកដល់អាកាសយានដ្ឋាន។"
+          ]
+        }
+      },
+      {
+        id: "phnom-penh-living-basics",
+        category: "living",
+        featured: false,
+        date: "2026-12-12",
+        readTime: "5 min",
+        image: IMAGES.hero,
+        ko: {
+          title: "프놈펜 첫 정착 가이드: 달러·리엘 이중 통화 구조와 현금 결제 실전 팁",
+          summary: "공항 도착비자 지폐 상태 기준부터 프놈펜 일상에서 USD와 KHR(리엘)을 스마트하게 쓰는 방법까지 핵심만 정리했습니다.",
+          tags: ["프놈펜", "생활팁", "환전"],
+          body: [
+            "캄보디아는 미국 달러(USD)와 자국 화폐 리엘(KHR)이 함께 통용되는 독특한 경제 구조를 갖고 있습니다. 공항 도착비자(관광 $30, 일반 $35)를 현금으로 결제할 때는 찢어지거나 낙서·심하게 접힌 달러 지폐가 거절될 수 있으므로 반드시 깨끗한 신권 위주로 준비해야 합니다.",
+            "일상생활에서는 고액 결제에 USD, 소액 거스름돈이나 로컬 상점 결제에 KHR이 자연스럽게 섞여 쓰이므로 소액 리엘과 카드를 함께 챙기는 것이 편리합니다.",
+            "장기 체류를 준비한다면 입국 직후 숙소 주소 증빙과 여권 사본을 깔끔히 디지털 보관해 두면 비자 연장 및 현지 계좌·통신 개통 절차가 훨씬 빨라집니다."
+          ]
+        },
+        en: {
+          title: "Settling Into Phnom Penh: Dual USD/KHR Currency Tips & First-Week Essentials",
+          summary: "Why crisp USD banknotes matter at immigration counters and how newcomers navigate everyday payments across Phnom Penh.",
+          tags: ["Phnom Penh", "Living", "Currency"],
+          body: [
+            "Cambodia operates a dual-currency economy using both US Dollars (USD) and Cambodian Riel (KHR). If you pay for a Visa on Arrival ($30 Tourist / $35 Ordinary) in cash, immigration officers can reject torn, inked, or heavily worn USD bills—always bring crisp notes.",
+            "For day-to-day living in Phnom Penh, carrying a mix of card payment options, clean USD bills, and small KHR notes makes markets, cafes, and transport effortless.",
+            "New arrivals planning to stay longer should keep digital copies of their passport bio page, v-Pass email, and first residence address ready for extensions and local registrations."
+          ]
+        },
+        km: {
+          title: "មូលដ្ឋានគ្រឹះសម្រាប់ការរស់នៅភ្នំពេញ៖ ការប្រើប្រាស់ប្រាក់ដុល្លារ និងប្រាក់រៀល",
+          summary: "គន្លឹះសំខាន់ៗអំពីការត្រៀមក្រដាសប្រាក់ USD ស្អាតនៅព្រលានយន្តហោះ និងការចំណាយប្រចាំថ្ងៃនៅភ្នំពេញ។",
+          tags: ["ភ្នំពេញ", "ការរស់នៅ", "ហិរញ្ញវត្ថុ"],
+          body: [
+            "កម្ពុជាប្រើប្រាស់ទាំងប្រាក់ដុល្លារអាមេរិក (USD) និងប្រាក់រៀល (KHR) ក្នុងជីវភាពប្រចាំថ្ងៃ។ ប្រសិនបើបង់ថ្លៃទិដ្ឋាការពេលមកដល់ ($30 ឬ $35) ជាសាច់ប្រាក់ សូមត្រៀមក្រដាសប្រាក់ USD ដែលស្អាត គ្មានរហែក ឬស្នាមប៊ិច។",
+            "សម្រាប់ការចំណាយប្រចាំថ្ងៃនៅភ្នំពេញ ការមានទាំងកាតធនាគារ ប្រាក់ដុល្លារ និងប្រាក់រៀលខ្លះៗ ជួយឱ្យការទូទាត់នៅហាងកាហ្វេ និងផ្សារកាន់តែងាយស្រួល។",
+            "អ្នករស់នៅថ្មីគួររក្សាទុកច្បាប់ចម្លងឌីជីថលនៃលិខិតឆ្លងដែន អ៊ីមែល v-Pass និងអាសយដ្ឋានស្នាក់នៅ ដើម្បីងាយស្រួលពេលបន្តទិដ្ឋាការ។"
+          ]
+        }
+      }
+    ];
+
+    const LEGAL = {
+      about: {
+        ko: {
+          title: "매체 소개 (About Mekong Brief)",
+          paragraphs: [
+            "메콩 브리프(Mekong Brief)는 캄보디아와 동남아시아의 비자, 정착, 비즈니스, 여행 정보를 공식 출처 기반으로 검증해 영어·한국어·캄보디아어 3개 국어로 발행하는 독립 디지털 웹진입니다.",
+            "단순 요약이 아닌 실전 비용 계산기, 입국 체크리스트, 최신 규정 변경 이력을 제공해 여행자와 현지 거주자 모두가 신뢰할 수 있는 가이드를 목표로 합니다."
+          ]
+        },
+        en: {
+          title: "About Mekong Brief",
+          paragraphs: [
+            "Mekong Brief is an independent trilingual digital publication (English, Korean, and Khmer) covering Cambodia living, visa regulations, business setup, and regional travel.",
+            "We pair verified policy guides with free interactive tools—such as our Cambodia Visa & Entry Cost Calculator—so readers can plan accurately."
+          ]
+        },
+        km: {
+          title: "អំពី មេគង្គ ប្រ៊ីហ្វ (About Us)",
+          paragraphs: [
+            "មេគង្គ ប្រ៊ីហ្វ គឺជាទស្សនាវដ្តីឌីជីថលឯករាជ្យ ៣ភាសា (អង់គ្លេស កូរ៉េ និងខ្មែរ) ដែលផ្តោតលើព័ត៌មានទិដ្ឋាការ ការរស់នៅ ធុរកិច្ច និងទេសចរណ៍នៅកម្ពុជា។",
+            "យើងផ្តល់ជូនទាំងអត្ថបទដែលបានផ្ទៀងផ្ទាត់ និងឧបករណ៍គណនាឥតគិតថ្លៃ ដើម្បីជួយអ្នកអានរៀបចំផែនការបានច្បាស់លាស់។"
+          ]
+        }
+      },
+      contact: {
+        ko: {
+          title: "문의 및 제휴 (Contact)",
+          paragraphs: [
+            "기사 정정 요청, 현지 브랜드 스폰서십(캄보디아어 섹션 직접 배너 광고), 콘텐츠 제휴 문의는 편집팀 이메일로 연락해 주세요.",
+            "편집·광고 문의: editor@mekongbrief.example (실제 도메인 연결 시 본인 이메일로 교체)"
+          ]
+        },
+        en: {
+          title: "Contact & Partnerships",
+          paragraphs: [
+            "For editorial corrections, affiliate partnerships, or direct local sponsorships on our Khmer (/km/) edition, reach our editorial desk.",
+            "Editorial & Sponsor Desk: editor@mekongbrief.example (replace with your verified domain email upon deployment)."
+          ]
+        },
+        km: {
+          title: "ទំនាក់ទំនង និងការផ្សាយពាណិជ្ជកម្ម (Contact)",
+          paragraphs: [
+            "សម្រាប់ការកែតម្រូវអត្ថបទ ឬការផ្សាយពាណិជ្ជកម្មផ្ទាល់ (Direct Sponsor) នៅលើទំព័រភាសាខ្មែរ (/km/) សូមទាក់ទងក្រុមការងាររបស់យើង។",
+            "អ៊ីមែល៖ editor@mekongbrief.example"
+          ]
+        }
+      },
+      privacy: {
+        ko: {
+          title: "개인정보처리방침 (Privacy Policy · 애드센스 필수)",
+          paragraphs: [
+            "메콩 브리프는 방문자의 개인정보를 중요하게 보호합니다. 영어(/en/) 및 한국어(/ko/) 페이지에서는 Google AdSense를 포함한 제3자 광고 제공업체가 쿠키를 사용해 이전 방문 기록을 바탕으로 맞춤형 광고를 게재할 수 있습니다.",
+            "사용자는 Google 광고 설정에서 맞춤형 광고를 언제든 해제할 수 있습니다. 캄보디아어(/km/) 페이지는 Google Publisher Policies를 준수하여 Google AdSense 광고 코드를 로드하지 않습니다.",
+            "본 사이트의 비자 계산기 및 체크리스트 입력값은 서버로 전송되지 않으며 사용자 브라우저 내에서만 처리됩니다."
+          ]
+        },
+        en: {
+          title: "Privacy Policy (Google AdSense Compliant)",
+          paragraphs: [
+            "Mekong Brief respects your privacy. On our supported-language routes (/en/ and /ko/), third-party vendors, including Google AdSense, use cookies to serve ads based on prior visits to this website or other websites.",
+            "Users may opt out of personalized advertising via Google Ads Settings. In strict compliance with Google Publisher Policies, no Google AdSense code is loaded on Khmer (/km/) pages.",
+            "All inputs in our interactive Visa Calculator and Checklist run locally in your browser and are never transmitted to external servers."
+          ]
+        },
+        km: {
+          title: "គោលការណ៍ឯកជនភាព (Privacy Policy)",
+          paragraphs: [
+            "មេគង្គ ប្រ៊ីហ្វ គោរពភាពឯកជនរបស់អ្នកអាន។ ទំព័រភាសាអង់គ្លេស (/en/) និងកូរ៉េ (/ko/) អាចប្រើប្រាស់ cookies របស់ Google AdSense ប៉ុន្តែទំព័រភាសាខ្មែរ (/km/) មិនមានផ្ទុកកូដ Google AdSense ឡើយ ដើម្បីគោរពគោលការណ៍ផ្លូវការ។",
+            "ទិន្នន័យដែលអ្នកបញ្ចូលក្នុងឧបករណ៍គណនាទិដ្ឋាការ ត្រូវបានដំណើរការនៅក្នុងកម្មវិធីរុករករបស់អ្នកប៉ុណ្ណោះ ហើយមិនត្រូវបានផ្ញើទៅម៉ាស៊ីនមេខាងក្រៅទេ។"
+          ]
+        }
+      }
+    };
+
+    const state = {
+      lang: "ko",
+      view: "magazine",
+      category: "all",
+      search: "",
+      activeArticleId: null,
+      activeLegal: null,
+      calc: {
+        visaType: "T",
+        entryMethod: "evisa",
+        stayOption: "30",
+        travelers: 1
+      },
+      checklist: {
+        passport: false,
+        earrival: false,
+        vpass: false,
+        usd: false,
+        return: false
+      }
+    };
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add("hidden"), 2200);
+    }
+
+    function copyText(text) {
+      const t = UI[state.lang];
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(t.copied)).catch(() => fallbackCopy(text, t.copied));
+      } else {
+        fallbackCopy(text, t.copied);
+      }
+    }
+
+    function fallbackCopy(text, toastMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+      showToast(toastMsg);
+    }
+
+    function renderAdSlot(slotType) {
+      const isKm = state.lang === "km";
+      if (!isKm) {
+        const label = state.lang === "ko"
+          ? "Google AdSense 반응형 광고 영역 (EN/KO 자동 활성화)"
+          : "Google AdSense Responsive Display Slot (Active on /en/ & /ko/)";
+        const sub = state.lang === "ko"
+          ? "승인 후 data-ad-client=\"ca-pub-XXXX\" 1줄만 연결하면 즉시 노출"
+          : "Connect your ca-pub-XXXX ID after approval to serve live ads";
+        const pad = slotType === "top" ? "py-4 px-5" : "py-8 px-4";
+        return `
+          <div class="ad-slot-adsense rounded-lg ${pad} text-center">
+            <div class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-slate-500 mb-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> AdSense Slot
+            </div>
+            <div class="text-xs font-semibold text-slate-700">${label}</div>
+            <div class="text-[11px] text-slate-500 mt-0.5">${sub}</div>
+          </div>
+        `;
+      } else {
+        const title = slotType === "top"
+          ? "ផ្សាយពាណិជ្ជកម្មក្នុងស្រុកផ្ទាល់ (Cambodia Local Sponsor Banner)"
+          : "កន្លែងសម្រាប់ដៃគូក្នុងស្រុក (Direct Local Partner)";
+        const desc = "ទំព័រ /km/ បិទកូដ AdSense ដោយស្វ័យប្រវត្តិ · ទាក់ទងផ្សព្វផ្សាយម៉ាកយីហោ ធនាគារ អចលនទ្រព្យ ឬសេវាកម្មនៅភ្នំពេញ";
+        return `
+          <div class="ad-slot-sponsor rounded-lg p-4 sm:p-5 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <div class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-amber-300 mb-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-300"></span> Direct Local Sponsor · No AdSense Code
+              </div>
+              <div class="text-sm font-bold">${title}</div>
+              <div class="text-xs text-teal-100 mt-0.5">${desc}</div>
+            </div>
+            <button type="button" data-legal="contact" class="sponsor-contact-btn shrink-0 px-3.5 py-2 rounded-md bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold transition">
+              ទំនាក់ទំនងផ្សព្វផ្សាយ →
+            </button>
+          </div>
+        `;
+      }
+    }
+
+    function renderCalculator() {
+      const t = UI[state.lang];
+      const visaSelect = document.getElementById("calc-visa-type");
+      const entrySelect = document.getElementById("calc-entry-method");
+      const staySelect = document.getElementById("calc-stay-option");
+
+      visaSelect.innerHTML = t.visaOptions.map(o => `<option value="${o.value}" ${state.calc.visaType === o.value ? "selected" : ""}>${o.label}</option>`).join("");
+      entrySelect.innerHTML = t.entryOptions.map(o => `<option value="${o.value}" ${state.calc.entryMethod === o.value ? "selected" : ""}>${o.label}</option>`).join("");
+      staySelect.innerHTML = t.stayOptions.map(o => `<option value="${o.value}" ${state.calc.stayOption === o.value ? "selected" : ""}>${o.label}</option>`).join("");
+
+      document.getElementById("calc-travelers").value = state.calc.travelers;
+      document.getElementById("calc-travelers-val").textContent = String(state.calc.travelers);
+
+      const { visaType, stayOption, travelers } = state.calc;
+      const baseFee = visaType === "T" ? 30 : 35;
+      const hasTouristExt = visaType === "T" && stayOption === "60";
+      const extFee = hasTouristExt ? 45 : 0;
+      const perPerson = baseFee + extFee;
+      const total = perPerson * travelers;
+
+      document.getElementById("result-total-usd").textContent = `$${total}`;
+      document.getElementById("result-total-sub").textContent = `${travelers} ${t.resultSubSuffix}`;
+
+      let breakdownHtml = `
+        <div class="flex justify-between gap-2">
+          <dt class="text-slate-600">${t.breakdownLabels.entry} ($${baseFee} × ${travelers})</dt>
+          <dd class="font-bold text-slate-900">$${baseFee * travelers}</dd>
+        </div>
+        <div class="flex justify-between gap-2">
+          <dt class="text-slate-600">${t.breakdownLabels.earrival}</dt>
+          <dd class="font-bold text-emerald-700">${t.breakdownLabels.free}</dd>
+        </div>
+      `;
+      if (hasTouristExt) {
+        breakdownHtml += `
+          <div class="flex justify-between gap-2">
+            <dt class="text-slate-600">${t.breakdownLabels.ext} (~$45 × ${travelers})</dt>
+            <dd class="font-bold text-slate-900">~$${extFee * travelers}</dd>
+          </div>
+        `;
+      }
+      document.getElementById("result-breakdown").innerHTML = breakdownHtml;
+
+      let ruleNote = "";
+      if (visaType === "T" && stayOption === "long") {
+        ruleNote = state.lang === "ko"
+          ? "주의: 관광 비자(T)는 30일 1회 연장(최대 60일)까지만 가능합니다. 3~12개월 장기 체류라면 일반 비자(Type E, $35)로 입국 후 EB/ER 연장을 선택하세요."
+          : state.lang === "en"
+          ? "Note: Tourist Visas (T) can only be extended once for 30 days (60-day maximum). For 3–12 month stays, enter on an Ordinary Visa (Type E, $35) and extend into EB or ER."
+          : "សម្គាល់៖ ទិដ្ឋាការទេសចរណ៍ (T) អាចបន្តបានតែ ១ដង (សរុបអតិបរមា ៦០ថ្ងៃ)។ សម្រាប់ ៣–១២ខែ សូមជ្រើសរើសទិដ្ឋាការធម្មតា (Type E, $35)។";
+      } else if (visaType === "E_EB") {
+        ruleNote = state.lang === "ko"
+          ? "EB(비즈니스/취업) 연장: 입국 후 1·3·6·12개월 연장 가능하며 6·12개월은 복수 입국을 지원합니다. 고용계약서 또는 초청장이 필요하며, 실제 근로 시 워크퍼밋은 별도입니다."
+          : state.lang === "en"
+          ? "EB Extension: Extendable for 1, 3, 6, or 12 months inside Cambodia (6m & 12m allow multiple entry). Requires an employment contract or invitation letter; separate work permit rules apply."
+          : "ការបន្ត EB៖ អាចបន្ត ១, ៣, ៦ ឬ ១២ខែ (៦ខែ និង ១២ខែ អាចចេញចូលច្រើនដង) ដោយត្រូវការកិច្ចសន្យាការងារ ឬលិខិតអញ្ជើញ។";
+      } else if (visaType === "E_ER") {
+        ruleNote = state.lang === "ko"
+          ? "ER(은퇴) 연장: 만 55세 이상 신청 가능하며 연금 또는 충분한 자금 증빙 시 1년 단위로 연장할 수 있습니다."
+          : state.lang === "en"
+          ? "ER Extension: Available to applicants aged 55+ with proof of pension or savings, extendable up to 1 year at a time."
+          : "ការបន្ត ER៖ សម្រាប់អ្នកមានអាយុ ៥៥ឆ្នាំឡើងទៅ ដោយមានភស្តុតាងប្រាក់សោធន ឬប្រាក់សន្សំ អាចបន្តបានរហូតដល់ ១ឆ្នាំម្តង។";
+      } else {
+        ruleNote = state.lang === "ko"
+          ? "2026년 10월 3일부터 여권 실물 스티커 대신 이메일 v-Pass가 발급됩니다. 입국 7일 전 arrival.gov.kh 무료 신고를 잊지 마세요."
+          : state.lang === "en"
+          ? "Since Oct 3, 2026, Cambodia issues electronic v-Passes by email instead of physical passport stickers. File your free e-Arrival at arrival.gov.kh within 7 days before arrival."
+          : "ចាប់ពីថ្ងៃទី ៣ តុលា ២០២៦ កម្ពុជាប្រើប្រាស់ v-Pass តាមអ៊ីមែលជំនួសស្ទីគ័រ។ កុំភ្លេចបំពេញ e-Arrival ឥតគិតថ្លៃនៅ arrival.gov.kh។";
+      }
+      document.getElementById("result-rule-note").textContent = ruleNote;
+    }
+
+    function renderChecklist() {
+      const t = UI[state.lang];
+      const container = document.getElementById("checklist-items");
+      let done = 0;
+      container.innerHTML = t.checklistItems.map(item => {
+        const checked = !!state.checklist[item.id];
+        if (checked) done++;
+        return `
+          <label class="flex items-start gap-3 p-2.5 rounded-lg border ${checked ? "border-teal-200 bg-teal-50/50" : "border-slate-200 hover:bg-slate-50"} cursor-pointer transition">
+            <input type="checkbox" data-check="${item.id}" ${checked ? "checked" : ""} class="mt-0.5 w-4 h-4 accent-[#0f4c5c] rounded" />
+            <span class="text-xs sm:text-sm ${checked ? "line-through text-slate-400" : "text-slate-700 font-medium"}">${item.text}</span>
+          </label>
+        `;
+      }).join("");
+
+      const total = t.checklistItems.length;
+      document.getElementById("checklist-progress-label").textContent = `${done}/${total}`;
+      document.getElementById("checklist-bar").style.width = `${Math.round((done / total) * 100)}%`;
+
+      container.querySelectorAll("input[data-check]").forEach(inp => {
+        inp.addEventListener("change", (e) => {
+          state.checklist[e.target.dataset.check] = e.target.checked;
+          renderChecklist();
+        });
+      });
+    }
+
+    function renderArticles() {
+      const t = UI[state.lang];
+      const heroArt = ARTICLES.find(a => a.featured) || ARTICLES[0];
+      const heroData = heroArt[state.lang];
+
+      const heroEl = document.getElementById("hero-container");
+      if (state.category === "all" && !state.search.trim()) {
+        heroEl.classList.remove("hidden");
+        heroEl.innerHTML = `
+          <article data-open-article="${heroArt.id}" class="editorial-card cursor-pointer rounded-xl overflow-hidden border border-slate-200 bg-white grid grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-7 bg-slate-100 overflow-hidden">
+              <img src="${heroArt.image}" alt="${heroData.title}" class="w-full h-56 sm:h-72 lg:h-full object-cover" />
+            </div>
+            <div class="lg:col-span-5 p-5 sm:p-7 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-2 mb-3">
+                  <span class="px-2.5 py-0.5 rounded bg-[#0f4c5c] text-white text-[11px] font-bold uppercase">${t.nav[heroArt.category]}</span>
+                  <span class="text-xs text-slate-500">${heroArt.date} · ${heroArt.readTime}</span>
+                </div>
+                <h1 class="text-xl sm:text-2xl font-extrabold text-slate-900 leading-snug mb-3">${heroData.title}</h1>
+                <p class="text-sm text-slate-600 leading-relaxed line-clamp-3">${heroData.summary}</p>
+              </div>
+              <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+                <div class="flex flex-wrap gap-1.5">
+                  ${heroData.tags.map(tag => `<span class="text-[11px] px-2 py-0.5 rounded bg-slate-100 text-slate-600">#${tag}</span>`).join("")}
+                </div>
+                <span class="text-xs font-bold text-[#0f4c5c] shrink-0">${t.readMore} →</span>
+              </div>
+            </div>
+          </article>
+        `;
+      } else {
+        heroEl.classList.add("hidden");
+      }
+
+      const q = state.search.trim().toLowerCase();
+      const filtered = ARTICLES.filter(a => {
+        if (state.category !== "all" && a.category !== state.category) return false;
+        if (!q) return true;
+        const d = a[state.lang];
+        return d.title.toLowerCase().includes(q) || d.summary.toLowerCase().includes(q) || d.tags.some(tg => tg.toLowerCase().includes(q));
+      });
+
+      document.getElementById("article-count-badge").textContent = `${filtered.length} ${t.countSuffix}`;
+      const grid = document.getElementById("articles-grid");
+      const empty = document.getElementById("empty-search-state");
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+      } else {
+        empty.classList.add("hidden");
+        grid.innerHTML = filtered.map(a => {
+          const d = a[state.lang];
+          return `
+            <article data-open-article="${a.id}" class="editorial-card cursor-pointer rounded-xl overflow-hidden border border-slate-200 bg-white flex flex-col">
+              <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
+                <img src="${a.image}" alt="${d.title}" class="w-full h-full object-cover" />
+              </div>
+              <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-2">
+                    <span class="text-[11px] font-bold text-[#0f4c5c] uppercase">${t.nav[a.category]}</span>
+                    <span class="text-[11px] text-slate-400">${a.date}</span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-slate-900 leading-snug mb-2 line-clamp-2">${d.title}</h3>
+                  <p class="text-xs text-slate-600 leading-relaxed line-clamp-3">${d.summary}</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px]">
+                  <span class="text-slate-400">${a.readTime}</span>
+                  <span class="font-bold text-[#0f4c5c]">${t.readMore} →</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      document.querySelectorAll("[data-open-article]").forEach(el => {
+        el.addEventListener("click", () => openArticle(el.dataset.openArticle));
+      });
+    }
+
+    function openArticle(id) {
+      const art = ARTICLES.find(a => a.id === id);
+      if (!art) return;
+      state.activeArticleId = id;
+      const t = UI[state.lang];
+      const d = art[state.lang];
+
+      document.getElementById("modal-category-badge").textContent = t.nav[art.category];
+      document.getElementById("modal-copy-btn").textContent = t.copyLink;
+      document.getElementById("article-modal-body").innerHTML = `
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 leading-snug">${d.title}</h2>
+        <div class="flex flex-wrap items-center gap-3 text-xs text-slate-500">
+          <span>${art.date}</span>
+          <span>·</span>
+          <span>${art.readTime}</span>
+          <span>·</span>
+          <span class="font-mono text-[#0f4c5c]">${t.route}${art.category}/${art.id}</span>
+        </div>
+        <img src="${art.image}" alt="${d.title}" class="w-full max-h-72 object-cover rounded-lg border border-slate-200" />
+        <div class="space-y-4 text-sm sm:text-[15px] text-slate-800 leading-relaxed">
+          ${d.body.map(p => `<p>${p}</p>`).join("")}
+        </div>
+        <div class="pt-3">${renderAdSlot("inline")}</div>
+      `;
+      document.getElementById("article-modal").classList.remove("hidden");
+      bindSponsorContactButtons();
+    }
+
+    function openLegal(type) {
+      const data = LEGAL[type]?.[state.lang];
+      if (!data) return;
+      state.activeLegal = type;
+      document.getElementById("legal-modal-title").textContent = data.title;
+      document.getElementById("legal-modal-body").innerHTML = data.paragraphs.map(p => `<p>${p}</p>`).join("");
+      document.getElementById("legal-modal").classList.remove("hidden");
+    }
+
+    function bindSponsorContactButtons() {
+      document.querySelectorAll(".sponsor-contact-btn").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          openLegal("contact");
+        });
+      });
+    }
+
+    function renderAll() {
+      const t = UI[state.lang];
+      document.documentElement.lang = state.lang;
+      document.body.classList.toggle("lang-km", state.lang === "km");
+
+      // Top bar
+      document.getElementById("route-badge").textContent = t.route;
+      const statusEl = document.getElementById("monetization-status");
+      statusEl.innerHTML = t.adActive
+        ? `<span class="w-2 h-2 rounded-full bg-emerald-400"></span><span class="text-emerald-300">${t.adStatus}</span>`
+        : `<span class="w-2 h-2 rounded-full bg-amber-400"></span><span class="text-amber-300">${t.adStatus}</span>`;
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        const active = btn.dataset.lang === state.lang;
+        btn.className = active
+          ? "lang-btn px-2.5 py-1 rounded text-[11px] font-bold bg-[#0f4c5c] text-white transition"
+          : "lang-btn px-2.5 py-1 rounded text-[11px] font-semibold text-slate-300 hover:text-white transition";
+      });
+
+      // Header
+      document.getElementById("brand-title").textContent = t.brandTitle;
+      document.getElementById("brand-sub").textContent = t.brandSub;
+      document.getElementById("open-tools-cta").textContent = t.toolsCta;
+      document.getElementById("search-input").placeholder = t.searchPlaceholder;
+      document.getElementById("clear-search-btn").textContent = t.clear;
+
+      document.querySelectorAll(".nav-link, .nav-link-mobile").forEach(btn => {
+        const key = btn.dataset.nav;
+        btn.textContent = t.nav[key];
+        const isActive = (key === "tools" && state.view === "tools") || (state.view === "magazine" && state.category === key);
+        if (btn.classList.contains("nav-link")) {
+          btn.className = isActive
+            ? "nav-link px-3 py-2 text-sm font-bold rounded-md bg-teal-50 text-[#0f4c5c] transition"
+            : "nav-link px-3 py-2 text-sm font-semibold rounded-md text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition";
+        } else {
+          btn.className = isActive
+            ? "nav-link-mobile px-3 py-1.5 text-xs font-bold rounded-md bg-[#0f4c5c] text-white"
+            : "nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md bg-slate-100 text-slate-700";
+        }
+      });
+
+      // Views
+      document.getElementById("view-magazine").classList.toggle("hidden", state.view !== "magazine");
+      document.getElementById("view-tools").classList.toggle("hidden", state.view !== "tools");
+
+      // Monetization slots
+      document.getElementById("top-ad-container").innerHTML = renderAdSlot("top");
+      document.getElementById("sidebar-ad-container").innerHTML = renderAdSlot("sidebar");
+      document.getElementById("tool-ad-container").innerHTML = renderAdSlot("sidebar");
+
+      // Section & Pills
+      document.getElementById("section-heading").textContent = t.sectionHeading;
+      document.getElementById("empty-search-text").textContent = t.emptySearch;
+      document.getElementById("reset-filters-btn").textContent = t.resetFilters;
+      document.querySelectorAll(".cat-pill").forEach(pill => {
+        const cat = pill.dataset.cat;
+        pill.textContent = t.nav[cat];
+        const active = state.category === cat;
+        pill.className = active
+          ? "cat-pill px-2.5 py-1 text-xs font-bold rounded-full bg-slate-900 text-white transition"
+          : "cat-pill px-2.5 py-1 text-xs font-semibold rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200 transition";
+      });
+
+      // Sidebar
+      document.getElementById("sidebar-tool-tag").textContent = t.sidebarToolTag;
+      document.getElementById("sidebar-tool-title").textContent = t.sidebarToolTitle;
+      document.getElementById("sidebar-tool-desc").textContent = t.sidebarToolDesc;
+      document.getElementById("sidebar-open-tool-btn").textContent = t.sidebarToolBtn;
+      document.getElementById("quick-facts-title").textContent = t.quickFactsTitle;
+      document.getElementById("quick-facts-list").innerHTML = t.quickFacts.map(f => `<li class="flex items-start gap-2"><span class="text-[#0f4c5c] font-bold">•</span><span>${f}</span></li>`).join("");
+
+      // Tools view labels
+      document.getElementById("tool-view-badge").textContent = t.toolBadge;
+      document.getElementById("tool-view-title").textContent = t.toolTitle;
+      document.getElementById("tool-view-sub").textContent = t.toolSub;
+      document.getElementById("back-to-magazine-btn").textContent = t.backToMag;
+      document.getElementById("lbl-visa-type").textContent = t.lblVisaType;
+      document.getElementById("lbl-entry-method").textContent = t.lblEntryMethod;
+      document.getElementById("lbl-stay-option").textContent = t.lblStayOption;
+      document.getElementById("lbl-travelers").textContent = t.lblTravelers;
+      document.getElementById("overstay-title").textContent = t.overstayTitle;
+      document.getElementById("overstay-desc").textContent = t.overstayDesc;
+      document.getElementById("checklist-title").textContent = t.checklistTitle;
+      document.getElementById("result-header").textContent = t.resultHeader;
+      document.getElementById("copy-calc-btn").textContent = t.copyCalcBtn;
+
+      // Footer
+      document.getElementById("footer-brand").textContent = t.brandTitle;
+      document.getElementById("footer-desc").textContent = t.footerDesc;
+      document.getElementById("footer-trust-heading").textContent = t.footerTrust;
+      document.getElementById("footer-lang-heading").textContent = t.footerLang;
+      document.getElementById("footer-ads-note").textContent = t.footerAdsNote;
+      document.querySelectorAll(".legal-btn").forEach(btn => {
+        btn.textContent = t.legalLabels[btn.dataset.legal];
+      });
+
+      renderArticles();
+      renderCalculator();
+      renderChecklist();
+      bindSponsorContactButtons();
+    }
+
+    // Event bindings
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.lang = btn.dataset.lang;
+        renderAll();
+        if (state.activeArticleId && !document.getElementById("article-modal").classList.contains("hidden")) {
+          openArticle(state.activeArticleId);
+        }
+        if (state.activeLegal && !document.getElementById("legal-modal").classList.contains("hidden")) {
+          openLegal(state.activeLegal);
+        }
+      });
+    });
+
+    document.querySelectorAll(".nav-link, .nav-link-mobile").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.nav;
+        if (target === "tools") {
+          state.view = "tools";
+        } else {
+          state.view = "magazine";
+          state.category = target;
+        }
+        document.getElementById("mobile-nav").classList.add("hidden");
+        renderAll();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    document.querySelectorAll(".cat-pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        state.category = pill.dataset.cat;
+        renderAll();
+      });
+    });
+
+    document.getElementById("brand-home-btn").addEventListener("click", () => {
+      state.view = "magazine";
+      state.category = "all";
+      state.search = "";
+      document.getElementById("search-input").value = "";
+      renderAll();
+    });
+
+    document.getElementById("open-tools-cta").addEventListener("click", () => {
+      state.view = "tools";
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("sidebar-open-tool-btn").addEventListener("click", () => {
+      state.view = "tools";
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("back-to-magazine-btn").addEventListener("click", () => {
+      state.view = "magazine";
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-nav").classList.toggle("hidden");
+    });
+
+    document.getElementById("toggle-search-btn").addEventListener("click", () => {
+      const panel = document.getElementById("search-panel");
+      panel.classList.toggle("hidden");
+      if (!panel.classList.contains("hidden")) {
+        document.getElementById("search-input").focus();
+      }
+    });
+
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      state.view = "magazine";
+      state.search = e.target.value;
+      renderAll();
+    });
+
+    document.getElementById("clear-search-btn").addEventListener("click", () => {
+      state.search = "";
+      document.getElementById("search-input").value = "";
+      renderAll();
+    });
+
+    document.getElementById("reset-filters-btn").addEventListener("click", () => {
+      state.category = "all";
+      state.search = "";
+      document.getElementById("search-input").value = "";
+      renderAll();
+    });
+
+    // Calculator inputs
+    document.getElementById("calc-visa-type").addEventListener("change", (e) => {
+      state.calc.visaType = e.target.value;
+      renderCalculator();
+    });
+    document.getElementById("calc-entry-method").addEventListener("change", (e) => {
+      state.calc.entryMethod = e.target.value;
+      renderCalculator();
+    });
+    document.getElementById("calc-stay-option").addEventListener("change", (e) => {
+      state.calc.stayOption = e.target.value;
+      renderCalculator();
+    });
+    document.getElementById("calc-travelers").addEventListener("input", (e) => {
+      state.calc.travelers = Number(e.target.value) || 1;
+      renderCalculator();
+    });
+
+    document.getElementById("copy-calc-btn").addEventListener("click", () => {
+      const total = document.getElementById("result-total-usd").textContent;
+      const note = document.getElementById("result-rule-note").textContent;
+      copyText(`Mekong Brief — Cambodia Visa Estimate: ${total} (${state.calc.visaType}, ${state.calc.travelers} pax) | ${note}`);
+    });
+
+    // Modals
+    document.getElementById("close-article-modal").addEventListener("click", () => {
+      document.getElementById("article-modal").classList.add("hidden");
+    });
+    document.getElementById("article-modal").addEventListener("click", (e) => {
+      if (e.target.id === "article-modal") document.getElementById("article-modal").classList.add("hidden");
+    });
+    document.getElementById("modal-copy-btn").addEventListener("click", () => {
+      const t = UI[state.lang];
+      copyText(`https://mekong-brief.pages.dev${t.route}${state.activeArticleId}`);
+    });
+
+    document.querySelectorAll(".legal-btn").forEach(btn => {
+      btn.addEventListener("click", () => openLegal(btn.dataset.legal));
+    });
+    document.getElementById("close-legal-modal").addEventListener("click", () => {
+      document.getElementById("legal-modal").classList.add("hidden");
+    });
+    document.getElementById("legal-modal").addEventListener("click", (e) => {
+      if (e.target.id === "legal-modal") document.getElementById("legal-modal").classList.add("hidden");
+    });
+
+    // Load latest articles from data/articles.json for seamless daily automated updates
+    async function loadExternalArticles() {
+      try {
+        const res = await fetch("data/articles.json?v=" + Date.now());
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data) && data.length > 0) {
+            ARTICLES = data;
+            renderAll();
+          }
+        }
+      } catch (e) {}
+    }
+
+    // Initial render
+    renderAll();
+    loadExternalArticles();
+  </script>
+</body>
+</html>
