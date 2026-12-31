@@ -84,7 +84,7 @@
 
   <!-- Top Utility & AdSense Compliance Status Bar -->
   <div class="bg-slate-900 text-slate-200 text-xs border-b border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2.5">
         <span id="route-badge" class="font-mono text-[11px] px-2 py-0.5 rounded bg-slate-800 text-teal-300 border border-slate-700">/en/</span>
         <span id="monetization-status" class="flex items-center gap-1.5 font-medium"></span>
@@ -103,18 +103,18 @@
 
   <!-- Editorial Header (cambridge.re.kr inspired clean masthead) -->
   <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="h-16 flex items-center justify-between gap-4">
-        <button type="button" id="brand-home-btn" class="flex items-center gap-2.5 text-left group">
-          <span class="w-8 h-8 rounded-md bg-[#0f4c5c] text-white font-extrabold text-sm flex items-center justify-center tracking-tight">RM</span>
-          <div>
-            <div id="brand-title" class="text-lg font-extrabold tracking-tight text-slate-900 leading-none group-hover:text-[#0f4c5c] transition">Rays Mekong research</div>
-            <div id="brand-sub" class="text-[11px] text-slate-500 mt-0.5">Cambodia Living · Visa · Business</div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="h-16 flex items-center justify-between gap-3">
+        <button type="button" id="brand-home-btn" class="flex items-center gap-2.5 text-left group shrink-0">
+          <span class="w-8 h-8 rounded-md bg-[#0f4c5c] text-white font-extrabold text-sm flex items-center justify-center tracking-tight shrink-0">RM</span>
+          <div class="whitespace-nowrap">
+            <div id="brand-title" class="text-base lg:text-lg font-extrabold tracking-tight text-slate-900 leading-none group-hover:text-[#0f4c5c] transition whitespace-nowrap">Rays Mekong research</div>
+            <div id="brand-sub" class="text-[11px] text-slate-500 mt-0.5 whitespace-nowrap">Cambodia Living · Visa · Business</div>
           </div>
         </button>
 
         <!-- Primary Nav (Desktop) -->
-        <nav class="hidden md:flex items-center gap-1" aria-label="Main Navigation">
+        <nav class="hidden lg:flex items-center gap-0.5" aria-label="Main Navigation">
           <button type="button" data-nav="all" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="news" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="visa" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
@@ -131,15 +131,15 @@
           <button type="button" id="toggle-search-btn" class="p-2 rounded-md text-slate-600 hover:bg-slate-100 hover:text-slate-900 transition" aria-label="Search">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           </button>
-          <button type="button" id="open-tools-cta" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-[#0f4c5c] text-white text-xs font-semibold hover:bg-[#0a3642] transition"></button>
-          <button type="button" id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-slate-600 hover:bg-slate-100" aria-label="Menu">
+          <button type="button" id="open-tools-cta" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-[#0f4c5c] text-white text-xs font-semibold hover:bg-[#0a3642] transition whitespace-nowrap shrink-0"></button>
+          <button type="button" id="mobile-menu-btn" class="lg:hidden p-2 rounded-md text-slate-600 hover:bg-slate-100" aria-label="Menu">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
           </button>
         </div>
       </div>
 
       <!-- Mobile Nav Drawer -->
-      <div id="mobile-nav" class="hidden md:hidden pb-3 pt-1 border-t border-slate-100 flex flex-wrap gap-1.5">
+      <div id="mobile-nav" class="hidden lg:hidden pb-3 pt-1 border-t border-slate-100 flex flex-wrap gap-1.5">
         <button type="button" data-nav="all" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="news" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="visa" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
@@ -677,11 +677,11 @@
       },
       en: {
         brandTitle: "Rays Mekong research",
-        brandSub: "Cambodia Living · Visa · Business Desk",
+        brandSub: "Cambodia Living · Visa · Business",
         route: "/en/",
         adStatus: "Cambodia & Southeast Asia Research Desk",
         adActive: true,
-        nav: { all: "All Stories", news: "Issue News", visa: "Visa & Entry", living: "Living", business: "Business", travel: "Travel", column: "Ray's Column", dining: "City Guide", tools: "Free Tools" },
+        nav: { all: "All", news: "News", visa: "Visa", living: "Living", business: "Business", travel: "Travel", column: "Column", dining: "City Guide", tools: "Tools" },
         dining: {
           badge: "Verified Phnom Penh Dining Directory",
           title: "Phnom Penh Restaurant Guide",
@@ -766,7 +766,7 @@
         route: "/zh/",
         adStatus: "柬埔寨与东南亚研究专刊",
         adActive: true,
-        nav: { all: "全部文章", news: "热点资讯", visa: "签证·入境", living: "生活·定居", business: "商业·投资", travel: "旅行", column: "作者专栏", dining: "城市指南", tools: "免费工具" },
+        nav: { all: "全部", news: "热点资讯", visa: "签证", living: "生活", business: "商业", travel: "旅行", column: "专栏", dining: "城市指南", tools: "工具" },
         dining: {
           badge: "金边严选城市生活指南",
           title: "金边餐厅与生活指南",
@@ -851,7 +851,7 @@
         route: "/km/",
         adStatus: "ទស្សនាវដ្តីស្រាវជ្រាវ កម្ពុជា និងអាស៊ីអាគ្នេយ៍",
         adActive: false,
-        nav: { all: "អត្ថបទទាំងអស់", news: "ព័ត៌មានថ្មីៗ", visa: "ទិដ្ឋាការ", living: "ការរស់នៅ", business: "ធុរកិច្ច", travel: "ទេសចរណ៍", column: "ទស្សនៈអ្នកនិពន្ធ", dining: "មគ្គុទ្ទេសក៍", tools: "ឧបករណ៍ឥតគិតថ្លៃ" },
+        nav: { all: "ទាំងអស់", news: "ព័ត៌មាន", visa: "ទិដ្ឋាការ", living: "ការរស់នៅ", business: "ធុរកិច្ច", travel: "ទេសចរណ៍", column: "ទស្សនៈ", dining: "មគ្គុទ្ទេសក៍", tools: "ឧបករណ៍" },
         dining: {
           badge: "បញ្ជីភោជនីយដ្ឋានភ្នំពេញ",
           title: "មគ្គុទ្ទេសក៍ភោជនីយដ្ឋានភ្នំពេញ",
@@ -2033,8 +2033,8 @@
         const isActive = (key === "tools" && state.view === "tools") || (key === "dining" && state.view === "dining") || (key === "news" && state.view === "news") || (state.view === "magazine" && state.category === key);
         if (btn.classList.contains("nav-link")) {
           btn.className = isActive
-            ? "nav-link px-3 py-2 text-sm font-bold rounded-md bg-teal-50 text-[#0f4c5c] transition"
-            : "nav-link px-3 py-2 text-sm font-semibold rounded-md text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition";
+            ? "nav-link px-2.5 py-1.5 text-[13px] font-bold rounded-md bg-teal-50 text-[#0f4c5c] transition whitespace-nowrap shrink-0"
+            : "nav-link px-2.5 py-1.5 text-[13px] font-semibold rounded-md text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition whitespace-nowrap shrink-0";
         } else {
           btn.className = isActive
             ? "nav-link-mobile px-3 py-1.5 text-xs font-bold rounded-md bg-[#0f4c5c] text-white"
