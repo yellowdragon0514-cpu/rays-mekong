@@ -109,6 +109,7 @@
           <button type="button" data-nav="living" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="business" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="travel" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
+          <button type="button" data-nav="dining" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition"></button>
           <button type="button" data-nav="tools" class="nav-link px-3 py-2 text-sm font-semibold rounded-md transition flex items-center gap-1.5"></button>
         </nav>
 
@@ -131,6 +132,7 @@
         <button type="button" data-nav="living" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="business" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="travel" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
+        <button type="button" data-nav="dining" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
         <button type="button" data-nav="tools" class="nav-link-mobile px-3 py-1.5 text-xs font-semibold rounded-md"></button>
       </div>
 
@@ -200,6 +202,39 @@
           </div>
         </aside>
       </div>
+    </section>
+
+    <!-- DINING / RESTAURANTS DIRECTORY VIEW -->
+    <section id="view-dining" class="hidden">
+      <div class="mb-6 flex flex-wrap items-center justify-between gap-3 pb-4 border-b-2 border-slate-900">
+        <div>
+          <span id="dining-badge" class="inline-block text-[11px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded mb-2"></span>
+          <h1 id="dining-title" class="text-2xl font-extrabold text-slate-900"></h1>
+          <p id="dining-sub" class="text-sm text-slate-600 mt-1"></p>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="dining-count-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700"></span>
+          <button type="button" id="dining-back-btn" class="px-3.5 py-2 text-xs font-semibold border border-slate-300 rounded-md hover:bg-slate-50 text-slate-700"></button>
+        </div>
+      </div>
+
+      <!-- Cuisine Filter Pills + Search -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-6">
+        <div id="cuisine-pills" class="flex flex-wrap items-center gap-1.5">
+          <button type="button" data-cuisine="all" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cuisine="korean" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cuisine="chinese" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cuisine="japanese" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cuisine="western" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cuisine="khmer" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cuisine="vietnamese" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+          <button type="button" data-cuisine="indian" class="cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full transition"></button>
+        </div>
+        <input id="dining-search-input" type="text" class="w-full md:w-64 px-3.5 py-2 text-xs border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0f4c5c]" />
+      </div>
+
+      <div id="dining-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      <div id="dining-empty" class="hidden py-12 text-center border border-slate-200 rounded-lg bg-slate-50 text-sm text-slate-600"></div>
     </section>
 
     <!-- FREE TOOLS VIEW (Interactive Cambodia Visa & Entry Cost Calculator + Checklist) -->
@@ -364,7 +399,17 @@
         route: "/ko/",
         adStatus: "구글 애드센스 활성 (한국어 지원 언어)",
         adActive: true,
-        nav: { all: "전체기사", visa: "비자·입국", living: "리빙·정착", business: "비즈니스", travel: "여행", tools: "무료 계산기" },
+        nav: { all: "전체기사", visa: "비자·입국", living: "리빙·정착", business: "비즈니스", travel: "여행", dining: "레스토랑", tools: "무료 계산기" },
+        dining: {
+          badge: "프놈펜 검증 맛집 디렉토리",
+          title: "프놈펜 레스토랑 가이드",
+          sub: "한식·중식·일식·양식·크메르·베트남·인도 식당별 평점, 주소, 영업시간과 구글 지도를 한눈에 확인하세요.",
+          searchPlaceholder: "식당 이름, 거리(BKK1, 뚤뚬뿡 등) 검색...",
+          countSuffix: "곳",
+          empty: "조건에 맞는 레스토랑이 없습니다.",
+          mapBtn: "구글 지도 열기 →",
+          cuisines: { all: "전체", korean: "한식당", chinese: "중식당", japanese: "일식당", western: "양식당", khmer: "크메르식당", vietnamese: "베트남식당", indian: "인도식당" }
+        },
         toolsCta: "비자 계산기",
         searchPlaceholder: "비자, e-Arrival, 프놈펜, 앙코르와트 검색...",
         clear: "초기화",
@@ -439,7 +484,17 @@
         route: "/en/",
         adStatus: "Google AdSense Active (Supported Language)",
         adActive: true,
-        nav: { all: "All Stories", visa: "Visa & Entry", living: "Living", business: "Business", travel: "Travel", tools: "Free Tools" },
+        nav: { all: "All Stories", visa: "Visa & Entry", living: "Living", business: "Business", travel: "Travel", dining: "Dining", tools: "Free Tools" },
+        dining: {
+          badge: "Verified Phnom Penh Dining Directory",
+          title: "Phnom Penh Restaurant Guide",
+          sub: "Explore top-rated Korean, Chinese, Japanese, Western, Khmer, Vietnamese, and Indian restaurants with hours and direct Google Maps links.",
+          searchPlaceholder: "Search restaurant name or street...",
+          countSuffix: "places",
+          empty: "No restaurants match your filter.",
+          mapBtn: "Open in Google Maps →",
+          cuisines: { all: "All", korean: "Korean", chinese: "Chinese", japanese: "Japanese", western: "Western", khmer: "Khmer", vietnamese: "Vietnamese", indian: "Indian" }
+        },
         toolsCta: "Visa Calculator",
         searchPlaceholder: "Search visa, e-Arrival, Phnom Penh, Angkor Wat...",
         clear: "Clear",
@@ -514,7 +569,17 @@
         route: "/km/",
         adStatus: "បិទ AdSense ស្វ័យប្រវត្តិ · ប្រើផ្សាយពាណិជ្ជកម្មក្នុងស្រុកផ្ទាល់ (Direct Sponsor)",
         adActive: false,
-        nav: { all: "អត្ថបទទាំងអស់", visa: "ទិដ្ឋាការ", living: "ការរស់នៅ", business: "ធុរកិច្ច", travel: "ទេសចរណ៍", tools: "ឧបករណ៍ឥតគិតថ្លៃ" },
+        nav: { all: "អត្ថបទទាំងអស់", visa: "ទិដ្ឋាការ", living: "ការរស់នៅ", business: "ធុរកិច្ច", travel: "ទេសចរណ៍", dining: "ភោជនីយដ្ឋាន", tools: "ឧបករណ៍ឥតគិតថ្លៃ" },
+        dining: {
+          badge: "បញ្ជីភោជនីយដ្ឋានភ្នំពេញ",
+          title: "មគ្គុទ្ទេសក៍ភោជនីយដ្ឋានភ្នំពេញ",
+          sub: "ស្វែងរកភោជនីយដ្ឋានកូរ៉េ ចិន ជប៉ុន អឺរ៉ុប ខ្មែរ វៀតណាម និងឥណ្ឌា ព្រមទាំងអាសយដ្ឋាន និងផែនទី Google Maps។",
+          searchPlaceholder: "ស្វែងរកឈ្មោះភោជនីយដ្ឋាន ឬផ្លូវ...",
+          countSuffix: "កន្លែង",
+          empty: "មិនមានភោជនីយដ្ឋានត្រូវនឹងការស្វែងរកទេ។",
+          mapBtn: "បើក Google Maps →",
+          cuisines: { all: "ទាំងអស់", korean: "កូរ៉េ", chinese: "ចិន", japanese: "ជប៉ុន", western: "អឺរ៉ុប", khmer: "ខ្មែរ", vietnamese: "វៀតណាម", indian: "ឥណ្ឌា" }
+        },
         toolsCta: "គណនាទិដ្ឋាការ",
         searchPlaceholder: "ស្វែងរក ទិដ្ឋាការ, e-Arrival, ភ្នំពេញ, អង្គរវត្ត...",
         clear: "សម្អាត",
@@ -814,11 +879,15 @@
       }
     };
 
+    let RESTAURANTS = [];
+
     const state = {
       lang: "en",
       view: "magazine",
       category: "all",
+      cuisine: "all",
       search: "",
+      diningSearch: "",
       activeArticleId: null,
       activeLegal: null,
       calc: {
@@ -1134,6 +1203,68 @@
       });
     }
 
+    function renderDining() {
+      const t = UI[state.lang];
+      const dt = t.dining;
+      document.getElementById("dining-badge").textContent = dt.badge;
+      document.getElementById("dining-title").textContent = dt.title;
+      document.getElementById("dining-sub").textContent = dt.sub;
+      document.getElementById("dining-back-btn").textContent = t.backToMag;
+      document.getElementById("dining-search-input").placeholder = dt.searchPlaceholder;
+      document.getElementById("dining-empty").textContent = dt.empty;
+
+      document.querySelectorAll(".cuisine-pill").forEach(btn => {
+        const c = btn.dataset.cuisine;
+        const count = c === "all" ? RESTAURANTS.length : RESTAURANTS.filter(r => r.cuisine === c).length;
+        btn.textContent = `${dt.cuisines[c]} (${count})`;
+        const active = state.cuisine === c;
+        btn.className = active
+          ? "cuisine-pill px-3 py-1.5 text-xs font-bold rounded-full bg-[#0f4c5c] text-white transition"
+          : "cuisine-pill px-3 py-1.5 text-xs font-semibold rounded-full bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+      });
+
+      const q = state.diningSearch.trim().toLowerCase();
+      const list = RESTAURANTS.filter(r => {
+        if (state.cuisine !== "all" && r.cuisine !== state.cuisine) return false;
+        if (!q) return true;
+        return r.name.toLowerCase().includes(q) || r.address.toLowerCase().includes(q) || (r[state.lang] || "").toLowerCase().includes(q);
+      });
+
+      document.getElementById("dining-count-badge").textContent = `${list.length} ${dt.countSuffix}`;
+      const grid = document.getElementById("dining-grid");
+      const empty = document.getElementById("dining-empty");
+
+      if (list.length === 0) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+      } else {
+        empty.classList.add("hidden");
+        grid.innerHTML = list.map(r => `
+          <article class="editorial-card rounded-xl overflow-hidden border border-slate-200 bg-white flex flex-col">
+            <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden">
+              <img src="${r.image}" alt="${r.name}" class="w-full h-full object-cover" />
+              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-slate-900/85 text-white text-[11px] font-bold">${dt.cuisines[r.cuisine]}</span>
+              <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[11px] font-extrabold">★ ${r.rating} (${r.reviews})</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-base font-extrabold text-slate-900 leading-snug mb-1.5">${r.name}</h3>
+                <p class="text-xs text-slate-600 leading-relaxed mb-3">${r[state.lang] || r.en}</p>
+                <div class="space-y-1 text-[11px] text-slate-500">
+                  <div>📍 ${r.address}</div>
+                  ${r.hours ? `<div>🕒 ${r.hours}</div>` : ""}
+                  ${r.phone ? `<div>📞 ${r.phone}</div>` : ""}
+                </div>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-100">
+                <a href="${r.mapUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full py-2 px-3 rounded-lg bg-slate-900 hover:bg-[#0f4c5c] text-white text-xs font-bold transition">${dt.mapBtn}</a>
+              </div>
+            </div>
+          </article>
+        `).join("");
+      }
+    }
+
     function renderAll() {
       const t = UI[state.lang];
       document.documentElement.lang = state.lang;
@@ -1163,7 +1294,7 @@
       document.querySelectorAll(".nav-link, .nav-link-mobile").forEach(btn => {
         const key = btn.dataset.nav;
         btn.textContent = t.nav[key];
-        const isActive = (key === "tools" && state.view === "tools") || (state.view === "magazine" && state.category === key);
+        const isActive = (key === "tools" && state.view === "tools") || (key === "dining" && state.view === "dining") || (state.view === "magazine" && state.category === key);
         if (btn.classList.contains("nav-link")) {
           btn.className = isActive
             ? "nav-link px-3 py-2 text-sm font-bold rounded-md bg-teal-50 text-[#0f4c5c] transition"
@@ -1177,6 +1308,7 @@
 
       // Views
       document.getElementById("view-magazine").classList.toggle("hidden", state.view !== "magazine");
+      document.getElementById("view-dining").classList.toggle("hidden", state.view !== "dining");
       document.getElementById("view-tools").classList.toggle("hidden", state.view !== "tools");
 
       // Monetization slots
@@ -1231,6 +1363,7 @@
       });
 
       renderArticles();
+      renderDining();
       renderCalculator();
       renderChecklist();
       bindSponsorContactButtons();
@@ -1255,6 +1388,8 @@
         const target = btn.dataset.nav;
         if (target === "tools") {
           state.view = "tools";
+        } else if (target === "dining") {
+          state.view = "dining";
         } else {
           state.view = "magazine";
           state.category = target;
@@ -1375,6 +1510,37 @@
       if (e.target.id === "legal-modal") document.getElementById("legal-modal").classList.add("hidden");
     });
 
+    document.querySelectorAll(".cuisine-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.cuisine = btn.dataset.cuisine;
+        renderDining();
+      });
+    });
+
+    document.getElementById("dining-search-input").addEventListener("input", (e) => {
+      state.diningSearch = e.target.value;
+      renderDining();
+    });
+
+    document.getElementById("dining-back-btn").addEventListener("click", () => {
+      state.view = "magazine";
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    async function loadExternalRestaurants() {
+      try {
+        const res = await fetch("data/restaurants.json?v=" + Date.now());
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data) && data.length > 0) {
+            RESTAURANTS = data;
+            renderDining();
+          }
+        }
+      } catch (e) {}
+    }
+
     // Load latest articles from data/articles.json for seamless daily automated updates
     async function loadExternalArticles() {
       try {
@@ -1392,6 +1558,7 @@
     // Initial render
     renderAll();
     loadExternalArticles();
+    loadExternalRestaurants();
   </script>
 </body>
 </html>
