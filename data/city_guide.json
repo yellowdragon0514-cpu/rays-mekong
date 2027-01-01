@@ -1972,23 +1972,6 @@
     "zh": "位于金边隆边区 (Daun Penh)的精选精品咖啡馆，适合日常探店与休闲出行。 营业时间：07:30-20:00。"
   },
   {
-    "id": "cg-cafe-116",
-    "type": "cafe",
-    "area": "TTP",
-    "name": "selapak coffee and eatery",
-    "hours": "07:00-19:00",
-    "price": "",
-    "address": "TTP, Phnom Penh",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5380062,104.9154711",
-    "image": "assets/guide-cafe.jpg",
-    "en": "Curated Specialty cafe & bakery in TTP, Phnom Penh. Hours: 07:00-19:00.",
-    "ko": "TTP 지역 카페·베이커리 · 러시안마켓 인근 예쁘게 인테리어 된 커피숍",
-    "km": "ហាងកាហ្វេ និងនំប៉័ង នៅតំបន់ TTP រាជធានីភ្នំពេញ។",
-    "lat": 11.5380062,
-    "lng": 104.9154711,
-    "zh": "位于金边俄罗斯市场 (TTP)的精选精品咖啡馆，适合日常探店与休闲出行。 营业时间：07:00-19:00。"
-  },
-  {
     "id": "cg-cafe-117",
     "type": "cafe",
     "area": "Tuol Kork",
@@ -3973,6 +3956,131 @@
     },
     "km": {
       "desc": "សណ្ឋាគារផ្កាយ ៤.៥ នៅតាមបណ្តោយវិថីព្រះស៊ីសុវត្ថិ មានទេសភាពទន្លេ និងសេវាស្ប៉ា។"
+    }
+  },
+  {
+    "id": "cg-bar-akasa-skybar",
+    "type": "bar",
+    "area": "Daun Penh",
+    "name": "AKASA Skybar",
+    "hours": "16:00-24:00",
+    "price": "$$$",
+    "address": "Le Botum Hotel 11F, 71B St. 244, Daun Penh, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5594,104.9288",
+    "image": "assets/guide-bar.jpg",
+    "lat": 11.5594,
+    "lng": 104.9288,
+    "en": {
+      "desc": "11th-floor skybar at Le Botum Hotel rated 4.8/5 with open-air Royal Palace and river views plus a glass lounge for rainy evenings."
+    },
+    "ko": {
+      "desc": "르 보툼 호텔 11층 루프탑 스카이바(평점 4.8). 왕궁과 강 전망을 한눈에 담을 수 있으며 실내 글라스 라운지도 갖춰 우기에도 쾌적합니다."
+    },
+    "zh": {
+      "desc": "位于Le Botum酒店11楼的高空酒吧（评分4.8/5），可远眺皇宫与河景，并设有全玻璃室内酒廊，雨季亦宜小酌。"
+    },
+    "km": {
+      "desc": "បារលើដំបូលជាន់ទី ១១ នៃសណ្ឋាគារ Le Botum មានទេសភាពព្រះបរមរាជវាំង និងទន្លេ (ពិន្ទុ ៤.៨/៥)។"
+    }
+  },
+  {
+    "id": "cg-bar-up-by-kvl",
+    "type": "bar",
+    "area": "Riverside",
+    "name": "UP by KVL",
+    "hours": "16:00-24:00",
+    "price": "$$$",
+    "address": "Hotel KVL Rooftop, 379 Preah Sisowath Quay, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5685,104.9312",
+    "image": "assets/guide-bar.jpg",
+    "lat": 11.5685,
+    "lng": 104.9312,
+    "en": {
+      "desc": "Sleek riverside rooftop cocktail bar atop Hotel KVL rated 4.8/5, ideal for Tonle Sap sunset drinks overlooking the Royal Palace."
+    },
+    "ko": {
+      "desc": "호텔 KVL 옥상의 세련된 리버사이드 칵테일 바(평점 4.8). 시소왓 키 강변 노을과 왕궁 야경을 감상하기 좋은 명소입니다."
+    },
+    "zh": {
+      "desc": "坐落于西索瓦码头Hotel KVL顶层的河景鸡尾酒吧（评分4.8/5），俯瞰洞里萨河日落与皇宫天际线。"
+    },
+    "km": {
+      "desc": "បារស្រាក្រឡុកលើដំបូលសណ្ឋាគារ KVL មាត់ទន្លេស៊ីសុវត្ថិ ស័ក្តិសមសម្រាប់គយគន់ថ្ងៃលិច (ពិន្ទុ ៤.៨/៥)។"
+    }
+  },
+  {
+    "id": "cg-bar-khmer-funk-skybar",
+    "type": "bar",
+    "area": "Daun Penh",
+    "name": "Khmer Funk Sky Bar",
+    "hours": "17:00-24:00",
+    "price": "$$",
+    "address": "TRIBE Phnom Penh Post Office Square Top Floor, St. 1 & St. 94, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5761,104.9265",
+    "image": "assets/guide-bar.jpg",
+    "lat": 11.5761,
+    "lng": 104.9265,
+    "en": {
+      "desc": "Industrial-chic rooftop bar atop TRIBE Hotel rated 5.0/5 serving craft beer, Mekong-inspired plates, and Wat Phnom river views."
+    },
+    "ko": {
+      "desc": "트라이브(TRIBE) 호텔 꼭대기층의 인더스트리얼 감성 루프탑 바(평점 5.0). 수제 맥주와 메콩 스타일 안주, 왓프놈 강 전망이 매력적입니다."
+    },
+    "zh": {
+      "desc": "位于TRIBE酒店顶楼的工业风天台酒吧（评分5.0/5），提供精酿啤酒、湄公风味小食与塔仔山河景。"
+    },
+    "km": {
+      "desc": "បារលើដំបូលសណ្ឋាគារ TRIBE ក្បែរប្រៃសណីយ៍ មានស្រាបៀរសិប្បកម្ម និងទេសភាពទន្លេ (ពិន្ទុ ៥.០/៥)។"
+    }
+  },
+  {
+    "id": "cg-bar-chew-and-bash",
+    "type": "bar",
+    "area": "Koh Pich",
+    "name": "Chew & Bash",
+    "hours": "11:00-24:00",
+    "price": "$$",
+    "address": "Coconut Park, Phnom Penh Island Club, Koh Pich, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5517,104.9412",
+    "image": "assets/guide-bar.jpg",
+    "lat": 11.5517,
+    "lng": 104.9412,
+    "en": {
+      "desc": "Lively Koh Pich rooftop bar and restaurant in Coconut Park with group seating, daily happy hours, DJs, and river-island views."
+    },
+    "ko": {
+      "desc": "코픽(다이아몬드 아일랜드) 코코넛 파크의 활기찬 루프탑 바·레스토랑. 단체 모임에 좋은 넓은 좌석과 매일 해피아워·라이브 공연을 즐길 수 있습니다."
+    },
+    "zh": {
+      "desc": "位于钻石岛（Koh Pich）椰子公园的热闹屋顶餐吧，空间宽敞适合聚会，每日供应欢乐时光与DJ现场演出。"
+    },
+    "km": {
+      "desc": "បារ និងភោជនីយដ្ឋានលើដំបូលនៅកោះពេជ្រ Coconut Park ស័ក្តិសមសម្រាប់ការជួបជុំមិត្តភក្តិ។"
+    }
+  },
+  {
+    "id": "cg-hotel-penh-house",
+    "type": "hotel",
+    "area": "Daun Penh",
+    "name": "Penh House Hotel",
+    "hours": "Open 24 hours",
+    "price": "$$$",
+    "address": "34A Oknha Chhun St. (240), Daun Penh, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5602,104.9267",
+    "image": "assets/guide-hotel.jpg",
+    "lat": 11.5602,
+    "lng": 104.9267,
+    "en": {
+      "desc": "Highly rated 4-star urban sanctuary on leafy Street 240 (4.6/5, 496 reviews) with a rooftop pool, spa, gym, and calm central location."
+    },
+    "ko": {
+      "desc": "240번가 가로수길의 인기 4성급 도심 호텔(평점 4.6, 리뷰 496건). 루프탑 수영장과 스파, 피트니스를 갖춰 출장·단기 여행 만족도가 높습니다."
+    },
+    "zh": {
+      "desc": "坐落于绿树成荫的240街四星级精品酒店（评分4.6/5，496条评价），配备屋顶泳池、水疗与健身房，闹中取静。"
+    },
+    "km": {
+      "desc": "សណ្ឋាគារផ្កាយ ៤ នៅផ្លូវ ២៤០ មានអាងហែលទឹកលើដំបូល ស្ប៉ា និងកន្លែងហាត់ប្រាណ (ពិន្ទុ ៤.៦/៥)។"
     }
   }
 ]

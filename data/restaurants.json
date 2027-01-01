@@ -5000,5 +5000,59 @@
     "km": {
       "desc": "ហាងមីរ៉ាមេនជប៉ុនបែបយូកូហាម៉ានៅផ្លូវ ៦៣ BKK1 បើករហូតដល់ម៉ោង ២ ទៀបភ្លឺ។"
     }
+  },
+  {
+    "id": "the-black-sheep-ttp",
+    "cuisine": "western",
+    "name": "The Black Sheep",
+    "rating": "4.6",
+    "reviews": "210",
+    "address": "53 Street 135, Toul Tom Poung, Phnom Penh",
+    "hours": "Mon-Sat: 4PM - 12AM; Sun: Closed",
+    "phone": "",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5396,104.9168",
+    "image": "assets/food-western.jpg",
+    "area": "Toul Tom Poung",
+    "lat": 11.5396,
+    "lng": 104.9168,
+    "en": {
+      "desc": "Popular Toul Tom Poung German pub serving hearty schnitzels, sausages, and imported & local draft beers."
+    },
+    "ko": {
+      "desc": "러시안마켓(TTP) 135번가의 인기 독일식 펍 레스토랑. 푸짐한 슈니첼과 소시지, 수입·로컬 생맥주로 저녁 모임에 인기입니다."
+    },
+    "zh": {
+      "desc": "位于俄罗斯市场（TTP）135街的热门德式餐吧，主打分量扎实的炸猪排（Schnitzel）、德式香肠及进口生啤。"
+    },
+    "km": {
+      "desc": "ភោជនីយដ្ឋាន និងផាប់អាល្លឺម៉ង់នៅទួលទំពូង ផ្លូវ ១៣៥ ល្បីខាង Schnitzel សាច់ក្រក និងស្រាបៀរ។"
+    }
+  },
+  {
+    "id": "au-marche-wat-phnom",
+    "cuisine": "western",
+    "name": "Au Marché",
+    "rating": "4.7",
+    "reviews": "185",
+    "address": "123 Street 19 (5th Floor), Daun Penh, Phnom Penh",
+    "hours": "Tue-Sun: 11:30AM - 2:30PM, 5:30PM - 11PM",
+    "phone": "",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5734,104.9255",
+    "image": "assets/food-western.jpg",
+    "area": "Daun Penh",
+    "lat": 11.5734,
+    "lng": 104.9255,
+    "en": {
+      "desc": "Intimate 5th-floor French rooftop bistro near Wat Phnom featuring a daily chalkboard seafood menu and live jazz most evenings."
+    },
+    "ko": {
+      "desc": "왓프놈 인근 5층에 숨겨진 프렌치 루프탑 비스트로. 매일 바뀌는 칠판 해산물 메뉴와 라이브 재즈가 어우러져 사전 예약이 추천됩니다."
+    },
+    "zh": {
+      "desc": "藏身塔仔山附近5楼的法式屋顶小酒馆，每日手写黑板海鲜菜单搭配现场爵士乐，户外席位紧俏建议提前预约。"
+    },
+    "km": {
+      "desc": "ភោជនីយដ្ឋានបារាំងជាន់ទី ៥ ក្បែរវត្តភ្នំ មានម្ហូបសមុទ្រប្រចាំថ្ងៃ និងតន្ត្រី Jazz ផ្ទាល់។"
+    }
   }
 ]

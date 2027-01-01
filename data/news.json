@@ -1,5 +1,341 @@
 [
   {
+    "id": "news-cambodia-tourism-recovery-2027",
+    "category": "travel",
+    "date": "2027-01-01",
+    "source": "Cambodia / Khmer Times (CATA)",
+    "en": {
+      "title": "Cambodia Tourism Sector Eyes Strong 2027 Recovery as Industry Pushes Value Over Volume",
+      "bullets": [
+        "Cambodia's travel and hospitality industry is targeting a stronger 2027 rebound after softer international spending weighed on restaurants, guides, and transport operators in 2026.",
+        "While Cambodia welcomed a record 6.7 million visitors in 2024, industry leaders including CATA stress rebuilding traveler confidence and lifting per-visitor spending.",
+        "New Techo International Airport (KTI) retail hubs and targeted overseas promotion campaigns form the core of Cambodia's 2027 tourism playbook."
+      ],
+      "impact": "Travelers visiting Cambodia in early 2027 benefit from competitive hotel rates and upgraded Techo Airport services ahead of broader demand recovery."
+    },
+    "ko": {
+      "title": "캄보디아 관광업계, 2027년 본격 반등 정조준…'방문객 수보다 체류 소비·신뢰 회복'",
+      "bullets": [
+        "2026년 국제 관광 소비 둔화로 식당·가이드·운송업계가 어려움을 겪은 가운데, 캄보디아 관광업계가 2027년 강한 반등을 목표로 전면 재정비에 나섰습니다.",
+        "캄보디아여행업협회(CATA) 등 업계는 2024년 역대 최대 670만 명 유치 이후 약화된 1인당 관광 지출을 끌어올리고 여행객 신뢰를 회복하는 데 집중하고 있습니다.",
+        "테초 국제공항(KTI) 신규 상업·환승 인프라와 해외 맞춤형 프로모션이 2027년 회복 전략의 핵심 축입니다."
+      ],
+      "impact": "2027년 초 캄보디아 여행객은 개선된 테초 공항 인프라와 합리적인 호텔 요금 혜택을 동시에 누릴 수 있습니다."
+    },
+    "zh": {
+      "title": "柬埔寨旅游业瞄准2027年强劲复苏，聚焦游客信心与消费提质",
+      "bullets": [
+        "在2026年国际旅游消费偏弱的背景下，柬埔寨酒店、餐饮与导游行业正全力布局2027年旅游市场强劲反弹。",
+        "柬埔寨旅行社协会（CATA）指出，继2024年创下670万人次纪录后，2027年重点在于重塑国际信心并提升人均消费额。",
+        "德崇国际机场（KTI）商业配套升级与定向海外推介将成为2027年引流核心抓手。"
+      ],
+      "impact": "2027年初赴柬旅客可享受高性价比酒店房价与全新德崇机场便捷服务。"
+    },
+    "km": {
+      "title": "វិស័យទេសចរណ៍កម្ពុជារំពឹងការងើបឡើងវិញខ្លាំងក្នុងឆ្នាំ ២០២៧",
+      "bullets": [
+        "វិស័យទេសចរណ៍កម្ពុជាកំពុងជំរុញការផ្សព្វផ្សាយអន្តរជាតិ ដើម្បីស្ដារកំណើនភ្ញៀវ និងការចំណាយក្នុងឆ្នាំ ២០២៧។",
+        "សមាគមទីភ្នាក់ងារទេសចរណ៍កម្ពុជា (CATA) ផ្តោតលើការបង្កើនទំនុកចិត្តភ្ញៀវ និងគុណភាពសេវាកម្ម។",
+        "អាកាសយានដ្ឋានអន្តរជាតិតេជោ (KTI) ជាចំណុចស្នូលក្នុងការទទួលភ្ញៀវអន្តរជាតិថ្មីៗ។"
+      ],
+      "impact": "អ្នកទេសចរឆ្នាំ ២០២៧ នឹងទទួលបានសេវាកម្មសណ្ឋាគារ និងអាកាសយានដ្ឋានកាន់តែប្រសើរ។"
+    }
+  },
+  {
+    "id": "news-cambodia-2027-macro-outlook-4-5",
+    "category": "economy",
+    "date": "2027-01-01",
+    "source": "Cambodia / Khmer Times (ADB · World Bank · IMF)",
+    "en": {
+      "title": "Cambodia Enters 2027 With Growth Rebound Forecast at 4.0%–4.5% as Inflation Cools to ~3%",
+      "bullets": [
+        "Major multilateral lenders project a 2027 rebound for Cambodia: ADB sees growth rising from 3.9% (2026) to 4.5%, World Bank from 3.5% to 4.0%, and IMF from 3.0% to 4.0%.",
+        "Elevated fuel and food costs pushed 2026 average inflation to 4.5%–5.0% (up from 2.5% in 2025), but prices are projected to cool back toward 3.0%–3.1% in 2027.",
+        "Policy analysts describe a 'two-speed' economy where strong export corridors balance slower domestic property and tourism recovery."
+      ],
+      "impact": "Cooling 3% inflation stabilizes 2027 Phnom Penh household living costs while selective export and logistics sectors lead growth."
+    },
+    "ko": {
+      "title": "캄보디아 2027년 경제성장률 4.0~4.5% 반등 전망…물가도 3%대 안정 예상",
+      "bullets": [
+        "국제기구들은 2027년 캄보디아 성장률 반등을 전망했습니다. ADB는 3.9%→4.5%, 세계은행은 3.5%→4.0%, IMF는 3.0%→4.0%로 상향 예측했습니다.",
+        "연료·식품 가격 상승으로 2026년 4.5~5.0%까지 뛰었던 소비자물가 상승률은 2027년 3.0~3.1% 수준으로 진정될 전망입니다.",
+        "수출·제조 부문이 버티는 가운데 부동산·내수 관광이 천천히 회복하는 '투스피드(이중 속도)' 성장 구도가 이어지고 있습니다."
+      ],
+      "impact": "2027년 물가가 3%대로 안정되면 프놈펜 체류비 압박이 완화되고, 수출·물류 중심 투자 기회가 돋보일 전망입니다."
+    },
+    "zh": {
+      "title": "柬埔寨迈入2027年：国际机构预测经济增速回升至4.0%—4.5%，通胀回落至3%",
+      "bullets": [
+        "三大国际机构普遍看好2027年柬埔寨经济回暖：亚行（ADB）预测由3.9%升至4.5%，世行由3.5%升至4.0%，IMF由3.0%升至4.0%。",
+        "受燃料与食品价格推升，2026年通胀曾达4.5%—5.0%，预计2027年将降温至3.0%—3.1%的可控区间。",
+        "柬埔寨呈现“双速韧性”格局，出口制造业稳健增长正对冲房地产与旅游业的渐进修复。"
+      ],
+      "impact": "通胀回落至3%附近有助于稳定2027年金边生活成本，出口供应链与基建板块更具韧性。"
+    },
+    "km": {
+      "title": "សេដ្ឋកិច្ចកម្ពុជាឆ្នាំ ២០២៧ រំពឹងកើនឡើង ៤.០%–៤.៥% ខណៈអតិផរណាថយមកត្រឹម ៣%",
+      "bullets": [
+        "ADB ព្យាករណ៍កំណើនសេដ្ឋកិច្ចកម្ពុជា ៤.៥% ក្នុងឆ្នាំ ២០២៧ ខណៈធនាគារពិភពលោក និង IMF ព្យាករណ៍ ៤.០%។",
+        "អតិផរណាត្រូវបានព្យាករណ៍ថានឹងថយចុះពី ៤.៥%–៥.០% មកនៅត្រឹម ៣.០%–៣.១% ក្នុងឆ្នាំ ២០២៧។",
+        "ការនាំចេញរឹងមាំជួយទ្រទ្រង់សេដ្ឋកិច្ច ខណៈវិស័យទេសចរណ៍កំពុងស្ដារឡើងវិញជាបណ្ដើរៗ។"
+      ],
+      "impact": "អតិផរណាថយចុះជួយរក្សាស្ថិរភាពតម្លៃទំនិញ និងការចំណាយប្រចាំថ្ងៃនៅភ្នំពេញក្នុងឆ្នាំ ២០២៧។"
+    }
+  },
+  {
+    "id": "news-cambodia-jan-1-2027-min-wage-212",
+    "category": "cambodia",
+    "date": "2027-01-01",
+    "source": "Cambodia / KPMG · AKP (MLVT)",
+    "en": {
+      "title": "Effective Jan 1, 2027: Cambodia's $212 Garment & Footwear Minimum Wage Takes Force",
+      "bullets": [
+        "Cambodia's 2027 minimum wage for textile, garment, footwear, travel goods, and bag workers officially took effect on January 1, 2027.",
+        "Regular workers now receive at least $212/month (up from $210 in 2026) and probationary workers $210/month, alongside the continuing $2.50 temporary monthly allowance.",
+        "Piece-rate employers must top up worker pay whenever output earnings fall below the $212 statutory floor, while non-garment sectors remain market-negotiated."
+      ],
+      "impact": "Factory operators and HR teams must update January 2027 payroll templates and NSSF filings immediately to stay MLVT-compliant."
+    },
+    "ko": {
+      "title": "2027년 1월 1일 발효: 캄보디아 봉제·신발 최저임금 월 $212 본격 시행",
+      "bullets": [
+        "캄보디아 섬유·봉제·신발·여행용품·가방 제조업의 2027년 최저임금이 1월 1일부터 공식 발효됐습니다.",
+        "정규직 근로자는 월 $212(2026년 $210 대비 $2 인상), 수습직은 월 $210이 적용되며 월 $2.50 임시 수당 및 기존 교통·숙박 수당도 유지됩니다.",
+        "성과급(피스레이트) 근로자도 산출액이 $212에 못 미치면 차액을 보전해야 하며, 비봉제 업종은 기존처럼 시장 협의 임금이 적용됩니다."
+      ],
+      "impact": "현지 제조 법인과 인사 담당자는 2027년 1월 급여 대장과 NSSF 사회보장 신고 기준을 즉시 $212 기준으로 반영해야 합니다."
+    },
+    "zh": {
+      "title": "2027年1月1日正式生效：柬埔寨制衣与制鞋业最低工资上调至每月212美元",
+      "bullets": [
+        "柬埔寨纺织、服装、制鞋及箱包行业2027年新最低工资标准于1月1日起正式执行。",
+        "正式工人月最低工资由210美元上调至212美元，试用期工人为210美元，同时继续保留每月2.50美元临时补贴及既有交通住宿津贴。",
+        "计件制工人若当月计件收入低于212美元，雇主须补足差额；非制衣行业仍按市场协商确定。"
+      ],
+      "impact": "在柬制造企业与财务人事团队须立即更新1月薪资表及NSSF社保申报，确保劳工合规。"
+    },
+    "km": {
+      "title": "ចូលជាធរមានថ្ងៃទី ១ មករា ២០២៧៖ ប្រាក់ឈ្នួលអប្បបរមាវិស័យកាត់ដេរឡើងដល់ ២១២ ដុល្លារ",
+      "bullets": [
+        "ប្រាក់ឈ្នួលអប្បបរមាថ្មីសម្រាប់កម្មករផ្នែកកាត់ដេរ ស្បែកជើង និងកាបូប ចាប់ផ្ដើមអនុវត្តពីថ្ងៃទី ១ មករា ២០២៧។",
+        "កម្មករពេញសិទ្ធិទទួលបាន ២១២ ដុល្លារ/ខែ កម្មករសាកល្បង ២១០ ដុល្លារ និងប្រាក់ឧបត្ថម្ភបន្ថែម ២.៥០ ដុល្លារ។",
+        "និយោជកត្រូវធានាថាប្រាក់ឈ្នួលកម្មករមិនទាបជាងកម្រិតអប្បបរមាដែលច្បាប់កំណត់។"
+      ],
+      "impact": "រោងចក្រ និងផ្នែកធនធានមនុស្សត្រូវកែសម្រួលប្រព័ន្ធបើកប្រាក់ខែចាប់ពីខែមករា ២០២៧។"
+    }
+  },
+  {
+    "id": "news-cambodia-jan-1-2027-qr-customs-stamps",
+    "category": "cambodia",
+    "date": "2027-01-01",
+    "source": "Cambodia / DFDL (GDCE)",
+    "en": {
+      "title": "New GDCE QR Customs Tax Stamps Take Effect Jan 1, 2027 — Wristwatches $50+ Added",
+      "bullets": [
+        "Cambodia's General Department of Customs and Excise (GDCE) rolled out its redesigned QR customs tax stamps on January 1, 2027 for newly registered import declarations.",
+        "The updated mandatory list adds wristwatches and smartwatches with a customs value of $50+, vegetable juices, expanded lubricants, and shifts <=10% ABV beverages to carton stamping.",
+        "Existing stamp designs remain valid only through January 15, 2027 for earlier declarations; non-compliant goods risk temporary seizure anywhere in Cambodia."
+      ],
+      "impact": "Importers and distributors of beverages, oils, dairy, and smartwatches must switch to 2027 QR stamps immediately and clear legacy stock by Jan 15."
+    },
+    "ko": {
+      "title": "캄보디아 관세청(GDCE) 신규 QR 세관 스탬프 1월 1일 시행…$50 이상 스마트워치 포함",
+      "bullets": [
+        "캄보디아 관세소비세청(GDCE)의 신규 QR 세관 스탬프 제도가 2027년 1월 1일 이후 접수되는 수입 신고분부터 전면 시행됐습니다.",
+        "신규 의무 품목에 세관가 $50 이상 손목시계·스마트워치, 채소 주스, 윤활유가 추가됐으며 알코올 10% 이하 주류·음료는 병 대신 박스(카톤) 부착으로 변경됐습니다.",
+        "2026년 접수 건의 구형 스탬프 유예 기간은 1월 15일까지이며, 미부착 상품은 유통 단계에서도 임시 압류될 수 있습니다."
+      ],
+      "impact": "음료·유제품·윤활유·스마트워치 수입 유통사는 1월 15일 전 구형 스탬프 재고를 정리하고 신규 QR 부착 공정을 즉시 적용해야 합니다."
+    },
+    "zh": {
+      "title": "柬埔寨海关新版QR税花1月1日正式启用，50美元以上智能手表纳入清单",
+      "bullets": [
+        "柬埔寨海关总署（GDCE）自2027年1月1日起对新申报进口货物全面启用新版QR二维码税花。",
+        "新清单新增海关完税价50美元以上的手表与智能手表、蔬菜汁及更多润滑油品类，并将10%以下酒精饮料改为外箱贴标。",
+        "2026年旧报关单的旧版税花仅宽限使用至1月15日，未按规贴标商品在境内可能面临查扣。"
+      ],
+      "impact": "酒水饮料、乳制品、润滑油及智能穿戴进口商须在1月15日前完成旧标清关并全面切换新版QR税花。"
+    },
+    "km": {
+      "title": "តែមពន្ធគយ QR ថ្មីរបស់ GDCE ចាប់អនុវត្តថ្ងៃទី ១ មករា ២០២៧ រួមទាំងនាឡិកាឆ្លាតវៃតម្លៃ $50+",
+      "bullets": [
+        "អគ្គនាយកដ្ឋានគយ (GDCE) ចាប់ផ្ដើមអនុវត្តតែមពន្ធគយ QR ថ្មីចាប់ពីថ្ងៃទី ១ មករា ២០២៧។",
+        "បញ្ជីថ្មីបន្ថែមនាឡិកាដៃ និងនាឡិកាឆ្លាតវៃតម្លៃគយចាប់ពី $50 ឡើង ទឹកបន្លែ និងប្រេងរំអិល។",
+        "តែមចាស់សម្រាប់ប្រតិវេទន៍ឆ្នាំ ២០២៦ អាចប្រើបានត្រឹមថ្ងៃទី ១៥ មករា ២០២៧ ប៉ុណ្ណោះ។"
+      ],
+      "impact": "ក្រុមហ៊ុននាំចូលភេសជ្ជៈ ប្រេងម៉ាស៊ីន និងនាឡិកាត្រូវអនុវត្តការបិទតែម QR ថ្មីភ្លាមៗ។"
+    }
+  },
+  {
+    "id": "news-korea-2026-exports-record-1-19t",
+    "category": "economy",
+    "date": "2027-01-01",
+    "source": "South Korea / Maeil Business · News1",
+    "en": {
+      "title": "South Korea's 2026 Exports Surge 68.2% to Historic $1.1931 Trillion Record",
+      "bullets": [
+        "South Korea's 2026 annual exports jumped 68.2% YoY to an all-time high of $1.1931 trillion, making Korea only the fourth country in history to pass $1 trillion after the US, China, and Germany.",
+        "December 2026 exports alone hit a monthly record of $141.3 billion (+103.3% YoY), extending Korea's streak of annual export gains to 19 straight months.",
+        "Annual imports rose 24.7% to $788.3 billion, leaving South Korea with a massive $404.8 billion full-year trade surplus."
+      ],
+      "impact": "Korea's historic $404.8B surplus underpins won resilience and fuels Korean outbound corporate investment across ASEAN in 2027."
+    },
+    "ko": {
+      "title": "한국 2026년 연간 수출 68.2% 폭증…역대 최초 1조 1,931억 달러 돌파",
+      "bullets": [
+        "1월 1일 발표에 따르면 한국의 2026년 연간 수출이 전년 대비 68.2% 급증한 1조 1,931억 달러를 기록하며 미국·중국·독일에 이어 세계 4번째로 1조 달러 고지를 넘었습니다.",
+        "2026년 12월 월간 수출도 1,413억 달러(+103.3%)로 사상 최대치를 경신하며 19개월 연속 전년 동월 대비 증가세를 이어갔습니다.",
+        "연간 수입은 7,883억 달러(+24.7%)로 무역수지는 4,048억 달러 흑자를 기록했습니다."
+      ],
+      "impact": "사상 최대 4,048억 달러 무역흑자는 2027년 원화 강세와 한국 기업의 동남아·캄보디아 해외 투자 여력을 강하게 뒷받침합니다."
+    },
+    "zh": {
+      "title": "韩国2026年全年出口暴增68.2%至1.1931万亿美元，创历史纪录",
+      "bullets": [
+        "1月1日公布数据显示，韩国2026年全年出口同比飙升68.2%至1.1931万亿美元，成为继美、中、德之后全球第四个破万亿美元的出口大国。",
+        "2026年12月单月出口达1,413亿美元（同比+103.3%），刷新单月纪录并实现连续19个月同比增长。",
+        "全年进口7,883亿美元（+24.7%），贸易顺差高达4,048亿美元。"
+      ],
+      "impact": "创纪录的4,048亿美元顺差为2027年韩元汇率与韩企出海东盟提供强劲资本支撑。"
+    },
+    "km": {
+      "title": "ការនាំចេញរបស់កូរ៉េខាងត្បូងឆ្នាំ ២០២៦ កើន ៦៨.២% ដល់កំណត់ត្រា ១.១៩៣១ ទ្រីលានដុល្លារ",
+      "bullets": [
+        "ការនាំចេញប្រចាំឆ្នាំ ២០២៦ របស់កូរ៉េខាងត្បូងបានឈានដល់ ១.១៩៣១ ទ្រីលានដុល្លារ ក្លាយជាប្រទេសទី ៤ លើពិភពលោកដែលលើស ១ ទ្រីលានដុល្លារ។",
+        "ការនាំចេញខែធ្នូឈានដល់ ១៤១.៣ ពាន់លានដុល្លារ កើន ១០៣.៣% ធៀបនឹងឆ្នាំមុន។",
+        "អតិរេកពាណិជ្ជកម្មប្រចាំឆ្នាំ ២០២៦ ឈានដល់ ៤០៤.៨ ពាន់លានដុល្លារ។"
+      ],
+      "impact": "អតិរេកពាណិជ្ជកម្មដ៏ធំនេះជួយជំរុញការវិនិយោគ និងទេសចរណ៍កូរ៉េមកអាស៊ានក្នុងឆ្នាំ ២០២៧។"
+    }
+  },
+  {
+    "id": "news-korea-2027-exports-1-4t-kita",
+    "category": "economy",
+    "date": "2027-01-01",
+    "source": "South Korea / KITA · Korea JoongAng Daily",
+    "en": {
+      "title": "KITA Projects South Korea Exports to Hit $1.4 Trillion in 2027 While Urging Global South Push",
+      "bullets": [
+        "The Korea International Trade Association (KITA) forecasts South Korea's exports to rise another 18.6% to $1.4 trillion in 2027 on tight AI memory chip supply.",
+        "With 2027 imports projected at $830 billion (+5.7%), KITA expects Korea's annual trade surplus to expand to $570 billion.",
+        "To hedge semiconductor price volatility and global protectionism, KITA urged Korean firms to diversify into the Global South, robotics, biotech, and aerospace."
+      ],
+      "impact": "Korean SMEs diversifying beyond major Western markets into ASEAN create fresh distribution and B2B partnership leads in Cambodia."
+    },
+    "ko": {
+      "title": "무역협회(KITA), 2027년 한국 수출 1조 4,000억 달러 전망…'글로벌 사우스·아세안 다변화'",
+      "bullets": [
+        "한국무역협회(KITA)는 AI 메모리 반도체 수요 강세에 힘입어 2027년 한국 수출이 18.6% 추가 성장한 1조 4,000억 달러에 달할 것으로 전망했습니다.",
+        "2027년 수입은 8,300억 달러(+5.7%), 무역흑자는 5,700억 달러까지 확대될 것으로 추산했습니다.",
+        "다만 반도체 가격 변동성과 보호무역주의에 대비해 글로벌 사우스(아세안 포함) 시장 다변화와 로봇·바이오·항공우주 품목 확대를 강조했습니다."
+      ],
+      "impact": "한국 중소·중견 수출기업의 아세안·글로벌 사우스 다변화 흐름은 캄보디아 현지 유통·K-뷰티·식품 파트너십 확대로 이어질 전망입니다."
+    },
+    "zh": {
+      "title": "韩国贸易协会预测2027出口将冲刺1.4万亿美元，呼吁加速布局全球南方与东盟",
+      "bullets": [
+        "韩国国际贸易协会（KITA）预计，受益于AI存储芯片紧缺，2027年韩国出口将再增18.6%至1.4万亿美元。",
+        "预计2027年进口达8,300亿美元（+5.7%），贸易顺差有望进一步扩大至5,700亿美元。",
+        "KITA同时建议韩国企业加速拓展全球南方与东盟市场，并培育机器人、生物医药与航空航天新增长点。"
+      ],
+      "impact": "韩企加速向东盟多元化布局，有望在2027年为柬埔寨带来更多韩系消费品与产业合作机会。"
+    },
+    "km": {
+      "title": "KITA ព្យាករណ៍ការនាំចេញកូរ៉េឆ្នាំ ២០២៧ ឈានដល់ ១.៤ ទ្រីលានដុល្លារ និងជំរុញទីផ្សារអាស៊ាន",
+      "bullets": [
+        "សមាគមពាណិជ្ជកម្មអន្តរជាតិកូរ៉េ (KITA) ព្យាករណ៍ថាការនាំចេញឆ្នាំ ២០២៧ នឹងកើន ១៨.៦% ដល់ ១.៤ ទ្រីលានដុល្លារ។",
+        "អតិរេកពាណិជ្ជកម្មឆ្នាំ ២០២៧ ត្រូវបានរំពឹងថានឹងឈានដល់ ៥៧០ ពាន់លានដុល្លារ។",
+        "KITA ជំរុញក្រុមហ៊ុនកូរ៉េពង្រីកទីផ្សារមកកាន់តំបន់អាស៊ាន និងប្រទេសកំពុងអភិវឌ្ឍន៍។"
+      ],
+      "impact": "ការពង្រីកទីផ្សាររបស់ក្រុមហ៊ុនកូរ៉េនឹងបង្កើនឱកាសភាពជាដៃគូអាជីវកម្មនៅកម្ពុជា។"
+    }
+  },
+  {
+    "id": "news-singapore-asean-chair-2027-defa-apg",
+    "category": "economy",
+    "date": "2027-01-01",
+    "source": "Singapore · ASEAN / Eco-Business · ThinkChina",
+    "en": {
+      "title": "Singapore Assumes 2027 ASEAN Chairmanship on Jan 1 — DEFA Digital Pact & Power Grid Lead Agenda",
+      "bullets": [
+        "Singapore officially took over the 2027 ASEAN Chairmanship on January 1, marking ASEAN's 60th anniversary under the theme 'Deeper Integration, Wider Partnerships.'",
+        "Flagship priorities include rolling out early projects under the Digital Economy Framework Agreement (DEFA) and advancing the regional ASEAN Power Grid (APG).",
+        "An upgraded ASEAN Trade in Goods Agreement is also scheduled to formally enter into force in June 2027, streamlining intra-regional supply chains."
+      ],
+      "impact": "Cross-border digital payments, clean-power links, and upgraded ASEAN goods rules in June 2027 will directly lower regional trade friction for Cambodia."
+    },
+    "ko": {
+      "title": "싱가포르, 1월 1일 아세안 60주년 의장국 공식 취임…DEFA 디지털협정·전력망(APG) 최우선",
+      "bullets": [
+        "싱가포르가 아세안 출범 60주년을 맞는 2027년 1월 1일 '더 깊은 통합, 더 넓은 파트너십'을 기치로 아세안 의장국 임기를 공식 시작했습니다.",
+        "핵심 의제는 아세안 디지털경제기본협정(DEFA) 초기 사업 가동과 역내 청정에너지 연결을 위한 아세안 전력망(APG) 구축입니다.",
+        "개정된 아세안 상품무역협정도 2027년 6월 정식 발효될 예정이어서 동남아 역내 통관·물류 장벽이 한층 낮아집니다."
+      ],
+      "impact": "DEFA 디지털 무역 규범과 6월 개정 상품무역협정 발효는 캄보디아의 아세안 역내 결제·수출입 비용 절감으로 직결됩니다."
+    },
+    "zh": {
+      "title": "新加坡1月1日正式接任2027东盟轮值主席国：DEFA数字经济与东盟电网领衔议程",
+      "bullets": [
+        "在东盟成立60周年之际，新加坡于2027年1月1日正式出任东盟轮值主席国，主题为“深化一体化、拓展伙伴关系”。",
+        "核心优先事项包括启动《东盟数字经济框架协议》（DEFA）首批项目，并加速推进跨国“东盟电网”（APG）绿色能源互联。",
+        "升级版《东盟货物贸易协定》亦定于2027年6月正式生效，进一步畅通区域供应链。"
+      ],
+      "impact": "2027年DEFA数字贸易规则落地与6月货物贸易协定升级，将直接利好柬埔寨跨境电商与区域制造出口。"
+    },
+    "km": {
+      "title": "សិង្ហបុរីទទួលតំណែងជាប្រធានអាស៊ានឆ្នាំ ២០២៧ ដោយផ្តោតលើសេដ្ឋកិច្ចឌីជីថល DEFA និងបណ្តាញអគ្គិសនី",
+      "bullets": [
+        "សិង្ហបុរីបានចូលកាន់តំណែងជាប្រធានអាស៊ានជាផ្លូវការនៅថ្ងៃទី ១ មករា ២០២៧ ខួប ៦០ ឆ្នាំរបស់អាស៊ាន។",
+        "អាទិភាពសំខាន់ៗរួមមានកិច្ចព្រមព្រៀងសេដ្ឋកិច្ចឌីជីថល (DEFA) និងបណ្តាញអគ្គិសនីអាស៊ាន (APG)។",
+        "កិច្ចព្រមព្រៀងពាណិជ្ជកម្មទំនិញអាស៊ានដែលបានកែលម្អគ្រោងនឹងចូលជាធរមាននៅខែមិថុនា ២០២៧។"
+      ],
+      "impact": "ការតភ្ជាប់ឌីជីថល និងថាមពលក្នុងតំបន់នឹងជួយសម្រួលពាណិជ្ជកម្មឆ្លងព្រំដែនរបស់កម្ពុជា។"
+    }
+  },
+  {
+    "id": "news-cambodia-usd-khr-4082-jan-2027",
+    "category": "cambodia",
+    "date": "2027-01-01",
+    "source": "Cambodia / FX Market Benchmark",
+    "en": {
+      "title": "USD/KHR Opens 2027 Near 4,082 KHR After Late-December Riel Repricing",
+      "bullets": [
+        "International FX market benchmarks opened January 1, 2027 with USD/KHR at 4,081.79 KHR, up roughly 3.3% from early December's 3,950 KHR level.",
+        "Phnom Penh commercial banks such as ABA quote tight USD/KHR spreads around 4,073 Buy / 4,098 Sell, while most street merchants still round small bills at 4,000–4,100 KHR.",
+        "Expats paying rent or tuition in USD see no change, while everyday KHQR riel spenders gain slightly more riel per dollar exchanged."
+      ],
+      "impact": "Paying daily dining and tuk-tuk fares via KHQR in KHR at ~4,080+ KHR/USD captures ~2% better value than paying cash USD at a flat 4,000 KHR street rate."
+    },
+    "ko": {
+      "title": "2027년 새해 USD/KHR 환율 4,082리엘대 출발…연말 리엘 유동성 반영",
+      "bullets": [
+        "2027년 1월 1일 국제 외환 기준 USD/KHR 환율이 4,081.79리엘로 출발하며 12월 초(3,950리엘대) 대비 약 3.3% 상승했습니다.",
+        "프놈펜 시중은행(ABA 등)은 매입 4,073 / 매도 4,098리엘의 좁은 스프레드를 유지하는 반면, 일반 상점 현금 결제는 여전히 4,000~4,100리엘로 계산하는 경우가 많습니다.",
+        "달러로 급여·생활비를 보유한 교민과 여행자 입장에서는 달러당 받을 수 있는 리엘 금액이 소폭 늘어난 셈입니다."
+      ],
+      "impact": "길거리·식당에서 현금 달러(4,000리엘 적용) 대신 KHQR 리엘 계좌(약 4,080리엘대 환전)로 결제하면 일상 생활비를 약 2% 절약할 수 있습니다."
+    },
+    "zh": {
+      "title": "2027年开年美元兑瑞尔站上4,082瑞尔关口，KHQR扫码支付更具汇率优势",
+      "bullets": [
+        "2027年1月1日国际外汇基准显示美元兑柬埔寨瑞尔报4,081.79瑞尔，较12月初的3,950瑞尔上涨约3.3%。",
+        "金边主流商业银行（如ABA）挂牌点差稳定在4,073—4,098瑞尔，而部分街头商户现金找零仍按4,000瑞尔折算。",
+        "持有美元收入的外籍人士与旅客在本地兑换瑞尔的购买力小幅提升。"
+      ],
+      "impact": "日常餐饮与出行优先使用KHQR瑞尔扫码（按银行~4,080汇率折算），比直接付美元现金（按4,000算）可省约2%。"
+    },
+    "km": {
+      "title": "អត្រាប្តូរប្រាក់ដុល្លារ-រៀលបើកឆ្នាំ ២០២៧ នៅកម្រិតប្រមាណ ៤,០៨២ រៀល",
+      "bullets": [
+        "នៅថ្ងៃទី ១ មករា ២០២៧ អត្រាដុល្លារ-រៀលស្ថិតនៅ ៤,០៨១.៧៩ រៀល កើនប្រមាណ ៣.៣% ធៀបនឹងដើមខែធ្នូ។",
+        "ធនាគារពាណិជ្ជនៅភ្នំពេញរក្សាអត្រាប្រមាណ ៤,០៧៣ ដល់ ៤,០៩៨ រៀលក្នុងមួយដុល្លារ។",
+        "ការទូទាត់តាម KHQR ជាប្រាក់រៀលជួយឱ្យអ្នកប្រើប្រាស់ទទួលបានអត្រាត្រឹមត្រូវតាមទីផ្សារ។"
+      ],
+      "impact": "ការប្រើប្រាស់ KHQR ជាប្រាក់រៀលជួយសន្សំប្រមាណ ២% ធៀបនឹងការបង់សាច់ប្រាក់ដុល្លារនៅហាងដែលគិត ៤,០០០ រៀល។"
+    }
+  },
+  {
     "id": "news-nbc-cyberattack-liability-2026",
     "category": "cambodia",
     "date": "2026-12-30",
