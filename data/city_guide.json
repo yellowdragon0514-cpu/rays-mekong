@@ -4082,5 +4082,130 @@
     "km": {
       "desc": "សណ្ឋាគារផ្កាយ ៤ នៅផ្លូវ ២៤០ មានអាងហែលទឹកលើដំបូល ស្ប៉ា និងកន្លែងហាត់ប្រាណ (ពិន្ទុ ៤.៦/៥)។"
     }
+  },
+  {
+    "id": "cg-spa-cholsa",
+    "type": "spa",
+    "area": "Toul Tom Poung",
+    "name": "Cholsa Spa Phnom Penh",
+    "hours": "10:00-23:00",
+    "price": "$$",
+    "address": "35 Street 478, Toul Tom Poung, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5356,104.9182",
+    "image": "assets/guide-spa.jpg",
+    "lat": 11.5356,
+    "lng": 104.9182,
+    "en": {
+      "desc": "Boutique Toul Tom Poung day spa (4.6/5, 353 reviews) offering Khmer & oil massages ($16–$45), Japanese head spa, and private steam & jacuzzi."
+    },
+    "ko": {
+      "desc": "러시안마켓(TTP) 478번가의 부티크 스파(평점 4.6). 크메르·오일 마사지($16~45)와 일본식 헤드 스파, 프라이빗 스팀·자쿠지($15/시간)로 인기입니다."
+    },
+    "zh": {
+      "desc": "俄罗斯市场（TTP）478街精品水疗馆（评分4.6/5），提供高棉/精油按摩、日式头疗及高性价比私密桑拿按摩浴缸。"
+    },
+    "km": {
+      "desc": "ស្ប៉ាប៊ូទិកនៅទួលទំពូង ផ្លូវ ៤៧៨ មានសេវាម៉ាស្សាខ្មែរ ស្ប៉ាក្បាលជប៉ុន និងបន្ទប់ស្ទីមឯកជន (ពិន្ទុ ៤.៦/៥)។"
+    }
+  },
+  {
+    "id": "cg-spa-borebrowat",
+    "type": "spa",
+    "area": "BKK1",
+    "name": "BoreBrowat SPA",
+    "hours": "09:00-23:00",
+    "price": "$$",
+    "address": "08 Street 306, BKK1, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5528,104.9251",
+    "image": "assets/guide-spa.jpg",
+    "lat": 11.5528,
+    "lng": 104.9251,
+    "en": {
+      "desc": "Highly rated BKK1 traditional Khmer spa (4.6/5, 255 reviews) welcoming guests with palm juice and offering full body scrub and massage packages."
+    },
+    "ko": {
+      "desc": "BKK1 306번가의 전통 크메르 스파(평점 4.6). 웰컴 팜주스와 함께 바디 스크럽·마사지·페이셜 패키지 만족도가 높습니다."
+    },
+    "zh": {
+      "desc": "位于BKK1 306街的高口碑高棉传统水疗（评分4.6/5），以棕榈汁迎宾及全身磨砂按摩套餐备受好评。"
+    },
+    "km": {
+      "desc": "ស្ប៉ាបែបប្រពៃណីខ្មែរនៅ BKK1 ផ្លូវ ៣០៦ មានភេសជ្ជៈទឹកត្នោតស្វាគមន៍ និងសេវាម៉ាស្សាពេញលេញ (ពិន្ទុ ៤.៦/៥)។"
+    }
+  },
+  {
+    "id": "cg-spa-souna",
+    "type": "spa",
+    "area": "Daun Penh",
+    "name": "Souna Spa",
+    "hours": "10:00-23:30",
+    "price": "$$",
+    "address": "3 Neary Klahan (St. 84), Daun Penh, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5764,104.9188",
+    "image": "assets/guide-spa.jpg",
+    "lat": 11.5764,
+    "lng": 104.9188,
+    "en": {
+      "desc": "Clean, friendly Daun Penh neighborhood spa (4.8/5, 128 reviews) open until 11:30 PM with solid Khmer and oil treatments at fair prices."
+    },
+    "ko": {
+      "desc": "다운펜 84번가의 깔끔한 로컬 스파(평점 4.8). 밤 11시 30분까지 운영해 늦은 저녁에도 합리적인 가격에 마사지를 받기 좋습니다."
+    },
+    "zh": {
+      "desc": "隆边区84街高评分社区水疗（评分4.8/5），营业至深夜23:30，性价比高且手法扎实。"
+    },
+    "km": {
+      "desc": "ស្ប៉ាស្អាត និងតម្លៃសមរម្យនៅដូនពេញ ផ្លូវ ៨៤ បើកដល់ម៉ោង ១១:៣០ យប់ (ពិន្ទុ ៤.៨/៥)។"
+    }
+  },
+  {
+    "id": "cg-spa-tath-nika",
+    "type": "spa",
+    "area": "BKK2",
+    "name": "Tath Nika Shiatsu & Anma Massage",
+    "hours": "08:30-21:00",
+    "price": "$",
+    "address": "75D Street 95, BKK2, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5472,104.9195",
+    "image": "assets/guide-spa.jpg",
+    "lat": 11.5472,
+    "lng": 104.9195,
+    "en": {
+      "desc": "Renowned social-enterprise blind massage center (formerly Nika's Seeing Hands, 4.6/5, 337 reviews) offering therapeutic shiatsu from ~$8/hr."
+    },
+    "ko": {
+      "desc": "BKK2 95번가의 유명한 시각장애인 지압·안마 전문 센터(평점 4.6, 리뷰 337건). 시간당 약 $8의 합리적 가격과 탄탄한 치료형 지압 실력으로 정평이 나 있습니다."
+    },
+    "zh": {
+      "desc": "BKK2 95街知名盲人指压按摩中心（评分4.6/5，337条评价），约8美元/小时的专业理疗手法广受常驻人士推崇。"
+    },
+    "km": {
+      "desc": "មជ្ឈមណ្ឌលម៉ាស្សាជនពិការភ្នែកដ៏ល្បីនៅ BKK2 ផ្លូវ ៩៥ មានជំនាញច្បាស់លាស់ និងតម្លៃសមរម្យប្រមាណ $8/ម៉ោង។"
+    }
+  },
+  {
+    "id": "cg-cafe-deroyce-tk",
+    "type": "cafe",
+    "area": "Toul Kork",
+    "name": "De.Royce Cafe",
+    "hours": "10:00-22:00",
+    "price": "$$",
+    "address": "Street 347, Toul Kork, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5742,104.8975",
+    "image": "assets/guide-cafe.jpg",
+    "lat": 11.5742,
+    "lng": 104.8975,
+    "en": {
+      "desc": "Minimalist Toul Kork cafe & lounge (4.4/5) praised for Spanish lattes, tiramisu, croffles, and calm greenery-accented indoor seating."
+    },
+    "ko": {
+      "desc": "툴콕 347번가의 미니멀 감성 카페(평점 4.4). 아이스 스패니시 라떼와 티라미수·크로플로 작업이나 모임하기 좋은 곳입니다."
+    },
+    "zh": {
+      "desc": "堆谷区347街极简绿植风咖啡馆（评分4.4/5），主打冰西班牙拿铁、提拉米苏与可颂松饼，环境安静舒适。"
+    },
+    "km": {
+      "desc": "ហាងកាហ្វេរចនាបថទំនើបនៅទួលគោក ផ្លូវ ៣៤៧ ល្បីខាងកាហ្វេ Spanish Latte និងបង្អែម Tiramisu។"
+    }
   }
 ]

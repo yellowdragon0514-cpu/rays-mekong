@@ -5054,5 +5054,59 @@
     "km": {
       "desc": "ភោជនីយដ្ឋានបារាំងជាន់ទី ៥ ក្បែរវត្តភ្នំ មានម្ហូបសមុទ្រប្រចាំថ្ងៃ និងតន្ត្រី Jazz ផ្ទាល់។"
     }
+  },
+  {
+    "id": "battambangs-house-tk",
+    "cuisine": "khmer",
+    "name": "Battambang's House",
+    "rating": "4.0",
+    "reviews": "494",
+    "address": "House 8, Street 548, Toul Kork, Phnom Penh",
+    "hours": "Mon-Sun: 11AM - 9PM",
+    "phone": "012 542 562",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5768,104.8962",
+    "image": "assets/food-khmer.jpg",
+    "area": "Toul Kork",
+    "lat": 11.5768,
+    "lng": 104.8962,
+    "en": {
+      "desc": "Well-loved Toul Kork Khmer restaurant serving traditional Battambang-style regional dishes and family-style Cambodian classics."
+    },
+    "ko": {
+      "desc": "툴콕(Toul Kork) 548번가의 인기 크메르 전통 식당. 바탐방 지역 특색 요리와 가족 단위 크메르 가정식을 합리적인 가격에 즐길 수 있습니다."
+    },
+    "zh": {
+      "desc": "位于堆谷区（Toul Kork）548街的人气高棉风味餐厅，主打地道马德望特色菜与高棉家庭料理。"
+    },
+    "km": {
+      "desc": "ភោជនីយដ្ឋានម្ហូបខ្មែររសជាតិដើមបាត់ដំបងដ៏ល្បីនៅទួលគោក ផ្លូវ ៥៤៨។"
+    }
+  },
+  {
+    "id": "ancle-hai-hotpot-tk",
+    "cuisine": "chinese",
+    "name": "Ancle Hai Hotpot",
+    "rating": "4.8",
+    "reviews": "1225",
+    "address": "152 Street 257, Toul Kork, Phnom Penh",
+    "hours": "Mon-Sun: 11AM - 10PM",
+    "phone": "070 991 186",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5692,104.8948",
+    "image": "assets/food-chinese.jpg",
+    "area": "Toul Kork",
+    "lat": 11.5692,
+    "lng": 104.8948,
+    "en": {
+      "desc": "Top-rated Toul Kork hotpot favorite (4.8/5 from 1,225 reviews) known for rich broths, fresh seafood, and generous group platters."
+    },
+    "ko": {
+      "desc": "리뷰 1,225건·평점 4.8의 툴콕 인기 훠궈·샤부샤부 전문점. 깊은 육수와 신선한 해산물·고기 구성으로 현지인 단체 모임에 인기입니다."
+    },
+    "zh": {
+      "desc": "堆谷区超高口碑火锅店（1,225条评价获4.8高分），汤底浓郁、海鲜食材新鲜，适合朋友聚餐。"
+    },
+    "km": {
+      "desc": "ហាងស៊ុបដ៏ល្បីនៅទួលគោក ផ្លូវ ២៥៧ ទទួលបានពិន្ទុ ៤.៨/៥ ពីការវាយតម្លៃជាង ១,២០០ នាក់។"
+    }
   }
 ]
