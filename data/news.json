@@ -1,5 +1,47 @@
 [
   {
+    "id": "news-gyeongju-official-bail-release-2027",
+    "category": "cambodia",
+    "date": "2027-01-01",
+    "source": "Korea · Cambodia / Yonhap · Hankyoreh · Khmer Times · Kiripost",
+    "en": {
+      "title": "Gyeongju City Official & Interpreter Released on Bail in Cambodia After 18 Days Amid Debate in Both Countries",
+      "bullets": [
+        "A Gyeongju municipal official and a Korean interpreter detained in Phnom Penh since Dec 13 over seasonal worker departure procedures were released on bail on Dec 31 (4 PM & 5 PM local time) and will face trial without detention.",
+        "In South Korea, initial concerns over harsh enforcement shifted toward criticism of municipal vetting gaps and a 12-day disclosure delay, prompting calls to overhaul local seasonal-worker recruitment.",
+        "In Cambodia, authorities emphasized evidence-based law enforcement and citizen protection following recent overseas job-scam cases, while still welcoming official government-approved seasonal worker cooperation."
+      ],
+      "impact": "Korean municipalities, agencies, and expat firms handling cross-border labor must strictly use MLVT-approved official channels to avoid severe legal risks in 2027."
+    },
+    "ko": {
+      "title": "캄보디아 구금 경주시 공무원·통역사 18일 만에 보석 석방…한·캄 양국 민심과 제도 개편 여론 확산",
+      "bullets": [
+        "캄보디아 계절근로자 출국 문제를 해결하러 현지를 찾았다가 12월 13일 구금됐던 경주시 소속 공무원과 협력업체 통역사가 12월 31일 오후 보석(불구속 전환)으로 석방됐습니다.",
+        "한국에서는 초기 과잉 대응 우려에서 지자체 업체 검증 부실·12일 비공개 논란에 대한 비판으로 기류가 바뀌며 계절근로자 제도 개편 요구가 커지고 있습니다.",
+        "캄보디아에서는 최근 해외 취업 사기 사건 직후라 '공직 신분보다 증거·자국민 보호 우선' 여론이 강하며, 민간 중개 대신 노동부(MLVT) 승인 공식 절차 준수를 강조하고 있습니다."
+      ],
+      "impact": "캄보디아와 인력·출장 교류를 진행하는 한국 지자체와 기업은 민간 브로커를 배제하고 양국 정부 공식 승인 절차를 사전 점검해야 합니다."
+    },
+    "zh": {
+      "title": "韩国庆州市公务员及翻译在柬埔寨羁押18天后获保释，引发韩柬两国民意热议",
+      "bullets": [
+        "因赴柬协调季节性劳工出境事宜于12月13日被拘的庆州市公务员及韩籍翻译，已于12月31日下午获柬埔寨法院批准保释，将在不拘留状态下接受审理。",
+        "韩国国内舆论从最初质疑执法过严转向批评地方政府审核疏漏与隐瞒12天，呼吁全面整顿季节性劳工外包制度。",
+        "柬埔寨方面受近期海外务工骗局影响，强调“依法凭证据办案、保护本国公民”，同时呼吁严格通过柬劳动部（MLVT）官方渠道开展合法劳务合作。"
+      ],
+      "impact": "涉柬劳务与跨国派遣机构在2027年须严守官方审批流程，杜绝未经许可的私人中介介入。"
+    },
+    "km": {
+      "title": "មន្ត្រីក្រុង Gyeongju កូរ៉េខាងត្បូង និងអ្នកបកប្រែ ត្រូវបានដោះលែងឱ្យនៅក្រៅឃុំបណ្តោះអាសន្នក្រោយឃុំខ្លួន ១៨ ថ្ងៃ",
+      "bullets": [
+        "មន្ត្រីក្រុង Gyeongju និងអ្នកបកប្រែកូរ៉េ ២ នាក់ ដែលត្រូវបានឃុំខ្លួនកាលពីថ្ងៃទី ១៣ ធ្នូ ត្រូវបានតុលាការកម្ពុជាសម្រេចដោះលែងឱ្យនៅក្រៅឃុំនៅថ្ងៃទី ៣១ ធ្នូ។",
+        "នៅកូរ៉េខាងត្បូង សាធារណជនបង្ហាញការធូរស្បើយ តែក៏រិះគន់ការត្រួតពិនិត្យក្រុមហ៊ុនមិនគ្រប់គ្រាន់របស់អាជ្ញាធរមូលដ្ឋាន។",
+        "នៅកម្ពុជា អាជ្ញាធរ និងប្រជាពលរដ្ឋសង្កត់ធ្ងន់លើការការពារពលករពីការជ្រើសរើសខុសច្បាប់ និងការអនុវត្តតាមនីតិវិធីផ្លូវការរបស់ក្រសួងការងារ។"
+      ],
+      "impact": "កិច្ចសហប្រតិបត្តិការពលករតាមរដូវកម្ពុជា-កូរ៉េត្រូវតែអនុវត្តតាមបណ្តាញផ្លូវការរបស់រដ្ឋាភិបាលទាំងពីរ។"
+    }
+  },
+  {
     "id": "news-cambodia-tourism-recovery-2027",
     "category": "travel",
     "date": "2027-01-01",
