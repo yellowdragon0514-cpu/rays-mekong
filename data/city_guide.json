@@ -4282,5 +4282,130 @@
     "km": {
       "desc": "ហាងនំផាយ និងកាហ្វេ A.Pont Pie នៅកែងផ្លូវ ៣៦០ និង ៥៧ BKK1 (ពិន្ទុ ៤.៥/៥)។"
     }
+  },
+  {
+    "id": "cg-bar-up-by-kvl-riverside",
+    "type": "bar",
+    "area": "Riverside",
+    "name": "UP by KVL Rooftop Bar",
+    "hours": "16:00-00:00",
+    "price": "$$$",
+    "address": "Hotel KVL, 379 Preah Sisowath Quay, Daun Penh, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5688,104.9301",
+    "image": "assets/guide-bar.jpg",
+    "lat": 11.5688,
+    "lng": 104.9301,
+    "en": {
+      "desc": "Chic rooftop cocktail bar atop Hotel KVL on Sisowath Quay (4.8/5) with panoramic views over the Tonle Sap River and Royal Palace—ideal for golden-hour sundowners."
+    },
+    "ko": {
+      "desc": "시소왓 키 호텔 KVL 루프탑의 세련된 칵테일 바(4.8/5). 톤레삽 강과 왕궁이 한눈에 내려다보이는 프놈펜 대표 선셋 명소입니다."
+    },
+    "zh": {
+      "desc": "位于西索瓦码头KVL酒店顶层的时尚天台鸡尾酒吧（4.8/5），俯瞰洞里萨河与皇宫日落全景，氛围绝佳。"
+    },
+    "km": {
+      "desc": "បារលើដំបូលដ៏ប្រណីតនៅសណ្ឋាគារ KVL មាត់ទន្លេស៊ីសុវត្ថិ មានទេសភាពទន្លេ និងព្រះបរមរាជវាំងដ៏ស្រស់ស្អាត។"
+    }
+  },
+  {
+    "id": "cg-rest-umakai-bold-izakaya",
+    "type": "restaurant",
+    "area": "Daun Penh",
+    "name": "UMAKAI! Bold Izakaya",
+    "hours": "11:00-22:00 (Closed Sun)",
+    "price": "$$",
+    "address": "Shop #6, TRIBE Building, Corner St. 1 & St. 94, Post Office Square, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5761,104.9254",
+    "image": "assets/guide-restaurant.jpg",
+    "lat": 11.5761,
+    "lng": 104.9254,
+    "en": {
+      "desc": "Lively modern Japanese izakaya at Post Office Square (4.6/5) popular for shareable grilled skewers, bold small plates, highballs, and relaxed after-work dining."
+    },
+    "ko": {
+      "desc": "프놈펜 포스트오피스 스퀘어 TRIBE 빌딩의 모던 일본식 이자카야(4.6/5). 꼬치구이·안주류와 하이볼이 깔끔해 퇴근 후 모임으로 인기입니다."
+    },
+    "zh": {
+      "desc": "位于邮局广场TRIBE大楼的摩登日式居酒屋（4.6/5），以炭烤串烧、精致下酒菜与嗨棒闻名，适合下班小聚。"
+    },
+    "km": {
+      "desc": "ភោជនីយដ្ឋានជប៉ុន Izakaya ទំនើបនៅអគារ TRIBE ក្បែរប្រៃសណីយ៍ ល្បីខាងម្ហូបអាំង និងភេសជ្ជៈជប៉ុន។"
+    }
+  },
+  {
+    "id": "cg-rest-umago-neo-shokudo",
+    "type": "restaurant",
+    "area": "Daun Penh",
+    "name": "UMA!GO Neo Shokudo",
+    "hours": "11:00-22:00 (Closed Sun)",
+    "price": "$$",
+    "address": "47 Corner St. 94, Post Office Square, Daun Penh, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5760,104.9256",
+    "image": "assets/guide-restaurant.jpg",
+    "lat": 11.576,
+    "lng": 104.9256,
+    "en": {
+      "desc": "Highly rated modern Japanese casual diner (4.9/5) at Post Office Square serving hearty Japanese set meals, rice bowls, and comfort dishes in a crisp contemporary space."
+    },
+    "ko": {
+      "desc": "포스트오피스 스퀘어의 높은 평점(4.9/5) 모던 일본식 가정식당(네오 쇼쿠도). 든든한 일본 정식과 덮밥 메뉴를 깔끔한 분위기에서 즐길 수 있습니다."
+    },
+    "zh": {
+      "desc": "邮局广场高分现代日式食堂（4.9/5），主打分量扎实的日式定食与盖饭，环境明快整洁。"
+    },
+    "km": {
+      "desc": "ភោជនីយដ្ឋានអាហារឈុតជប៉ុនបែបទំនើបនៅក្បែរប្រៃសណីយ៍ ទទួលបានពិន្ទុខ្ពស់សម្រាប់រសជាតិ និងសេវាកម្ម។"
+    }
+  },
+  {
+    "id": "cg-rest-koko-steakhouse-daun-penh",
+    "type": "restaurant",
+    "area": "Daun Penh",
+    "name": "KoKo Steakhouse",
+    "hours": "17:00-23:00",
+    "price": "$$$",
+    "address": "47 Corner St. 94, Near Post Office Square, Daun Penh, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5759,104.9253",
+    "image": "assets/guide-restaurant.jpg",
+    "lat": 11.5759,
+    "lng": 104.9253,
+    "en": {
+      "desc": "Contemporary steakhouse near Post Office Square (4.7/5) pairing premium grilled steaks with subtle Asian-fusion sides, curated wines, and signature cocktails."
+    },
+    "ko": {
+      "desc": "다운펜 포스트오피스 스퀘어 인근 모던 스테이크하우스(4.7/5). 프리미엄 스테이크에 아시안 퓨전 사이드·와인·시그니처 칵테일을 곁들여 즐길 수 있습니다."
+    },
+    "zh": {
+      "desc": "邮局广场附近的现代牛排馆（4.7/5），精选高品质牛排搭配亚洲融合配菜、精品葡萄酒与特调鸡尾酒。"
+    },
+    "km": {
+      "desc": "ហាងស្តេកទំនើបក្បែរប្រៃសណីយ៍ដូនពេញ ល្បីខាងសាច់គោអាំងគុណភាពខ្ពស់ ស្រាក្រហម និងកוקតែល។"
+    }
+  },
+  {
+    "id": "cg-cafe-emma-coffee-daun-penh",
+    "type": "cafe",
+    "area": "Daun Penh",
+    "name": "Emma Coffee & Memories",
+    "hours": "07:00-19:00",
+    "price": "$",
+    "address": "Street 144, Daun Penh, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5701,104.9285",
+    "image": "assets/guide-cafe.jpg",
+    "lat": 11.5701,
+    "lng": 104.9285,
+    "en": {
+      "desc": "Cozy neighborhood coffee shop on Street 144 in Daun Penh offering handcrafted espresso drinks, iced lattes, and a quiet, slow-paced corner near the riverfront."
+    },
+    "ko": {
+      "desc": "다운펜 144번가의 아늑한 로컬 감성 카페. 리버사이드 산책 중 잠시 쉬어가며 핸드드립·아이스 라떼를 여유롭게 즐기기 좋은 공간입니다."
+    },
+    "zh": {
+      "desc": "藏身隆边区144街的温馨街角咖啡馆，靠近河畔，适合放慢脚步品尝手冲与冰拿铁。"
+    },
+    "km": {
+      "desc": "ហាងកាហ្វេដ៏កក់ក្តៅនៅផ្លូវ ១៤៤ ខណ្ឌដូនពេញ សមស្របសម្រាប់ការសម្រាក និងពិសាកាហ្វេជិតមាត់ទន្លេ។"
+    }
   }
 ]

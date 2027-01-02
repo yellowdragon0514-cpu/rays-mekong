@@ -1,5 +1,341 @@
 [
   {
+    "id": "news-apd-bank-resumes-payouts-jan-5-2027",
+    "category": "economy",
+    "date": "2027-01-02",
+    "source": "Cambodia / Kiripost",
+    "en": {
+      "title": "APD Bank to Resume Depositor Payouts on January 5, Expects $200M from Asset Sales",
+      "bullets": [
+        "Asia-Pacific Development (APD) Bank announced it will resume depositor payouts starting Monday, January 5, 2027.",
+        "The bank expects to raise roughly $200 million through planned asset sales to reinforce liquidity and meet customer obligations.",
+        "The timeline provides closely watched relief for Cambodian depositors following recent banking-sector restructuring headlines."
+      ],
+      "impact": "Confirmed January 5 payout resumption helps calm local depositor nerves in Phnom Penh alongside central-bank oversight."
+    },
+    "ko": {
+      "title": "APD은행, 1월 5일 예금주 지급 재개…자산 매각 통해 2억 달러 확보 추진",
+      "bullets": [
+        "캄보디아 APD은행(Asia-Pacific Development Bank)이 2027년 1월 5일(월)부터 예금주 지급을 재개한다고 밝혔습니다.",
+        "은행 측은 유동성 보강과 예금 상환을 위해 자산 매각으로 약 2억 달러를 확보할 수 있을 것으로 전망했습니다.",
+        "최근 치프은행 임시관리 연장 등 은행권 재편 소식이 이어진 가운데 현지 예금주들의 이목이 집중되고 있습니다."
+      ],
+      "impact": "1월 5일 지급 재개 일정이 공식화되면서 프놈펜 금융권 예금주들의 불안 심리를 일부 진정시키는 계기가 될 전망입니다."
+    },
+    "zh": {
+      "title": "柬埔寨APD银行将于1月5日恢复储户兑付，预计通过资产出售回笼2亿美元",
+      "bullets": [
+        "亚太发展银行（APD Bank）宣布将于2027年1月5日（周一）起恢复向储户兑付资金。",
+        "该行预计通过资产出售筹集约2亿美元，以补充流动性并履行兑付义务。",
+        "在近期柬埔寨银行业重组消息频传的背景下，此举备受本地储户与企业关注。"
+      ],
+      "impact": "明确1月5日恢复兑付时间表，有助于在央行监管框架下稳定金边金融市场情绪。"
+    },
+    "km": {
+      "title": "ធនាគារ APD នឹងបន្តការទូទាត់ជូនអតិថិជននៅថ្ងៃទី ៥ មករា ដោយរំពឹងទទួលបាន ២០០ លានដុល្លារពីការលក់ទ្រព្យ",
+      "bullets": [
+        "ធនាគារ APD បានប្រកាសថានឹងចាប់ផ្តើមបន្តការទូទាត់ជូនអ្នកដាក់ប្រាក់ចាប់ពីថ្ងៃចន្ទ ទី៥ មករា ២០២៧។",
+        "ធនាគាររំពឹងថានឹងទទួលបានប្រមាណ ២០០ លានដុល្លារតាមរយៈការលក់ទ្រព្យសកម្មដើម្បីពង្រឹងសាច់ប្រាក់ងាយស្រួល។",
+        "ដំណឹងនេះផ្តល់ភាពធូរស្រាលដល់អតិថិជនធនាគារនៅរាជធានីភ្នំពេញ។"
+      ],
+      "impact": "ការកំណត់ថ្ងៃទូទាត់ច្បាស់លាស់ជួយពង្រឹងទំនុកចិត្តក្នុងវិស័យធនាគារកម្ពុជានាដើមឆ្នាំ ២០២៧។"
+    }
+  },
+  {
+    "id": "news-pochentong-public-park-upgrades-state-ownership-2027",
+    "category": "cambodia",
+    "date": "2027-01-02",
+    "source": "Cambodia / Kiripost",
+    "en": {
+      "title": "PM Unveils Upgrades and Permanent State-Ownership Pledge for Pochentong Public Park",
+      "bullets": [
+        "Prime Minister Hun Manet unveiled plans to upgrade Pochentong Public Park in Phnom Penh while pledging it will remain permanently under state ownership.",
+        "The pledge directly addresses recurring urban rumors and public concerns over the potential privatization of scarce green spaces in the capital.",
+        "Upgrades aim to deliver safer walking paths, shaded greenery, and family-friendly recreation for western Phnom Penh residents."
+      ],
+      "impact": "Protecting large public parks as permanent state assets responds directly to growing Phnom Penh citizen demand for livable urban greenery."
+    },
+    "ko": {
+      "title": "훈 마넷 총리, '포첸통 공원 국유지 영구 보존 및 대규모 리모델링' 공식 약속",
+      "bullets": [
+        "훈 마넷 캄보디아 총리가 프놈펜 포첸통 공원의 전면 업그레이드 계획을 공개하며 해당 부지를 영구 국유지로 보존하겠다고 약속했습니다.",
+        "도심 녹지 사유화 우려와 개발 소문을 정면으로 불식시키며 프놈펜 시민들의 높은 호응을 얻었습니다.",
+        "보행로 정비와 그늘 녹지 확충을 통해 프놈펜 서부 주민들의 대표 휴식 공간으로 재탄생할 예정입니다."
+      ],
+      "impact": "고층 개발이 빠른 프놈펜에서 대형 공공 공원의 영구 보존 선언은 도심 주거 환경과 시민 만족도에 큰 의미를 갖습니다."
+    },
+    "zh": {
+      "title": "洪玛奈首相承诺波成东公园永久保持国有并启动全面升级改造",
+      "bullets": [
+        "柬埔寨首相洪玛奈公布金边波成东公共公园升级计划，并郑重承诺该公园将永久归属国有。",
+        "此举正面回应了市民对金边稀缺城市绿地可能被商业开发或私有化的担忧。",
+        "改造将完善步行道、绿化遮阴与家庭休闲设施，惠及金边西部大片社区。"
+      ],
+      "impact": "在金边高速城市化进程中，明确永久保留大型公共绿地回应了本地居民对宜居环境的强烈期待。"
+    },
+    "km": {
+      "title": "នាយករដ្ឋមន្ត្រីប្រកាសកែលម្អសួនច្បារពោធិ៍ចិនតុង និងប្តេជ្ញារក្សាជាកម្មសិទ្ធិរដ្ឋជារៀងរហូត",
+      "bullets": [
+        "សម្តេចធិបតី ហ៊ុន ម៉ាណែត បានប្រកាសផែនការកែលម្អសួនច្បារសាធារណៈពោធិ៍ចិនតុង និងធានារក្សាទុកជាទ្រព្យសម្បត្តិរដ្ឋ។",
+        "ការប្តេជ្ញានេះជួយបំបាត់កង្វល់សាធារណៈអំពីការបាត់បង់ទីធ្លាបៃតងក្នុងរាជធានីភ្នំពេញ។",
+        "ការកែលម្អនឹងបន្ថែមផ្លូវដើរ ម្លប់ឈើ និងកន្លែងហាត់ប្រាណសម្រាប់គ្រួសារ។"
+      ],
+      "impact": "ការការពារសួនច្បារសាធារណៈបង្កើនគុណភាពជីវិតរបស់ប្រជាពលរដ្ឋនៅភ្នំពេញ។"
+    }
+  },
+  {
+    "id": "news-cambodia-jan-2-fuel-prices-edc-outages-2027",
+    "category": "cambodia",
+    "date": "2027-01-02",
+    "source": "Cambodia / Khmer Times",
+    "en": {
+      "title": "Commerce Ministry Announces Early-January Fuel Prices; EDC Schedules Jan 2–3 Phnom Penh Power Cuts",
+      "bullets": [
+        "Cambodia's Ministry of Commerce issued its updated early-January 2027 retail fuel price schedule for petrol and diesel nationwide.",
+        "Separately, Electricité du Cambodge (EDC) announced two days of scheduled daytime power interruptions on Jan 2–3 across select Phnom Penh districts for line relocations and road-widening works.",
+        "Meanwhile, MOWRAM forecast dry weekend weather through January 4 with coastal highs reaching 33°C."
+      ],
+      "impact": "Phnom Penh commuters and businesses should check district EDC outage notices this weekend and factor in updated early-January fuel pricing."
+    },
+    "ko": {
+      "title": "캄보디아 상무부 1월 초 신규 유가 고시 & EDC 1월 2~3일 프놈펜 구역별 정전 안내",
+      "bullets": [
+        "캄보디아 상무부가 2027년 1월 초 적용되는 전국 휘발유·경유 신규 소매 기준 유가를 고시했습니다.",
+        "캄보디아 전력청(EDC)은 도로 확장 및 전선 이설·장비 교체를 위해 1월 2~3일 주말 동안 프놈펜 일부 상깟(Sangkat) 구역의 계획 정전을 공지했습니다.",
+        "기상 당국(MOWRAM)은 1월 4일까지 전국이 대체로 맑고 건조하며 해안 지역 낮 최고기온이 33℃까지 오를 것으로 예보했습니다."
+      ],
+      "impact": "프놈펜 거주자와 매장은 이번 주말 구역별 EDC 정전 일정을 미리 확인하고 발전기·업무 일정을 조정하는 것이 좋습니다."
+    },
+    "zh": {
+      "title": "柬埔寨商业部公布1月初最新油价，EDC通知1月2日至3日金边部分片区计划停电",
+      "bullets": [
+        "柬埔寨商业部发布2027年1月初全国汽油与柴油最新零售指导价。",
+        "柬埔寨电力公司（EDC）通知1月2日至3日因道路拓宽及线路迁移，金边部分分区将实施日间计划停电。",
+        "气象部门预报1月2日至4日全国以晴朗干燥天气为主，沿海地区最高气温可达33℃。"
+      ],
+      "impact": "金边居民与商户本周末应留意所在分区EDC停电时段，提前做好用电安排。"
+    },
+    "km": {
+      "title": "ក្រសួងពាណិជ្ជកម្មប្រកាសតម្លៃប្រេងឥន្ធនៈថ្មី និង EDC ជូនដំណឹងពីការផ្អាកចរន្តអគ្គិសនីថ្ងៃទី ២–៣ មករា",
+      "bullets": [
+        "ក្រសួងពាណិជ្ជកម្មបានប្រកាសតម្លៃលក់រាយប្រេងសាំង និងម៉ាស៊ូតសម្រាប់ដើមខែមករា ឆ្នាំ ២០២៧។",
+        "EDC ជូនដំណឹងពីការផ្អាកចរន្តអគ្គិសនីបណ្តោះអាសន្ននៅតាមសង្កាត់មួយចំនួនក្នុងភ្នំពេញថ្ងៃទី ២–៣ មករា ដើម្បីពង្រីកផ្លូវ និងជួសជុលបណ្តាញ។",
+        "ក្រសួងធនធានទឹកព្យាករណ៍ថាអាកាសធាតុនឹងស្ងួត ហើយសីតុណ្ហភាពអាចឡើងដល់ ៣៣ អង្សាសេ។"
+      ],
+      "impact": "ប្រជាពលរដ្ឋ និងអាជីវកម្មនៅភ្នំពេញគួរពិនិត្យកាលវិភាគផ្អាកភ្លើងរបស់ EDC ក្នុងចុងសប្តាហ៍នេះ។"
+    }
+  },
+  {
+    "id": "news-china-reaffirms-funan-techo-canal-support-2027",
+    "category": "economy",
+    "date": "2027-01-02",
+    "source": "Cambodia / Kiripost",
+    "en": {
+      "title": "China Reaffirms Support for Funan Techo Canal Project Amid Regional Border Discussions",
+      "bullets": [
+        "Beijing reaffirmed its backing for Cambodia's flagship Funan Techo Canal inland-waterway project during high-level leadership talks.",
+        "Discussions also addressed maintaining regional stability and peaceful resolution along the Cambodia–Thailand border.",
+        "The 180-kilometer canal remains central to Cambodia's long-term strategy to cut maritime logistics costs and connect the Mekong directly to the Gulf of Thailand."
+      ],
+      "impact": "Renewed Chinese backing reinforces momentum behind Cambodia's largest waterway logistics project entering 2027."
+    },
+    "ko": {
+      "title": "중국, 캄보디아 '푸난 테초 운하(Funan Techo Canal)' 프로젝트 지지 재확인",
+      "bullets": [
+        "중국 지도부가 캄보디아와의 고위급 회담에서 캄보디아의 핵심 메가 인프라 사업인 푸난 테초 운하 프로젝트에 대한 지지를 재확인했습니다.",
+        "양측은 이와 함께 캄보디아–태국 국경 정세 안정과 평화적 해결 방안도 함께 논의했습니다.",
+        "메콩강과 태국만 해안을 잇는 푸난 테초 운하는 캄보디아의 해상 물류비 절감과 수출 경쟁력 강화의 핵심 축으로 꼽힙니다."
+      ],
+      "impact": "중국의 지속적 지지 확인으로 2027년 캄보디아 대형 물류·인프라 투자 심리에 긍정적 신호가 켜졌습니다."
+    },
+    "zh": {
+      "title": "中国重申支持柬埔寨德崇扶南运河项目，双方并就边境稳定交换意见",
+      "bullets": [
+        "中方在高层会谈中重申对柬埔寨标志性基建工程——德崇扶南运河（Funan Techo Canal）项目的坚定支持。",
+        "双方领导人同时就维护地区和平与柬泰边境局势稳定进行了沟通。",
+        "该运河旨在打通湄公河直达泰国湾的内河航运通道，显著降低柬埔寨出口物流成本。"
+      ],
+      "impact": "中方再度明确背书，为2027年柬埔寨大型基建与航运物流板块注入强心剂。"
+    },
+    "km": {
+      "title": "ចិនបញ្ជាក់ការគាំទ្រឡើងវិញលើគម្រោងព្រែកជីកហ្វូណនតេជោ ខណៈថ្នាក់ដឹកនាំពិភាក្សាបញ្ហាព្រំដែន",
+      "bullets": [
+        "ភាគីចិនបានបញ្ជាក់សាជាថ្មីនូវការគាំទ្រចំពោះគម្រោងព្រែកជីកហ្វូណនតេជោរបស់កម្ពុជាក្នុងជំនួបថ្នាក់ដឹកនាំ។",
+        "ភាគីទាំងពីរក៏បានពិភាក្សាអំពីស្ថានភាពព្រំដែន និងការរក្សាសន្តិភាពក្នុងតំបន់ផងដែរ។",
+        "ព្រែកជីកនេះជាគម្រោងយុទ្ធសាស្ត្រសំខាន់ដើម្បីកាត់បន្ថយថ្លៃដឹកជញ្ជូនតាមផ្លូវទឹករបស់កម្ពុជា។"
+      ],
+      "impact": "ការគាំទ្របន្តពីចិនជួយជំរុញសន្ទុះហេដ្ឋារចនាសម្ព័ន្ធដឹកជញ្ជូនទ្រង់ទ្រាយធំរបស់កម្ពុជាក្នុងឆ្នាំ ២០២៧។"
+    }
+  },
+  {
+    "id": "news-cambodia-former-land-minister-im-chhun-lim-85-2027",
+    "category": "cambodia",
+    "date": "2027-01-02",
+    "source": "Cambodia / Kiripost",
+    "en": {
+      "title": "Former Land Minister and Constitutional Council Chief Im Chhun Lim Passes Away at 85",
+      "bullets": [
+        "Veteran Cambodian statesman Im Chhun Lim—former Minister of Land Management, Urban Planning and Construction and former President of the Constitutional Council—has died at age 85.",
+        "Over decades in public office, he helped build Cambodia's modern land administration and titling framework while navigating complex urbanization and land-rights debates.",
+        "Tributes from Cambodian institutions highlight his long role in post-conflict governance and legal infrastructure."
+      ],
+      "impact": "Marks the passing of a key architect of Cambodia's post-war land registry and constitutional institutions."
+    },
+    "ko": {
+      "title": "임 춘 림 전 캄보디아 국토도시건설부 장관 겸 헌법위원회 위원장, 향년 85세로 별세",
+      "bullets": [
+        "캄보디아 국토도시건설부(MLMUPC) 장관과 헌법위원회 위원장을 역임한 원로 정치인 임 춘 림(Im Chhun Lim)이 향년 85세로 별세했습니다.",
+        "고인은 수십 년간 캄보디아의 현대적 토지 행정 및 등기 제도 구축을 이끌었으며, 도시 개발과 토지권 논쟁의 중심에서 굵직한 발자취를 남겼습니다.",
+        "호 남홍 전 부총리에 이어 캄보디아 정계 원로의 별세가 이어지며 현지 정가의 애도가 잇따르고 있습니다."
+      ],
+      "impact": "캄보디아 현대 토지 등기 제도와 헌법 기구의 기틀을 닦은 원로 세대의 퇴장을 상징하는 소식입니다."
+    },
+    "zh": {
+      "title": "柬埔寨前国土规划和建设大臣兼宪法理事会主席任春林逝世，享年85岁",
+      "bullets": [
+        "柬埔寨资深政治家、前国土规划和建设大臣及前宪法理事会主席任春林（Im Chhun Lim）逝世，享年85岁。",
+        "其数十载公职生涯深度参与了柬埔寨现代土地登记与城市规划体系的建立。",
+        "继前副首相贺南洪之后，柬埔寨政坛再失一位战后制度建设元老。"
+      ],
+      "impact": "标志着参与构建柬埔寨现代土地管理与宪政体系的一代资深官员谢幕。"
+    },
+    "km": {
+      "title": "អតីតរដ្ឋមន្ត្រីក្រសួងរៀបចំដែនដី និងអតីតប្រធានក្រុមប្រឹក្សាធម្មនុញ្ញ លោក អ៊ឹម ឈុនលឹម ទទួលមរណភាពក្នុងជន្មាយុ ៨៥ ឆ្នាំ",
+      "bullets": [
+        "ឥស្សរជនជាន់ខ្ពស់កម្ពុជា លោក អ៊ឹម ឈុនលឹម បានទទួលមរណភាពក្នុងជន្មាយុ ៨៥ ឆ្នាំ។",
+        "លោកបានចូលរួមកសាងប្រព័ន្ធគ្រប់គ្រងដីធ្លី និងស្ថាប័នធម្មនុញ្ញរបស់កម្ពុជាអស់រយៈពេលជាច្រើនទសវត្សរ៍។",
+        "ស្ថាប័នជាតិ និងមន្ត្រីជាច្រើនបានចូលរួមរំលែកទុក្ខចំពោះការបាត់បង់ឥស្សរជនរូបនេះ។"
+      ],
+      "impact": "ជាការបាត់បង់ឥស្សរជនជាន់ខ្ពស់ម្នាក់ដែលបានចូលរួមកសាងប្រព័ន្ធរដ្ឋបាលដីធ្លី និងច្បាប់នៅកម្ពុជា។"
+    }
+  },
+  {
+    "id": "news-korea-december-exports-record-141b-chips-2027",
+    "category": "economy",
+    "date": "2027-01-02",
+    "source": "South Korea / Yonhap News",
+    "en": {
+      "title": "South Korea's December Exports Surge to Record $141.3 Billion on Booming Semiconductor Sales",
+      "bullets": [
+        "South Korea's monthly exports hit a record $141.3 billion in December 2026, propelled by surging global demand for AI and memory semiconductors.",
+        "The blockbuster year-end trade reading underscores resilient high-tech manufacturing momentum entering 2027.",
+        "Strong Korean tech exports also support broader Asian supply-chain activity across Southeast Asia."
+      ],
+      "impact": "Record Korean semiconductor export momentum bolsters Asian tech sentiment and regional trade flows into early 2027."
+    },
+    "ko": {
+      "title": "한국 12월 수출, 반도체 초호황 힘입어 사상 최대 1,413억 달러 돌파",
+      "bullets": [
+        "연합뉴스 보도에 따르면 한국의 2026년 12월 월간 수출이 AI·메모리 반도체 판매 급증에 힘입어 사상 최대인 1,413억 달러를 기록했습니다.",
+        "연말 수출 신기록은 2027년 새해에도 한국 첨단 제조업의 강한 수출 동력이 이어지고 있음을 보여줍니다.",
+        "한국의 반도체·IT 수출 호조는 아세안 부품·물류 공급망 전반에도 긍정적 파급 효과를 줍니다."
+      ],
+      "impact": "사상 최대 반도체 수출 실적은 2027년 초 한국 증시와 동남아 역내 IT 공급망 투자 심리에 힘을 실어 줍니다."
+    },
+    "zh": {
+      "title": "受半导体销售创纪录拉动，韩国12月月度出口飙升至1413亿美元新高",
+      "bullets": [
+        "据韩联社报道，得益于AI及存储芯片需求爆发，韩国2026年12月单月出口创下1413亿美元历史新高。",
+        "亮眼的年末外贸数据印证韩国高科技制造业步入2027年依然动能强劲。",
+        "韩国半导体与电子出口走强亦将带动东南亚产业链配套需求。"
+      ],
+      "impact": "韩国芯片出口创纪录提振2027年初亚洲科技股与东盟供应链景气预期。"
+    },
+    "km": {
+      "title": "ការនាំចេញខែធ្នូរបស់កូរ៉េខាងត្បូងឈានដល់កំណត់ត្រា ១៤១.៣ ពាន់លានដុល្លារដោយសារបន្ទះឈីប",
+      "bullets": [
+        "ការនាំចេញប្រចាំខែរបស់កូរ៉េខាងត្បូងក្នុងខែធ្នូ ២០២៦ បានឈានដល់កំណត់ត្រា ១៤១.៣ ពាន់លានដុល្លារ។",
+        "កំណើននេះជំរុញដោយតម្រូវការបន្ទះឈីប AI និងអង្គចងចាំយ៉ាងខ្លាំងនៅលើទីផ្សារសកល។",
+        "សន្ទុះនេះជួយគាំទ្រដល់ខ្សែសង្វាក់ផ្គត់ផ្គង់ឧស្សាហកម្មនៅអាស៊ី និងអាស៊ានផងដែរ។"
+      ],
+      "impact": "កំណើនការនាំចេញបច្ចេកវិទ្យារបស់កូរ៉េផ្តល់សញ្ញាវិជ្ជមានដល់ពាណិជ្ជកម្មក្នុងតំបន់អាស៊ី។"
+    }
+  },
+  {
+    "id": "news-korea-mideast-nationals-safety-18k-2027",
+    "category": "travel",
+    "date": "2027-01-02",
+    "source": "South Korea / Yonhap News",
+    "en": {
+      "title": "South Korea Activates Safety Measures for 18,000 Nationals in Middle East Amid Escalating Tensions",
+      "bullets": [
+        "Seoul convened emergency meetings on January 2 to safeguard roughly 18,000 South Korean nationals residing in the Middle East amid renewed military strikes involving Iran.",
+        "Officials are monitoring flight routes, airspace disruptions, and global oil-price volatility stemming from the escalation.",
+        "Travelers transiting Middle East hubs between Europe and Southeast Asia are advised to check carrier schedules closely."
+      ],
+      "impact": "Heightened Middle East airspace and energy risks could affect transit flights and fuel surcharges across Asia–Europe routes."
+    },
+    "ko": {
+      "title": "한국 정부, 중동 군사 긴장 고조에 교민 1만 8,000명 안전 대책 긴급 가동",
+      "bullets": [
+        "미국·이스라엘의 대이란 타격 등 중동 군사 긴장이 급격히 고조되면서 한국 정부가 1월 2일 긴급 회의를 열고 중동 체류 교민 약 1만 8,000명 보호 대책을 가동했습니다.",
+        "외교·에너지 당국은 현지 영공 통제 가능성과 국제 유가·항공 노선 변동성을 집중 점검하고 있습니다.",
+        "중동 경유 유럽–동남아 항공편을 이용하는 여행객들도 항공사 운항 공지를 실시간으로 확인할 필요가 있습니다."
+      ],
+      "impact": "중동 정세 불안은 국제 유가와 동남아–유럽 경유 항공편 스케줄에 즉각적인 변수로 작용할 수 있습니다."
+    },
+    "zh": {
+      "title": "中东局势升级，韩国紧急启动保护当地约1.8万名本国公民安全预案",
+      "bullets": [
+        "因美以对伊朗展开新一轮打击导致中东局势紧张，韩国政府于1月2日召开紧急会议部署保护约1.8万名在当地韩国公民的安全措施。",
+        "相关部门正密切监测中东领空安全、国际油价波动及航空航线调整。",
+        "经中东枢纽往返欧洲与东南亚的旅客需密切关注航班动态。"
+      ],
+      "impact": "中东局势升温可能短期内推升油价波动并影响亚欧中转航班排班。"
+    },
+    "km": {
+      "title": "កូរ៉េខាងត្បូងបង្កើនវិធានការការពារពលរដ្ឋ ១៨,០០០ នាក់នៅមជ្ឈិមបូព៌ាខណៈភាពតានតឹងកើនឡើង",
+      "bullets": [
+        "រដ្ឋាភិបាលកូរ៉េខាងត្បូងបានបើកកិច្ចប្រជុំបន្ទាន់នៅថ្ងៃទី ២ មករា ដើម្បីធានាសុវត្ថិភាពពលរដ្ឋប្រមាណ ១៨,០០០ នាក់នៅមជ្ឈិមបូព៌ា។",
+        "អាជ្ញាធរកំពុងតាមដានការរំខានផ្លូវអាកាស និងការប្រែប្រួលតម្លៃប្រេងសកល។",
+        "អ្នកដំណើរដែលឆ្លងកាត់មជ្ឈិមបូព៌ារវាងអឺរ៉ុប និងអាស៊ីអាគ្នេយ៍គួរពិនិត្យកាលវិភាគហោះហើរឱ្យបានញឹកញាប់។"
+      ],
+      "impact": "ភាពតានតឹងនៅមជ្ឈិមបូព៌ាអាចប៉ះពាល់ដល់តម្លៃប្រេង និងជើងហោះហើរអន្តរជាតិ។"
+    }
+  },
+  {
+    "id": "news-singapore-asean-2027-chairmanship-60th-anniversary",
+    "category": "economy",
+    "date": "2027-01-02",
+    "source": "ASEAN / Singapore · ThinkChina",
+    "en": {
+      "title": "Singapore Assumes 2027 ASEAN Chairmanship for Bloc's 60th Anniversary — Digital & Power Grid Focus",
+      "bullets": [
+        "Singapore officially assumed the 2027 ASEAN Chairmanship on January 1, marking the regional bloc's 60th anniversary under the theme 'Deeper Integration, Wider Partnerships.'",
+        "Top economic priorities include advancing the ASEAN Digital Economy Framework Agreement (DEFA) and the cross-border ASEAN Power Grid (APG).",
+        "For Cambodia and Mekong economies, deeper digital trade rules and cross-border clean-power trade offer major growth catalysts in 2027."
+      ],
+      "impact": "Singapore's 2027 ASEAN agenda spotlights cross-border digital commerce and regional power grids directly relevant to Cambodia."
+    },
+    "ko": {
+      "title": "싱가포르, 아세안 창설 60주년 2027 의장국 공식 출범…디지털경제(DEFA)·전력망(APG) 속도",
+      "bullets": [
+        "싱가포르가 1월 1일 아세안(ASEAN) 창설 60주년을 맞는 2027년 의장국 임기를 '더 깊은 통합, 더 넓은 파트너십' 기조 아래 공식 시작했습니다.",
+        "핵심 의제로 아세안 디지털경제 기본협정(DEFA)과 국경 간 친환경 전력 거래를 위한 아세안 전력망(APG) 구축이 꼽힙니다.",
+        "캄보디아를 비롯한 메콩 국가들에도 역내 디지털 결제·전자상거래 확대와 전력망 연계 투자 기회가 넓어질 전망입니다."
+      ],
+      "impact": "싱가포르 의장국 체제에서 추진되는 아세안 디지털·전력망 통합은 캄보디아 에너지·핀테크 분야에 직접적인 호재입니다."
+    },
+    "zh": {
+      "title": "新加坡正式接任2027年东盟轮值主席国迎成立60周年，聚焦数字经济与东盟电网",
+      "bullets": [
+        "新加坡于1月1日正式就任2027年东盟轮值主席国，以“深化融合、拓展伙伴”为主题迎接东盟成立60周年。",
+        "重点经济议程包括推进东盟数字经济框架协议（DEFA）及跨境东盟电网（APG）互联互通。",
+        "对柬埔寨及湄公河国家而言，跨境数字贸易规则与区域清洁电力合作将带来新的增长机遇。"
+      ],
+      "impact": "新加坡主导的2027东盟数字经济与电网议程与柬埔寨能源及金融科技发展高度契合。"
+    },
+    "km": {
+      "title": "សិង្ហបុរីកាន់តំណែងប្រធានអាស៊ានឆ្នាំ ២០២៧ ខួប ៦០ ឆ្នាំ ដោយផ្តោតលើសេដ្ឋកិច្ចឌីជីថល និងបណ្តាញអគ្គិសនីអាស៊ាន",
+      "bullets": [
+        "សិង្ហបុរីបានចូលកាន់តំណែងប្រធានអាស៊ានជាផ្លូវការនៅថ្ងៃទី ១ មករា ២០២៧ ដែលជាខួប ៦០ ឆ្នាំរបស់អាស៊ាន។",
+        "អាទិភាពសេដ្ឋកិច្ចសំខាន់ៗរួមមានកិច្ចព្រមព្រៀងសេដ្ឋកិច្ចឌីជីថលអាស៊ាន (DEFA) និងបណ្តាញអគ្គិសនីអាស៊ាន (APG)។",
+        "សម្រាប់កម្ពុជា ការតភ្ជាប់ពាណិជ្ជកម្មឌីជីថល និងថាមពលស្អាតឆ្លងដែននឹងបើកឱកាសវិនិយោគថ្មីៗ។"
+      ],
+      "impact": "របៀបវារៈអាស៊ានឆ្នាំ ២០២៧ ជួយជំរុញពាណិជ្ជកម្មឌីជីថល និងការតភ្ជាប់ថាមពលសម្រាប់កម្ពុជា។"
+    }
+  },
+  {
     "id": "news-phnom-penh-fireworks-drone-show-debate-2027",
     "category": "cambodia",
     "date": "2027-01-02",
