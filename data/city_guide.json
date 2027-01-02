@@ -4207,5 +4207,80 @@
     "km": {
       "desc": "ហាងកាហ្វេរចនាបថទំនើបនៅទួលគោក ផ្លូវ ៣៤៧ ល្បីខាងកាហ្វេ Spanish Latte និងបង្អែម Tiramisu។"
     }
+  },
+  {
+    "id": "cg-cafe-tsutaya-aeon1",
+    "type": "cafe",
+    "area": "Tonle Bassac",
+    "name": "Tsutaya Bookstore & Cafe",
+    "hours": "09:00-22:00",
+    "price": "$$",
+    "address": "AEON Mall Phnom Penh, 132 Samdach Sothearos Blvd, Tonle Bassac",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5480,104.9330",
+    "image": "assets/guide-cafe.jpg",
+    "lat": 11.548,
+    "lng": 104.933,
+    "en": {
+      "desc": "Tokyo-style Japanese bookstore and specialty matcha/coffee cafe inside AEON Mall 1 featuring books, lifestyle goods, tiramisu, and calm reading seats."
+    },
+    "ko": {
+      "desc": "이온몰 1에 입점한 일본 츠타야(Tsutaya) 서점 & 북카페. 감각적인 서점 인테리어와 말차·커피·티라미수로 프놈펜 인기 힐링 스팟입니다."
+    },
+    "zh": {
+      "desc": "落户永旺1期的日本茑屋书店与咖啡馆，集合日系美学书墙、文创好物及招牌抹茶与提拉米苏。"
+    },
+    "km": {
+      "desc": "បណ្ណាគារ និងហាងកាហ្វេជប៉ុន Tsutaya នៅផ្សារទំនើបអ៊ីអន ១ មានបរិយាកាសស្អាត និងកាហ្វេ Matcha ឆ្ងាញ់។"
+    }
+  },
+  {
+    "id": "cg-cafe-on-the-table-sen-sok",
+    "type": "cafe",
+    "area": "Sen Sok",
+    "name": "On The Table Tokyo Cafe",
+    "hours": "09:00-21:45",
+    "price": "$$",
+    "address": "2nd Floor, AEON Mall Sen Sok City, St. 1003, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5999,104.8852",
+    "image": "assets/guide-cafe.jpg",
+    "lat": 11.5999,
+    "lng": 104.8852,
+    "en": {
+      "desc": "Bright Japanese-European fusion cafe at AEON Mall Sen Sok (2F) popular for cheese sushi rolls, pastas, desserts, and private group tables."
+    },
+    "ko": {
+      "desc": "이온몰 2(센속) 2층의 도쿄 스타일 퓨전 카페 레스토랑. 치즈 스시롤·파스타·디저트와 단체 룸 좌석이 잘 갖춰져 있습니다."
+    },
+    "zh": {
+      "desc": "位于永旺2期2楼的日欧融合咖啡餐吧，主打芝士寿司卷、意面及甜品，环境温馨适合家庭与团队聚餐。"
+    },
+    "km": {
+      "desc": "ហាងកាហ្វេ និងភោជនីយដ្ឋាន On The Table ជាន់ទី ២ អ៊ីអន ២ សែនសុខ មានម្ហូបជប៉ុន-អឺរ៉ុបចម្រុះ។"
+    }
+  },
+  {
+    "id": "cg-cafe-apont-pie-bkk1",
+    "type": "cafe",
+    "area": "BKK1",
+    "name": "A.Pont Pie",
+    "hours": "08:00-19:00",
+    "price": "$$",
+    "address": "24 Corner of St. 360 & St. 57, BKK1, Phnom Penh",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5512,104.9247",
+    "image": "assets/guide-cafe.jpg",
+    "lat": 11.5512,
+    "lng": 104.9247,
+    "en": {
+      "desc": "Charming BKK1 artisan pie and coffee shop (4.5/5) on the corner of St. 360 & St. 57 serving freshly baked sweet and savory pies daily."
+    },
+    "ko": {
+      "desc": "BKK1 360번가·57번가 코너의 수제 파이·커피 전문 카페(평점 4.5). 매일 구워내는 달콤·짭짤한 파이와 커피 조합이 인기입니다."
+    },
+    "zh": {
+      "desc": "位于BKK1 360街与57街转角的手工派与咖啡小店（评分4.5/5），每日现烤咸甜手工派口碑出众。"
+    },
+    "km": {
+      "desc": "ហាងនំផាយ និងកាហ្វេ A.Pont Pie នៅកែងផ្លូវ ៣៦០ និង ៥៧ BKK1 (ពិន្ទុ ៤.៥/៥)។"
+    }
   }
 ]

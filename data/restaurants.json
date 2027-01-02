@@ -5108,5 +5108,113 @@
     "km": {
       "desc": "ហាងស៊ុបដ៏ល្បីនៅទួលគោក ផ្លូវ ២៥៧ ទទួលបានពិន្ទុ ៤.៨/៥ ពីការវាយតម្លៃជាង ១,២០០ នាក់។"
     }
+  },
+  {
+    "id": "ootoya-aeon-sen-sok",
+    "cuisine": "japanese",
+    "name": "OOTOYA Japanese Restaurant",
+    "rating": "4.6",
+    "reviews": "180",
+    "address": "2nd Floor, AEON Mall Sen Sok City, St. 1003, Phnom Penh",
+    "hours": "Mon-Sun: 9AM - 9:45PM",
+    "phone": "023 911 888",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5998,104.8853",
+    "image": "assets/food-japanese.jpg",
+    "area": "Sen Sok",
+    "lat": 11.5998,
+    "lng": 104.8853,
+    "en": {
+      "desc": "Popular Tokyo home-style Japanese set-meal restaurant at AEON Mall Sen Sok (2F) offering 30+ balanced sets ($5–$20) with multigrain rice options."
+    },
+    "ko": {
+      "desc": "이온몰 2(센속) 2층의 일본 가정식 정식 전문점 오오토야. 잡곡밥 선택과 30여 가지 균형 잡힌 정식 메뉴($5~20)로 가족·혼밥 모두 인기입니다."
+    },
+    "zh": {
+      "desc": "位于永旺2期（森速）2楼的日式家庭定食名店大户屋，提供30余款营养定食（5—20美元），支持白米或杂粮饭选择。"
+    },
+    "km": {
+      "desc": "ភោជនីយដ្ឋានម្ហូបជប៉ុន OOTOYA ជាន់ទី ២ ផ្សារទំនើបអ៊ីអន ២ សែនសុខ មានឈុតអាហារជាង ៣០ មុខតម្លៃ $5–$20។"
+    }
+  },
+  {
+    "id": "seorae-korean-bbq-sen-sok",
+    "cuisine": "korean",
+    "name": "Seorae Korean Charcoal BBQ",
+    "rating": "4.6",
+    "reviews": "480",
+    "address": "2nd Floor, AEON Mall Sen Sok City, St. 1003, Phnom Penh",
+    "hours": "Mon-Sun: 10:30AM - 10PM",
+    "phone": "010 700 800",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.6001,104.8855",
+    "image": "assets/food-korean.jpg",
+    "area": "Sen Sok",
+    "lat": 11.6001,
+    "lng": 104.8855,
+    "en": {
+      "desc": "Well-reviewed Korean charcoal BBQ chain at AEON Mall Sen Sok (4.6/5, 480 reviews) known for marinated pork skirt meat and family-friendly service."
+    },
+    "ko": {
+      "desc": "이온몰 2(센속) 2층의 서래갈매기 숯불구이 전문점(평점 4.6, 리뷰 480건). 양념 갈매기살과 깔끔한 쇼핑몰 좌석으로 현지 가족 외식 인기 매장입니다."
+    },
+    "zh": {
+      "desc": "永旺2期2楼人气韩国炭火烤肉店（评分4.6/5，480条评价），主打特色护心肉与经典韩式烤肉拼盘。"
+    },
+    "km": {
+      "desc": "ហាងសាច់អាំងកូរ៉េ Seorae ជាន់ទី ២ ផ្សារទំនើបអ៊ីអន ២ សែនសុខ (ពិន្ទុ ៤.៦/៥)។"
+    }
+  },
+  {
+    "id": "yakiniku-like-sen-sok",
+    "cuisine": "japanese",
+    "name": "Yakiniku Like Cambodia",
+    "rating": "4.5",
+    "reviews": "210",
+    "address": "2nd Floor, AEON Mall Sen Sok City, St. 1003, Phnom Penh",
+    "hours": "Mon-Sun: 9AM - 9:45PM",
+    "phone": "023 911 888",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5996,104.8851",
+    "image": "assets/food-japanese.jpg",
+    "area": "Sen Sok",
+    "lat": 11.5996,
+    "lng": 104.8851,
+    "en": {
+      "desc": "Fast-casual Japanese solo-grill yakiniku restaurant at AEON Mall Sen Sok with individual smokeless grills and affordable beef sets."
+    },
+    "ko": {
+      "desc": "이온몰 2(센속) 2층의 1인 무연 그릴 일본식 야키니쿠 전문점. 합리적인 가격에 혼자서도 부담 없이 소고기 구이 정식을 즐길 수 있습니다."
+    },
+    "zh": {
+      "desc": "位于永旺2期2楼的日式一人食无烟烤肉连锁，出餐快、牛肉套餐性价比高，单人或好友小聚皆宜。"
+    },
+    "km": {
+      "desc": "ហាងសាច់អាំងជប៉ុន Yakiniku Like ជាន់ទី ២ អ៊ីអន ២ សែនសុខ មានឡអាំងផ្ទាល់ខ្លួនងាយស្រួល។"
+    }
+  },
+  {
+    "id": "steam-me-aeon-1",
+    "cuisine": "chinese",
+    "name": "STEAM ME AEON Mall Phnom Penh",
+    "rating": "4.5",
+    "reviews": "98",
+    "address": "Ground Floor (8B Entrance), AEON Mall Phnom Penh, Sothearos Blvd",
+    "hours": "Mon-Sun: 9AM - 11PM",
+    "phone": "015 401 111",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=11.5478,104.9332",
+    "image": "assets/food-chinese.jpg",
+    "area": "Tonle Bassac",
+    "lat": 11.5478,
+    "lng": 104.9332,
+    "en": {
+      "desc": "Healthy steam-pot seafood and meat restaurant on AEON Mall 1 Ground Floor (4.5/5) open until 11 PM, finishing with savory porridge below the steamer."
+    },
+    "ko": {
+      "desc": "이온몰 1 1층의 웰빙 스팀팟(찜요리) 전문점(평점 4.5, 밤 11시까지 영업). 신선한 해산물·고기를 쪄 먹고 아래 끓인 죽으로 마무리하는 깔끔한 식사가 인기입니다."
+    },
+    "zh": {
+      "desc": "位于永旺1期1楼的蒸汽海鲜火锅餐厅（评分4.5/5，营业至23:00），主打原汁原味蒸海鲜与锅底精华粥。"
+    },
+    "km": {
+      "desc": "ភោជនីយដ្ឋានចំហុយគ្រឿងសមុទ្រ STEAM ME ជាន់ផ្ទាល់ដី អ៊ីអន ១ បើកដល់ម៉ោង ១១ យប់ (ពិន្ទុ ៤.៥/៥)។"
+    }
   }
 ]
