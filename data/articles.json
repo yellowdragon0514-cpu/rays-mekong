@@ -1,5 +1,105 @@
 [
   {
+    "id": "rays-column-02-phnom-penh-urban-solar-ess-ev",
+    "category": "column",
+    "featured": false,
+    "date": "2027-01-02",
+    "readTime": 5,
+    "image": "assets/2027/01/02/column-02-urban-solar-ess-hub.jpg",
+    "gallery": [
+      {
+        "src": "assets/2027/01/02/column-02-phnom-penh-ev-street.jpg",
+        "caption": {
+          "en": "Electric SUVs and sedans have rapidly become an everyday sight alongside tuk-tuks in central Phnom Penh",
+          "ko": "프놈펜 도심 도로에서 툭툭과 나란히 달리는 전기차 행렬이 이제는 일상 풍경이 됐습니다",
+          "zh": "在金边市中心大道上，电动SUV与轿车正与突突车并肩成为日常风景",
+          "km": "រថយន្តអគ្គិសនីកំពុងក្លាយជាទិដ្ឋភាពប្រចាំថ្ងៃនៅតាមដងផ្លូវកណ្តាលរាជធានីភ្នំពេញ"
+        }
+      },
+      {
+        "src": "assets/2027/01/02/column-02-evening-ev-cafe-charge.jpg",
+        "caption": {
+          "en": "Urban solar-canopy + ESS charging hub powering evening EV top-ups right next to a Phnom Penh neighborhood cafe",
+          "ko": "낮에 모은 태양광 전력을 ESS에 저장해 저녁 시간 프놈펜 도심 카페 옆에서 전기차를 충전하는 모습",
+          "zh": "白天收集的太阳能经ESS储能，在金边街区咖啡馆旁为晚间电动车提供快充",
+          "km": "ស្ថានីយសាករថយន្តអគ្គិសនីប្រើថាមពលពន្លឺព្រះអាទិត្យ និងអាគុយ ESS នៅក្បែរហាងកាហ្វេក្នុងទីក្រុងភ្នំពេញ"
+        }
+      }
+    ],
+    "url": "articles/2027/01/02/rays-column-02-phnom-penh-urban-solar-ess-ev.html",
+    "source": "Ray's Column (Personal Opinion) · Data: MPWT / EV Cambodia / UnifyCharge",
+    "en": {
+      "title": "[Ray's Column #02] Stop Waiting for Giant Power Lines: Why Phnom Penh Needs Urban Solar + ESS EV Charging Hubs",
+      "summary": "Cambodia's registered EVs surged past 22,793 while public chargers hover around 460. Instead of building remote mega-solar farms with costly transmission lines, here is why urban solar-canopy + ESS charging hubs inside Phnom Penh are the smarter answer.",
+      "tags": [
+        "Ray's Column",
+        "Cambodia EV",
+        "Urban Solar",
+        "ESS Battery"
+      ],
+      "body": [
+        "Drive around central Phnom Penh today and the change is impossible to miss. Just two years ago, the streets belonged almost exclusively to Toyota Priuses and Lexuses. Now, at every traffic light along Norodom or BKK1, you see two or three sleek electric cars lined up side by side.",
+        "The numbers back up what our eyes already see. Back in October 2024, Cambodia had only around 2,500 registered electric cars. Then on April 1, 2026, the government slashed import taxes on qualifying electric family cars from 35% all the way down to 0% to cushion rising fuel prices. By August 2026, registered EVs had already blown past 22,793 (nearly 17,000 electric cars)—putting Cambodia's 2030 target of 30,000 electric cars well within reach years ahead of schedule.",
+        "Yet while electric cars are flooding Phnom Penh's streets, the charging network and power grid are struggling to keep pace. As of September 2026, Cambodia's government-backed UnifyCharge app listed roughly 460 public charging machines nationwide—about one charger for every 50 EVs, with most being slower AC units clustered at malls and hotels. And here is the catch: building giant utility-scale solar farms out in the countryside does not automatically solve urban charging. Long-distance high-voltage transmission lines and substations take years and huge capital to build, suffer transmission losses, and still leave EDC's city grid strained during hot dry-season peaks.",
+        "That is why Cambodia's smartest move is urban distributed 'Solar + ESS (Energy Storage System) + EV Charging Hubs' installed right inside Phnom Penh where the cars actually live and park. First, turning mall parking lots, condo roofs, office compounds, and urban cafes into solar-canopy chargers generates power on the spot—bypassing long-distance transmission bottlenecks while giving drivers much-needed shade from 35°C+ midday heat.",
+        "Second, ESS is the real heart of this model. Solar peaks between 10 AM and 3 PM, whereas city drivers mostly plug in after work in the evening or during cloudy monsoon afternoons. Pairing solar canopies with modular ESS battery cabinets stores midday sunshine for seamless evening fast charging, acts like a giant buffer tank so 150–300 kW fast chargers don't overload building transformers, and keeps stations running even during dry-season voltage dips. Better yet, Cambodia has already seen its first 12 MWh grid-forming ESS pilots, and in a few years, retired EV batteries from Phnom Penh's own roads can be repurposed into second-life stationary ESS units.",
+        "Of course, upfront solar-plus-ESS hardware costs, EAC charging tariff caps, and MME/EDC permitting are real hurdles. Still, instead of waiting years for massive transmission upgrades, opening tax incentives and streamlined approvals for urban solar+ESS mini-hubs—where drivers spend 20–30 minutes charging via KHQR while grabbing coffee—could turn Phnom Penh's relentless sunshine into the cleanest, closest fuel station in Southeast Asia."
+      ]
+    },
+    "ko": {
+      "title": "[Ray's Column #02] 먼 곳에서 전기 끌어올 필요 없다 — 프놈펜 도심 '태양광 + ESS 전기차 충전소'가 답이다",
+      "summary": "캄보디아 전기차가 2만 2,793대를 돌파했지만 공용 충전기는 약 460기에 불과합니다. 송전 설비 부담이 큰 지방 대형 발전소 대신, 프놈펜 도심 주차장에 바로 까는 '태양광 + ESS 충전 허브' 구상을 쉽게 풀어봤습니다.",
+      "tags": [
+        "작성자칼럼",
+        "캄보디아전기차",
+        "도심태양광",
+        "ESS배터리"
+      ],
+      "body": [
+        "요즘 프놈펜 시내를 운전하다 보면 예전과 확 달라진 풍경이 눈에 띕니다. 불과 2년 전만 해도 프리우스와 렉서스 천지였던 도로에, 이제는 BYD를 비롯한 최신 전기차가 신호 대기마다 두세 대씩 나란히 서 있습니다.",
+        "실제 숫자도 놀랍습니다. 2024년 10월 2,500대 남짓이던 캄보디아 전기 승용차는, 2026년 4월 정부가 일부 전기 패밀리카 수입 관세를 35%에서 0%로 낮추면서 폭발적으로 늘었습니다. 2026년 8월 기준 등록 전기차는 이미 2만 2,793대(승용차 약 1만 7,000대)를 넘어섰고, 2030년 목표였던 승용차 3만 대 돌파도 코앞입니다.",
+        "그런데 차는 도심에 쏟아지는데, 정작 충전소도 송전망도 따라가지 못하고 있습니다. 2026년 9월 기준 정부 앱(UnifyCharge)에 등록된 전국 공용 충전기는 약 460기 수준으로 여전히 차 50대당 충전기 1대꼴입니다. 그렇다고 지방에 거대한 대형 태양광 발전소를 지어 프놈펜으로 전기를 끌어오자니 현실적인 벽이 큽니다. 고압 송전선과 변전소 증설에 막대한 시간과 돈이 들고, 먼 거리를 이동하며 생기는 송전 손실과 국가 전력망(EDC) 과부하 문제도 피하기 어렵기 때문입니다.",
+        "그래서 해법은 '먼 곳의 대형 발전소'가 아니라, 프놈펜 도심 한복판에 설치하는 '도심 분산형 태양광 + ESS 충전소'입니다. 전기를 가장 많이 쓰는 전기차들이 이미 프놈펜 도심에 모여 있다면, 쇼핑몰 옥상·야외 주차장, 콘도·오피스 단지, 대형 카페, 기존 주유소 여유 공간에 태양광 지붕(캐노피)을 올려 만든 자리에서 바로 충전하는 '도심 지산지소' 구조가 송전 설비 문제를 한 번에 우회할 수 있습니다. 한낮 35도가 넘는 도심 뙤약볕을 막아 주는 시원한 주차장 그늘막이 되면서 동시에 그 자리에서 전기를 생산하는 일석이조 효과도 큽니다.",
+        "여기서 진짜 심장은 ESS(에너지 저장장치)입니다. 태양광은 오전 10시~오후 3시에 가장 많이 발전하지만, 도심 직장인들은 주로 퇴근 후 저녁이나 주말에 충전을 합니다. 주차장 한쪽에 모듈형 ESS 배터리를 두면 낮에 만든 태양광 전기를 저장해 두었다가 밤이나 흐린 날에도 끊김 없이 공급할 수 있고, 거대한 물탱크처럼 피크 전력을 완충해 건물 변압기 증설 부담과 건기 정전 리스크까지 확 줄여 줍니다. 더 길게 보면 몇 년 뒤 프놈펜 도로 위 수만 대 전기차에서 나오는 폐배터리를 도심 충전소용 재사용 ESS로 활용하는 순환 생태계도 가능합니다. 실제로 캄보디아에서도 최근 12MWh급 ESS·그리드포밍 배터리 시범 사업이 가동되며 기술적 물꼬가 트였습니다.",
+        "물론 초기 태양광·ESS 설치비, 정부의 충전 요금 상한제(EAC 규제), 인허가(MME·EDC) 같은 현실적 과제가 남아 있습니다. 하지만 송전망 확충을 마냥 기다리기보다, 도심 주차장과 건물 곳곳에 '태양광 + ESS 미니 충전 허브'를 촘촘히 까는 전략에 세제 혜택과 민간 투자를 열어 준다면 캄보디아는 송전 설비 병목을 단숨에 뛰어넘어 동남아에서 가장 스마트한 전기차 도시로 도약할 수 있습니다. 프놈펜의 뜨거운 햇빛은 피해야 할 더위가 아니라, 도심 위를 달리는 수만 대 전기차를 바로 채워 줄 가장 가까운 연료입니다."
+      ]
+    },
+    "zh": {
+      "title": "[Ray's Column #02] 不必等远方拉高压线：金边市中心“光伏+ESS储能快充站”才是破局之道",
+      "summary": "柬埔寨注册电动车已破22,793辆，而公共充电桩仅约460台。与其在偏远外省建大型光伏电站再苦等输电网扩建，不如直接在金边市区停车场落地“光伏雨棚+ESS储能快充”。",
+      "tags": [
+        "作者专栏",
+        "柬埔寨电动车",
+        "城市光伏",
+        "ESS储能"
+      ],
+      "body": [
+        "如今在金边市中心开车，街景变化肉眼可见。两年前满街还是普锐斯与雷克萨斯，如今在诺罗敦大道或BKK1每个红绿灯口，比亚迪等新款电动车常常两三辆并排等灯。",
+        "数据同样惊人：2024年10月柬埔寨纯电乘用车仅约2,500辆，2026年4月1日政府将部分家用电动车进口关税从35%直降至0%后需求彻底爆发。截至2026年8月，全国注册电动车已突破22,793辆（乘用车近1.7万辆），距离2030年3万辆的目标近在咫尺。",
+        "然而车满为患的背后，充电桩与电网却明显滞后。截至2026年9月，政府UnifyCharge平台登记的公共充电桩仅约460台，相当于每50辆车抢1台桩。如果指望在外省建大型集中式光伏电站再把电送到金边，不仅高压输电线与变电站造价高昂、工期漫长，还面临长距离线损与旱季电网过载难题。",
+        "因此最务实的解方不是“远方建大站”，而是在金边市区落地**分布式“光伏+ESS储能+快充”站点**。直接在商场露天停车场、公寓写字楼与街区咖啡馆搭建光伏遮阳雨棚，既为35℃烈日下的爱车遮阴，又在用车最密集的市区原地发电，彻底绕开长距离输电瓶颈。",
+        "这一模式的核心心脏正是**ESS（储能系统）**。光伏发电集中在上午10点到下午3点，而上班族多在傍晚下班或阴雨天充电。加装模块化ESS储能柜后，不仅能把正午阳光存到晚上用，还能像蓄水池一样削峰填谷，让150—300kW快充桩无需大改大楼变压器即可落地，旱季电压波动也不怕断充；未来还能回收本地退役电动车电池做梯次储能，而柬埔寨近期已启动12MWh级构网型ESS试点，技术大门已经打开。",
+        "尽管初期光伏与ESS投入、电价上限（EAC监管）及审批流程仍是现实门槛，但只要政府为市区“光伏+ESS微电网充电站”开放税收优惠与绿色通道，让车主在喝杯咖啡、用KHQR扫码付款的20分钟里轻松补能，金边炽热的阳光就能变成离电动车最近的绿色加油站。"
+      ]
+    },
+    "km": {
+      "title": "[Ray's Column #02] មិនបាច់រង់ចាំខ្សែបញ្ជូនវែងឆ្ងាយ៖ ស្ថានីយសាករថយន្តអគ្គិសនី “សូឡា + អាគុយ ESS” ក្នុងក្រុងភ្នំពេញគឺជាដំណោះស្រាយ",
+      "summary": "រថយន្តអគ្គិសនីនៅកម្ពុជាបានកើនលើស ២២,៧៩៣ គ្រឿង ខណៈម៉ាស៊ីនសាកសាធារណៈមានប្រមាណ ៤៦០ ប៉ុណ្ណោះ។ ការដំឡើងស្ថានីយសូឡា និង ESS ផ្ទាល់ក្នុងទីក្រុងភ្នំពេញជួយដោះស្រាយបញ្ហាបណ្តាញបញ្ជូនអគ្គិសនី។",
+      "tags": [
+        "ទស្សនៈអ្នកនិពន្ធ",
+        "រថយន្តអគ្គិសនី",
+        "ថាមពលសូឡា",
+        "អាគុយESS"
+      ],
+      "body": [
+        "បច្ចុប្បន្ននៅតាមដងផ្លូវភ្នំពេញ រថយន្តអគ្គិសនីដូចជា BYD កំពុងកើនឡើងយ៉ាងឆាប់រហ័ស។ គិតត្រឹមខែសីហា ឆ្នាំ ២០២៦ យានយន្តអគ្គិសនីចុះបញ្ជីនៅកម្ពុជាបានលើស ២២,៧៩៣ គ្រឿង បន្ទាប់ពីរដ្ឋាភិបាលកាត់បន្ថយពន្ធនាំចូលរថយន្តអគ្គិសនីមួយចំនួនដល់ ០%។",
+        "ទោះជាយ៉ាងណា ម៉ាស៊ីនសាកសាធារណៈទូទាំងប្រទេសមានប្រមាណ ៤៦០ ប៉ុណ្ណោះ ហើយការសាងសង់ស្ថានីយសូឡាធំៗនៅតាមខេត្តដើម្បីបញ្ជូនមកភ្នំពេញត្រូវការចំណាយខ្ពស់លើខ្សែបញ្ជូន និងអនុស្ថានីយ។",
+        "ដំណោះស្រាយដ៏ឆ្លាតវៃគឺការដំឡើងស្ថានីយសាក “ដំបូលសូឡា + អាគុយ ESS” ផ្ទាល់នៅចំណតផ្សារទំនើប អគារការិយាល័យ ខុនដូ និងហាងកាហ្វេក្នុងទីក្រុងភ្នំពេញ។ ដំបូលសូឡាជួយបាំងថ្ងៃក្តៅផង និងផលិតអគ្គិសនីផ្ទាល់នៅនឹងកន្លែងផង។",
+        "អាគុយ ESS គឺជាបេះដូងនៃប្រព័ន្ធនេះ ដោយស្តុកថាមពលព្រះអាទិត្យពេលថ្ងៃទុកសាករថយន្តពេលល្ងាច ជួយកាត់បន្ថយបន្ទុកលើបណ្តាញ EDC និងការពារការដាច់ភ្លើងក្នុងរដូវប្រាំង។ អ្នកបើកបរក៏អាចផឹកកាហ្វេ និងទូទាត់តាម KHQR ក្នុងរយៈពេលសាក ២០–៣០ នាទីយ៉ាងងាយស្រួល។"
+      ]
+    }
+  },
+  {
     "id": "phnom-penh-new-year-fireworks-drone-show-debate-2027",
     "category": "living",
     "featured": true,
