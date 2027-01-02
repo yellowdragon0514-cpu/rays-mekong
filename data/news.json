@@ -1,5 +1,173 @@
 [
   {
+    "id": "news-phnom-penh-fireworks-drone-show-debate-2027",
+    "category": "cambodia",
+    "date": "2027-01-02",
+    "source": "Cambodia / Khmer Times · Phnom Penh Newsroom",
+    "en": {
+      "title": "Fireworks Absence Along Phnom Penh Royal Palace Riverfront Sparks Debate Over Adopting Drone Light Shows",
+      "bullets": [
+        "Residents who waited for hours—some even pitching tents—along Phnom Penh's Royal Palace riverfront expressed disappointment after no major government fireworks show launched there on New Year's Eve.",
+        "While fireworks did take place at Koh Pich, Peng Huot Boeung Snor, and Win-Win Memorial, online debate quickly spread comparing Phnom Penh with major global cities.",
+        "Many citizens and commenters called for modern alternatives such as synchronized drone light shows to make future New Year celebrations more attractive to locals and tourists."
+      ],
+      "impact": "Growing public enthusiasm for modern civic spectacles—including drone shows—signals rising urban expectations in Phnom Penh for 2027 festivals."
+    },
+    "ko": {
+      "title": "'왕궁 앞 강변에 텐트까지 쳤는데…' 프놈펜 새해 불꽃놀이 부재 논쟁과 드론쇼 도입 여론 확산",
+      "bullets": [
+        "12월 31일 밤 프놈펜 왕궁 앞 리버사이드에 몇 시간 전부터 텐트까지 치고 기다린 시민들이 대형 공식 불꽃놀이가 열리지 않자 온라인에서 실망감을 쏟아냈습니다.",
+        "코픽·펭후옷·승전탑 등 다른 거점에서는 불꽃놀이가 열렸지만, 왕궁 앞 중심 강변의 대형 쇼 부재를 두고 해외 주요 도시와 비교하는 토론이 뜨겁게 번졌습니다.",
+        "현지 누리꾼들 사이에서는 향후 관광객 유치와 도시 이미지를 위해 드론 라이트쇼 등 현대적 새해 이벤트를 도입하자는 제안이 큰 호응을 얻고 있습니다."
+      ],
+      "impact": "프놈펜 시민들의 문화·야간 이벤트 눈높이가 높아지면서 2027년 대형 축제에 드론쇼 등 신규 콘텐츠 도입 논의가 탄력을 받을 전망입니다."
+    },
+    "zh": {
+      "title": "“皇宫河畔搭帐篷苦等却无大型烟花”：金边跨年烟花争议引爆无人机灯光秀呼吁",
+      "bullets": [
+        "12月31日晚大批金边市民在皇宫前西索瓦河畔提前数小时甚至搭帐篷守候，却因未举行官方大型烟花秀而引发广泛网络热议。",
+        "尽管钻石岛、炳发城与双赢纪念碑燃放了烟花，皇宫核心河段缺乏主秀仍促使市民与海外大城市跨年活动展开对比。",
+        "不少当地网民呼吁金边效仿国际大都市引入无人机灯光秀，以更好吸引本地家庭与国际游客。"
+      ],
+      "impact": "金边市民对现代化城市节庆的期待显著提升，无人机表演与步行街夜间经济成为2027年新焦点。"
+    },
+    "km": {
+      "title": "អវត្តមានកាំជ្រួចធំនៅមុខព្រះបរមរាជវាំងបង្កការជជែកវែកញែក និងសំណើប្រើប្រាស់កម្មវិធីដ្រូនបំភ្លឺពេលរាត្រី",
+      "bullets": [
+        "ប្រជាពលរដ្ឋមួយចំនួនដែលរង់ចាំ និងបោះតង់តាមមាត់ទន្លេមុខព្រះបរមរាជវាំងបានបង្ហាញការខកចិត្តដែលមិនមានការបាញ់កាំជ្រួចធំផ្លូវការនៅទីនោះ។",
+        "ទោះបីមានកាំជ្រួចនៅកោះពេជ្រ បុរីប៉េងហួត និងវិមានឈ្នះឈ្នះក៏ដោយ ការពិភាក្សាលើបណ្តាញសង្គមបានកើនឡើងយ៉ាងខ្លាំង។",
+        "ពលរដ្ឋជាច្រើនបានស្នើឱ្យរៀបចំកម្មវិធីដ្រូនបំភ្លឺទំនើបដូចប្រទេសធំៗ ដើម្បីទាក់ទាញភ្ញៀវទេសចរនៅឆ្នាំក្រោយ។"
+      ],
+      "impact": "មតិសាធារណៈជំរុញឱ្យរាជធានីភ្នំពេញពិចារណាកម្មវិធីកម្សាន្តទំនើបៗដូចជា Drone Light Show សម្រាប់ពិធីបុណ្យធំៗ។"
+    }
+  },
+  {
+    "id": "news-sar-sokha-police-reforms-surprise-inspections-2027",
+    "category": "cambodia",
+    "date": "2027-01-02",
+    "source": "Cambodia / Khmer Times",
+    "en": {
+      "title": "Interior Minister Sar Sokha Pushes Local Police Reforms After 7 Surprise Inspections",
+      "bullets": [
+        "Interior Minister Sar Sokha ordered sweeping reforms across Cambodia's local administrative police posts after seven unannounced inspections in 2026 exposed staffing and equipment gaps.",
+        "The practice of temporarily assigning administrative police officers to unrelated duties is discontinued immediately.",
+        "Officers assigned elsewhere must return to their original community posts or face potential dismissal from the police force."
+      ],
+      "impact": "Tighter accountability at local commune police posts aims to speed up routine residency, ID, and civil-document processing for residents."
+    },
+    "ko": {
+      "title": "사르 소카 내무장관, 일선 경찰서 7차례 불시 점검 후 '타 업무 파견 경찰 즉시 복귀·불응 시 파면' 개혁",
+      "bullets": [
+        "사르 소카(Sar Sokha) 캄보디아 부총리 겸 내무장관이 2026년 7차례 예고 없는 일선 경찰서 불시 점검을 통해 인력 공백과 장비 부족 실태를 적발했습니다.",
+        "이에 따라 행정경찰을 본래 업무와 무관한 곳에 임시 파견하는 관행을 즉각 폐지하기로 결정했습니다.",
+        "외부에 파견된 경찰관들은 즉시 원소속 일선 파출소로 복귀해야 하며, 따르지 않을 경우 파면 조치될 수 있다고 경고했습니다."
+      ],
+      "impact": "일선 행정경찰 인력이 본연의 대민 업무로 복귀하면 주민 서류 발급과 지역 치안 대응 속도가 한층 개선될 전망입니다."
+    },
+    "zh": {
+      "title": "柬埔寨内政大臣苏速卡7次突击暗访基层警局后铁腕改革：外派警员不归队或面临开除",
+      "bullets": [
+        "柬埔寨副首相兼内政大臣苏速卡（Sar Sokha）在2026年开展7次不打招呼的突击检查，揭露基层行政警局人力短缺与装备不足问题。",
+        "内政部宣布立即停止将基层行政警员临时抽调至无关岗位的惯例。",
+        "所有被外派的警员必须迅速返回原属基层岗位，否则可能面临开除警籍的严厉处分。"
+      ],
+      "impact": "基层行政警力归位有助于提升社区治安响应效率与居民证件办理速度。"
+    },
+    "km": {
+      "title": "ឧបនាយករដ្ឋមន្ត្រី ស សុខា ជំរុញកំណែទម្រង់ប៉ុស្តិ៍នគរបាលរដ្ឋបាលក្រោយចុះត្រួតពិនិត្យភ្លាមៗ ៧ លើក",
+      "bullets": [
+        "រដ្ឋមន្ត្រីក្រសួងមហាផ្ទៃ ស សុខា បានដាក់ចេញកំណែទម្រង់ប៉ុស្តិ៍នគរបាលរដ្ឋបាល បន្ទាប់ពីចុះត្រួតពិនិត្យដោយមិនជូនដំណឹង ៧ លើកក្នុងឆ្នាំ ២០២៦។",
+        "ការចាត់តាំងមន្ត្រីនគរបាលរដ្ឋបាលទៅបំពេញការងារមិនពាក់ព័ន្ធត្រូវបានបញ្ឈប់ភ្លាមៗ។",
+        "មន្ត្រីដែលត្រូវបានចាត់តាំងទៅកន្លែងផ្សេងត្រូវត្រឡប់មកប៉ុស្តិ៍ដើមវិញ បើមិនដូច្នោះទេអាចប្រឈមនឹងការបណ្តេញចេញ។"
+      ],
+      "impact": "ការពង្រឹងវិន័យនៅប៉ុស្តិ៍នគរបាលមូលដ្ឋាននឹងជួយពន្លឿនសេវាសាធារណៈ និងសន្តិសុខជូនប្រជាពលរដ្ឋ។"
+    }
+  },
+  {
+    "id": "news-cambodia-96k-officials-drug-screening-2027",
+    "category": "cambodia",
+    "date": "2027-01-02",
+    "source": "Cambodia / Khmer Times",
+    "en": {
+      "title": "92 Civil Servants & Security Personnel Test Positive in Cambodia's 96,000-Person Drug Screening",
+      "bullets": [
+        "Cambodia screened nearly 96,000 civil servants and security personnel for illicit drugs throughout 2026 under its strict public-sector discipline campaign.",
+        "Officials reported 92 positive cases out of the nearly 96,000 tested nationwide.",
+        "The nationwide screening drive reflects continued government emphasis on zero-tolerance standards inside ministries and law enforcement entering 2027."
+      ],
+      "impact": "Large-scale internal drug screening reinforces public-sector accountability alongside ongoing local police reforms."
+    },
+    "ko": {
+      "title": "캄보디아 공무원·보안 인력 9만 6,000명 마약 전수 검사…92명 양성 적발",
+      "bullets": [
+        "캄보디아 정부가 2026년 한 해 동안 전국 공무원과 군·경 보안 인력 약 9만 6,000명을 대상으로 대대적인 마약 검사를 실시했습니다.",
+        "검사 결과 총 92명이 양성 반응을 보인 것으로 공식 집계됐습니다.",
+        "2027년에도 공직 사회와 치안 기관 내 무관용 기강 확립 정책이 이어질 전망입니다."
+      ],
+      "impact": "대규모 공직자 전수 검사는 일선 경찰 개혁과 함께 캄보디아 공공기관 신뢰 회복을 위한 핵심 조치로 주목받고 있습니다."
+    },
+    "zh": {
+      "title": "柬埔寨2026年对近9.6万名公务员及安保人员开展涉毒筛查，检出92例阳性",
+      "bullets": [
+        "柬埔寨2026年持续推进公职系统严管行动，全年对全国近9.6万名公务员及安保执法人员进行毒品检测。",
+        "官方通报显示，共查出92名人员检测结果呈阳性。",
+        "该项大规模常态化筛查凸显政府在2027年继续整肃公职与执法队伍纪律的决心。"
+      ],
+      "impact": "公职系统常态化涉毒筛查与基层警务整顿并行，回应了当地民众对公共机构廉洁与纪律的期待。"
+    },
+    "km": {
+      "title": "មន្ត្រីរាជការ និងកងកម្លាំង ៩២ នាក់រកឃើញវិជ្ជមានគ្រឿងញៀនក្នុងការធ្វើតេស្តជិត ៩៦,០០០ នាក់ឆ្នាំ ២០២៦",
+      "bullets": [
+        "ក្នុងឆ្នាំ ២០២៦ កម្ពុជាបានធ្វើតេស្តរកសារធាតុញៀនលើមន្ត្រីរាជការ និងកងកម្លាំងជិត ៩៦,០០០ នាក់ទូទាំងប្រទេស។",
+        "លទ្ធផលបង្ហាញថាមានអ្នកវិជ្ជមានចំនួន ៩២ នាក់។",
+        "យុទ្ធនាការនេះបង្ហាញពីការប្តេជ្ញាចិត្តពង្រឹងវិន័យ និងភាពស្អាតស្អំក្នុងស្ថាប័នសាធារណៈសម្រាប់ឆ្នាំ ២០២៧។"
+      ],
+      "impact": "ការធ្វើតេស្តទ្រង់ទ្រាយធំជួយបង្កើនទំនុកចិត្តសាធារណៈលើមន្ត្រីរាជការ និងកងកម្លាំងសន្តិសុខ។"
+    }
+  },
+  {
+    "id": "news-siem-reap-new-year-438k-visitors-surge-2027",
+    "category": "travel",
+    "date": "2027-01-02",
+    "source": "Cambodia / Khmer Times (Khmer Edition)",
+    "en": {
+      "title": "Siem Reap New Year Holiday Crowds Jump 58.5% to 438,146 Visitors; Kampong Cham Tops 230,000",
+      "bullets": [
+        "Siem Reap province welcomed an estimated 438,146 visitors during the Dec 29–31 New Year holiday period—a 58.52% surge over the 276,395 recorded a year earlier.",
+        "Simultaneous fireworks across five Siem Reap locations and riverside Kun Khmer boxing drove strong domestic and regional turnout.",
+        "Separately, Kampong Cham province attracted more than 230,000 domestic and international visitors over the New Year celebrations."
+      ],
+      "impact": "Surging domestic holiday travel is cushioning provincial hotels and restaurants in Siem Reap and Kampong Cham while long-haul arrivals rebuild."
+    },
+    "ko": {
+      "title": "씨엠립 새해 연휴(12/29~31) 방문객 43만 8,146명(+58.5% 폭증)…캄퐁참도 23만 명 돌파",
+      "bullets": [
+        "2026년 12월 29~31일 새해 연휴 사흘간 씨엠립 주를 찾은 방문객이 약 43만 8,146명으로 전년(27만 6,395명) 대비 58.52% 급증했습니다.",
+        "씨엠립 시내 5곳 동시 불꽃놀이와 강변 쿤 크메르 복싱 대회가 내국인 및 연휴 여행객을 대거 끌어모았습니다.",
+        "캄퐁참 주 역시 새해 연휴 기간 23만 명 이상의 국내외 방문객이 몰리며 지방 관광 활기를 입증했습니다."
+      ],
+      "impact": "장거리 외국인 관광객이 서서히 회복되는 사이 폭발적인 캄보디아 내국인 연휴 관광이 지방 호텔과 식당 상권을 강하게 받쳐 주고 있습니다."
+    },
+    "zh": {
+      "title": "暹粒跨年假期接待游客43.8万人次同比大增58.5%，磅湛省亦突破23万人次",
+      "bullets": [
+        "2026年12月29日至31日跨年假期期间，暹粒省共接待游客约438,146人次，较上年同期的276,395人次激增58.52%。",
+        "暹粒全市五处同步烟花秀与河畔高棉拳击赛吸引了大批本国家庭与区域游客。",
+        "此外，磅湛省跨年期间也迎来超过23万名国内外游客。"
+      ],
+      "impact": "强劲的本土节假日出游潮正成为支撑暹粒与外省酒店餐饮业的坚实力量。"
+    },
+    "km": {
+      "title": "ភ្ញៀវទេសចរទៅលេងសៀមរាបនាបុណ្យឆ្លងឆ្នាំកើន ៥៨.៥២% ដល់ ៤៣៨,១៤៦ នាក់ និងកំពង់ចាមជាង ២៣ ម៉ឺននាក់",
+      "bullets": [
+        "ចាប់ពីថ្ងៃទី ២៩–៣១ ធ្នូ ២០២៦ ខេត្តសៀមរាបទទួលភ្ញៀវទេសចរប្រមាណ ៤៣៨,១៤៦ នាក់ កើនឡើង ៥៨.៥២% ធៀបនឹងឆ្នាំមុន។",
+        "ការបាញ់កាំជ្រួច ៥ ទីតាំង និងការប្រកួតគុនខ្មែរបានទាក់ទាញភ្ញៀវជាតិ និងអន្តរជាតិយ៉ាងច្រើន។",
+        "ខេត្តកំពង់ចាមក៏ទទួលបានភ្ញៀវទេសចរជាង ២៣០,០០០ នាក់ផងដែរ។"
+      ],
+      "impact": "កំណើនភ្ញៀវទេសចរក្នុងស្រុកជួយជំរុញសេដ្ឋកិច្ចសណ្ឋាគារ និងអាជីវកម្មនៅតាមបណ្តាខេត្តយ៉ាងខ្លាំង។"
+    }
+  },
+  {
     "id": "news-cambodia-public-pay-allowances-rise-2027",
     "category": "cambodia",
     "date": "2027-01-02",
